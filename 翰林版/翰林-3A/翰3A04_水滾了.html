@@ -783,7 +783,7 @@
                 
                 <!-- 範圍 -->
                 <div class="bg-teal-50 rounded-xl p-2 w-full border border-teal-100 mt-2">
-                    <h2 id="gameRangeDisplay" class="text-lg md:text-xl font-bold text-gray-700 text-center">翰林三上第四課：水滾了</h2>
+                    <h2 id="gameRangeDisplay" class="text-lg md:text-xl font-bold text-gray-700 text-center">範圍：翰林三上第四課：水滾了</h2>
                 </div>
 
                 <!-- 姓名輸入 -->
@@ -1016,278 +1016,38 @@
         }
 const QUESTIONS_DB = {
   "word": [
-    {
-      "id": "w1",
-      "q": "食[]",
-      "options": [
-        "堂",
-        "棠",
-        "糖"
-      ],
-      "a": "堂",
-      "full": "食堂"
-    },
-    {
-      "id": "w2",
-      "q": "風[]",
-      "options": [
-        "鈴",
-        "玲",
-        "羚"
-      ],
-      "a": "鈴",
-      "full": "風鈴"
-    },
-    {
-      "id": "w3",
-      "q": "師[]",
-      "options": [
-        "徒",
-        "陡",
-        "徙"
-      ],
-      "a": "徒",
-      "full": "師徒"
-    },
-    {
-      "id": "w4",
-      "q": "師[]",
-      "options": [
-        "傅",
-        "博",
-        "搏"
-      ],
-      "a": "傅",
-      "full": "師傅"
-    },
-    {
-      "id": "w5",
-      "q": "[]柴",
-      "options": [
-        "撿",
-        "檢",
-        "臉"
-      ],
-      "a": "撿",
-      "full": "撿柴"
-    },
-    {
-      "id": "w6",
-      "q": "撿[]",
-      "options": [
-        "柴",
-        "此",
-        "些"
-      ],
-      "a": "柴",
-      "full": "撿柴"
-    },
-    {
-      "id": "w7",
-      "q": "[]子",
-      "options": [
-        "鍋",
-        "渦",
-        "過"
-      ],
-      "a": "鍋",
-      "full": "鍋子"
-    },
-    {
-      "id": "w8",
-      "q": "[]險",
-      "options": [
-        "冒",
-        "帽",
-        "曼"
-      ],
-      "a": "冒",
-      "full": "冒險"
-    },
-    {
-      "id": "w9",
-      "q": "沸[]",
-      "options": [
-        "騰",
-        "謄",
-        "滕"
-      ],
-      "a": "騰",
-      "full": "沸騰"
-    },
-    {
-      "id": "w10",
-      "q": "[]湯止沸",
-      "options": [
-        "揚",
-        "楊",
-        "場"
-      ],
-      "a": "揚",
-      "full": "揚湯止沸"
-    },
-    {
-      "id": "w11",
-      "q": "揚[]止沸",
-      "options": [
-        "湯",
-        "燙",
-        "盪"
-      ],
-      "a": "湯",
-      "full": "揚湯止沸"
-    },
-    {
-      "id": "w12",
-      "q": "揚湯[]沸",
-      "options": [
-        "止",
-        "正",
-        "只"
-      ],
-      "a": "止",
-      "full": "揚湯止沸"
-    },
-    {
-      "id": "w13",
-      "q": "[]出",
-      "options": [
-        "抽",
-        "油",
-        "軸"
-      ],
-      "a": "抽",
-      "full": "抽出"
-    },
-    {
-      "id": "w14",
-      "q": "[]決",
-      "options": [
-        "解",
-        "懈",
-        "鮮"
-      ],
-      "a": "解",
-      "full": "解決"
-    },
-    {
-      "id": "w15",
-      "q": "釜底抽[]",
-      "options": [
-        "薪",
-        "新",
-        "欣"
-      ],
-      "a": "薪",
-      "full": "釜底抽薪"
-    }
+    {"id": "w1", "q": "食[]", "options": ["堂", "棠", "膛"], "a": "堂", "full": "食堂", "at": [1], "z": ["ㄕˊ", "ㄊㄤˊ"]},
+    {"id": "w2", "q": "風[]", "options": ["羚", "玲", "鈴"], "a": "鈴", "full": "風鈴", "at": [1], "z": ["ㄈㄥ", "ㄌㄧㄥˊ"]},
+    {"id": "w3", "q": "師[]", "options": ["陡", "徙", "徒"], "a": "徒", "full": "師徒", "at": [1], "z": ["ㄕ", "ㄊㄨˊ"]},
+    {"id": "w4", "q": "師[]", "options": ["傅", "搏", "博"], "a": "傅", "full": "師傅", "at": [1], "z": ["ㄕ", "ㄈㄨˋ"]},
+    {"id": "w5", "q": "[]柴", "options": ["檢", "撿", "臉"], "a": "撿", "full": "撿柴", "at": [0], "z": ["ㄐㄧㄢˇ", "ㄔㄞˊ"]},
+    {"id": "w6", "q": "撿[]", "options": ["此", "柴", "些"], "a": "柴", "full": "撿柴", "at": [1], "z": ["ㄐㄧㄢˇ", "ㄔㄞˊ"]},
+    {"id": "w7", "q": "[]子", "options": ["過", "鍋", "渦"], "a": "鍋", "full": "鍋子", "at": [0], "z": ["ㄍㄨㄛ", "˙ㄗ"]},
+    {"id": "w8", "q": "[]險", "options": ["帽", "冒", "曼"], "a": "冒", "full": "冒險", "at": [0], "z": ["ㄇㄠˋ", "ㄒㄧㄢˇ"]},
+    {"id": "w9", "q": "沸[]", "options": ["滕", "騰", "謄"], "a": "騰", "full": "沸騰", "at": [1], "z": ["ㄈㄟˋ", "ㄊㄥˊ"]},
+    {"id": "w10", "q": "[]湯止沸", "options": ["場", "楊", "揚"], "a": "揚", "full": "揚湯止沸", "at": [0], "z": ["ㄧㄤˊ", "ㄊㄤ", "ㄓˇ", "ㄈㄟˋ"]},
+    {"id": "w11", "q": "揚[]止沸", "options": ["燙", "盪", "湯"], "a": "湯", "full": "揚湯止沸", "at": [1], "z": ["ㄧㄤˊ", "ㄊㄤ", "ㄓˇ", "ㄈㄟˋ"]},
+    {"id": "w12", "q": "揚湯[]沸", "options": ["正", "止", "只"], "a": "止", "full": "揚湯止沸", "at": [2], "z": ["ㄧㄤˊ", "ㄊㄤ", "ㄓˇ", "ㄈㄟˋ"]},
+    {"id": "w13", "q": "[]出", "options": ["軸", "抽", "油"], "a": "抽", "full": "抽出", "at": [0], "z": ["ㄔㄡ", "ㄔㄨ"]},
+    {"id": "w14", "q": "[]決", "options": ["懈", "鮮", "解"], "a": "解", "full": "解決", "at": [0], "z": ["ㄐㄧㄝˇ", "ㄐㄩㄝˊ"]},
+    {"id": "w15", "q": "釜底抽[]", "options": ["薪", "欣", "新"], "a": "薪", "full": "釜底抽薪", "at": [3], "z": ["ㄈㄨˇ", "ㄉㄧˇ", "ㄔㄡ", "ㄒㄧㄣ"]}
   ],
   "sentence": [
-    {
-      "id": "s1",
-      "q": "學校的食棠每天都提供豐富的午餐。",
-      "wrong": "棠",
-      "a": "堂",
-      "full": "學校的食堂每天都提供豐富的午餐。"
-    },
-    {
-      "id": "s2",
-      "q": "微風吹過，窗邊的風玲發出清脆的響聲。",
-      "wrong": "玲",
-      "a": "鈴",
-      "full": "微風吹過，窗邊的風鈴發出清脆的響聲。"
-    },
-    {
-      "id": "s3",
-      "q": "他們這對師陡感情深厚，經常一起研究學問。",
-      "wrong": "陡",
-      "a": "徒",
-      "full": "他們這對師徒感情深厚，經常一起研究學問。"
-    },
-    {
-      "id": "s4",
-      "q": "這位木工師博的手藝非常精湛。",
-      "wrong": "博",
-      "a": "傅",
-      "full": "這位木工師傅的手藝非常精湛。"
-    },
-    {
-      "id": "s5",
-      "q": "他在森林裡臉柴，準備用來生火取暖。",
-      "wrong": "臉",
-      "a": "撿",
-      "full": "他在森林裡撿柴，準備用來生火取暖。"
-    },
-    {
-      "id": "s6",
-      "q": "這些撿來的紫火已經曬乾，可以點火了。",
-      "wrong": "紫",
-      "a": "柴",
-      "full": "這些撿來的柴火已經曬乾，可以點火了。"
-    },
-    {
-      "id": "s7",
-      "q": "媽媽在過子裡燉了一鍋好喝的雞湯。",
-      "wrong": "過",
-      "a": "鍋",
-      "full": "媽媽在鍋子裡燉了一鍋好喝的雞湯。"
-    },
-    {
-      "id": "s8",
-      "q": "他不顧危險，冒著大雨爬上山頂。",
-      "wrong": "帽",
-      "a": "冒",
-      "full": "他不顧危險，冒著大雨爬上山頂。"
-    },
-    {
-      "id": "s9",
-      "q": "水壺裡的水已經沸謄，可以泡茶了。",
-      "wrong": "謄",
-      "a": "騰",
-      "full": "水壺裡的水已經沸騰，可以泡茶了。"
-    },
-    {
-      "id": "s10",
-      "q": "楊湯止沸只能暫時緩解問題，無法根治。",
-      "wrong": "楊",
-      "a": "揚",
-      "full": "揚湯止沸只能暫時緩解問題，無法根治。"
-    },
-    {
-      "id": "s11",
-      "q": "揚燙止沸的作法只是治標不治本。",
-      "wrong": "燙",
-      "a": "湯",
-      "full": "揚湯止沸的作法只是治標不治本。"
-    },
-    {
-      "id": "s12",
-      "q": "如果不從源頭處理，揚湯正沸是沒有用的。",
-      "wrong": "正",
-      "a": "止",
-      "full": "如果不從源頭處理，揚湯止沸是沒有用的。"
-    },
-    {
-      "id": "s13",
-      "q": "老師從書架上油出一本書送給我。",
-      "wrong": "油",
-      "a": "抽",
-      "full": "老師從書架上抽出一本書送給我。"
-    },
-    {
-      "id": "s14",
-      "q": "我們要冷靜思考，才能找到鮮決問題的方法。",
-      "wrong": "鮮",
-      "a": "解",
-      "full": "我們要冷靜思考，才能找到解決問題的方法。"
-    },
-    {
-      "id": "s15",
-      "q": "與其應付表面的麻煩，不如釜底抽新徹底解決。",
-      "wrong": "新",
-      "a": "薪",
-      "full": "與其應付表面的麻煩，不如釜底抽薪徹底解決。"
-    }
+    {"id": "s1", "q": "學校的食棠每天都提供豐富的午餐。", "wrong": "棠", "a": "堂", "full": "學校的食堂每天都提供豐富的午餐。", "at": [4], "z": ["ㄒㄩㄝˊ", "ㄒㄧㄠˋ", "˙ㄉㄜ", "ㄕˊ", "ㄊㄤˊ", "ㄇㄟˇ", "ㄊㄧㄢ", "ㄉㄡ", "ㄊㄧˊ", "ㄍㄨㄥ", "ㄈㄥ", "ㄈㄨˋ", "˙ㄉㄜ", "ㄨˇ", "ㄘㄢ", ""]},
+    {"id": "s2", "q": "微風吹過，窗邊的風玲發出清脆的響聲。", "wrong": "玲", "a": "鈴", "full": "微風吹過，窗邊的風鈴發出清脆的響聲。", "at": [9], "z": ["ㄨㄟˊ", "ㄈㄥ", "ㄔㄨㄟ", "ㄍㄨㄛˋ", "", "ㄔㄨㄤ", "ㄅㄧㄢ", "˙ㄉㄜ", "ㄈㄥ", "ㄌㄧㄥˊ", "ㄈㄚ", "ㄔㄨ", "ㄑㄧㄥ", "ㄘㄨㄟˋ", "˙ㄉㄜ", "ㄒㄧㄤˇ", "ㄕㄥ", ""]},
+    {"id": "s3", "q": "他們這對師陡感情深厚，經常一起研究學問。", "wrong": "陡", "a": "徒", "full": "他們這對師徒感情深厚，經常一起研究學問。", "at": [5], "z": ["ㄊㄚ", "˙ㄇㄣ", "ㄓㄜˋ", "ㄉㄨㄟˋ", "ㄕ", "ㄊㄨˊ", "ㄍㄢˇ", "ㄑㄧㄥˊ", "ㄕㄣ", "ㄏㄡˋ", "", "ㄐㄧㄥ", "ㄔㄤˊ", "ㄧˋ", "ㄑㄧˇ", "ㄧㄢˊ", "ㄐㄧㄡˋ", "ㄒㄩㄝˊ", "ㄨㄣˋ", ""]},
+    {"id": "s4", "q": "這位木工師博的手藝非常精湛。", "wrong": "博", "a": "傅", "full": "這位木工師傅的手藝非常精湛。", "at": [5], "z": ["ㄓㄜˋ", "ㄨㄟˋ", "ㄇㄨˋ", "ㄍㄨㄥ", "ㄕ", "ㄈㄨˋ", "˙ㄉㄜ", "ㄕㄡˇ", "ㄧˋ", "ㄈㄟ", "ㄔㄤˊ", "ㄐㄧㄥ", "ㄓㄢˋ", ""]},
+    {"id": "s5", "q": "他在森林裡臉柴，準備用來生火取暖。", "wrong": "臉", "a": "撿", "full": "他在森林裡撿柴，準備用來生火取暖。", "at": [5], "z": ["ㄊㄚ", "ㄗㄞˋ", "ㄙㄣ", "ㄌㄧㄣˊ", "ㄌㄧˇ", "ㄐㄧㄢˇ", "ㄔㄞˊ", "", "ㄓㄨㄣˇ", "ㄅㄟˋ", "ㄩㄥˋ", "ㄌㄞˊ", "ㄕㄥ", "ㄏㄨㄛˇ", "ㄑㄩˇ", "ㄋㄨㄢˇ", ""]},
+    {"id": "s6", "q": "這些撿來的紫火已經晒乾，可以點火了。", "wrong": "紫", "a": "柴", "full": "這些撿來的柴火已經晒乾，可以點火了。", "at": [5], "z": ["ㄓㄜˋ", "ㄒㄧㄝ", "ㄐㄧㄢˇ", "ㄌㄞˊ", "˙ㄉㄜ", "ㄔㄞˊ", "ㄏㄨㄛˇ", "ㄧˇ", "ㄐㄧㄥ", "ㄕㄞˋ", "ㄍㄢ", "", "ㄎㄜˇ", "ㄧˇ", "ㄉㄧㄢˇ", "ㄏㄨㄛˇ", "˙ㄌㄜ", ""]},
+    {"id": "s7", "q": "媽媽在過子裡燉了一鍋好喝的雞湯。", "wrong": "過", "a": "鍋", "full": "媽媽在鍋子裡燉了一鍋好喝的雞湯。", "at": [3], "z": ["ㄇㄚ", "˙ㄇㄚ", "ㄗㄞˋ", "ㄍㄨㄛ", "˙ㄗ", "ㄌㄧˇ", "ㄉㄨㄣˋ", "˙ㄌㄜ", "ㄧˋ", "ㄍㄨㄛ", "ㄏㄠˇ", "ㄏㄜ", "˙ㄉㄜ", "ㄐㄧ", "ㄊㄤ", ""]},
+    {"id": "s8", "q": "他不顧危險，帽著大雨爬上山頂。", "wrong": "帽", "a": "冒", "full": "他不顧危險，冒著大雨爬上山頂。", "at": [6], "z": ["ㄊㄚ", "ㄅㄨˊ", "ㄍㄨˋ", "ㄨㄟˊ", "ㄒㄧㄢˇ", "", "ㄇㄠˋ", "˙ㄓㄜ", "ㄉㄚˋ", "ㄩˇ", "ㄆㄚˊ", "ㄕㄤˋ", "ㄕㄢ", "ㄉㄧㄥˇ", ""]},
+    {"id": "s9", "q": "水壺裡的水已經沸謄，可以泡茶了。", "wrong": "謄", "a": "騰", "full": "水壺裡的水已經沸騰，可以泡茶了。", "at": [8], "z": ["ㄕㄨㄟˇ", "ㄏㄨˊ", "ㄌㄧˇ", "˙ㄉㄜ", "ㄕㄨㄟˇ", "ㄧˇ", "ㄐㄧㄥ", "ㄈㄟˋ", "ㄊㄥˊ", "", "ㄎㄜˇ", "ㄧˇ", "ㄆㄠˋ", "ㄔㄚˊ", "˙ㄌㄜ", ""]},
+    {"id": "s10", "q": "楊湯止沸只能暫時緩解問題，無法根治。", "wrong": "楊", "a": "揚", "full": "揚湯止沸只能暫時緩解問題，無法根治。", "at": [0], "z": ["ㄧㄤˊ", "ㄊㄤ", "ㄓˇ", "ㄈㄟˋ", "ㄓˇ", "ㄋㄥˊ", "ㄓㄢˋ", "ㄕˊ", "ㄏㄨㄢˇ", "ㄐㄧㄝˇ", "ㄨㄣˋ", "ㄊㄧˊ", "", "ㄨˊ", "ㄈㄚˇ", "ㄍㄣ", "ㄓˋ", ""]},
+    {"id": "s11", "q": "揚燙止沸的作法只是治標不治本。", "wrong": "燙", "a": "湯", "full": "揚湯止沸的作法只是治標不治本。", "at": [1], "z": ["ㄧㄤˊ", "ㄊㄤ", "ㄓˇ", "ㄈㄟˋ", "˙ㄉㄜ", "ㄗㄨㄛˋ", "ㄈㄚˇ", "ㄓˇ", "ㄕˋ", "ㄓˋ", "ㄅㄧㄠ", "ㄅㄨˊ", "ㄓˋ", "ㄅㄣˇ", ""]},
+    {"id": "s12", "q": "如果不從源頭處理，揚湯正沸是沒有用的。", "wrong": "正", "a": "止", "full": "如果不從源頭處理，揚湯止沸是沒有用的。", "at": [11], "z": ["ㄖㄨˊ", "ㄍㄨㄛˇ", "ㄅㄨˋ", "ㄘㄨㄥˊ", "ㄩㄢˊ", "ㄊㄡˊ", "ㄔㄨˇ", "ㄌㄧˇ", "", "ㄧㄤˊ", "ㄊㄤ", "ㄓˇ", "ㄈㄟˋ", "ㄕˋ", "ㄇㄟˊ", "ㄧㄡˇ", "ㄩㄥˋ", "˙ㄉㄜ", ""]},
+    {"id": "s13", "q": "老師從書架上油出一本書送給我。", "wrong": "油", "a": "抽", "full": "老師從書架上抽出一本書送給我。", "at": [6], "z": ["ㄌㄠˇ", "ㄕ", "ㄘㄨㄥˊ", "ㄕㄨ", "ㄐㄧㄚˋ", "ㄕㄤˋ", "ㄔㄡ", "ㄔㄨ", "ㄧˋ", "ㄅㄣˇ", "ㄕㄨ", "ㄙㄨㄥˋ", "ㄍㄟˇ", "ㄨㄛˇ", ""]},
+    {"id": "s14", "q": "我們要冷靜思考，才能找到鮮決問題的方法。", "wrong": "鮮", "a": "解", "full": "我們要冷靜思考，才能找到解決問題的方法。", "at": [12], "z": ["ㄨㄛˇ", "˙ㄇㄣ", "ㄧㄠˋ", "ㄌㄥˇ", "ㄐㄧㄥˋ", "ㄙ", "ㄎㄠˇ", "", "ㄘㄞˊ", "ㄋㄥˊ", "ㄓㄠˇ", "ㄉㄠˋ", "ㄐㄧㄝˇ", "ㄐㄩㄝˊ", "ㄨㄣˋ", "ㄊㄧˊ", "˙ㄉㄜ", "ㄈㄤ", "ㄈㄚˇ", ""]},
+    {"id": "s15", "q": "與其應付表面的麻煩，不如釜底抽新徹底解決。", "wrong": "新", "a": "薪", "full": "與其應付表面的麻煩，不如釜底抽薪徹底解決。", "at": [15], "z": ["ㄩˇ", "ㄑㄧˊ", "ㄧㄥˋ", "ㄈㄨˋ", "ㄅㄧㄠˇ", "ㄇㄧㄢˋ", "˙ㄉㄜ", "ㄇㄚˊ", "ㄈㄢˊ", "", "ㄅㄨˋ", "ㄖㄨˊ", "ㄈㄨˇ", "ㄉㄧˇ", "ㄔㄡ", "ㄒㄧㄣ", "ㄔㄜˋ", "ㄉㄧˇ", "ㄐㄧㄝˇ", "ㄐㄩㄝˊ", ""]}
   ]
 }
 
@@ -1296,9 +1056,7 @@ const QUESTIONS_DB = {
         
 
         
-
-
-        const CHAR_ZHUYIN = {"食":"ㄕˊ","堂":"ㄊㄤˊ","棠":"ㄊㄤˊ","糖":"ㄊㄤˊ","風":"ㄈㄥ","鈴":"ㄌㄧㄥˊ","玲":"ㄌㄧㄥˊ","羚":"ㄌㄧㄥˊ","師":"ㄕ","徒":"ㄊㄨˊ","陡":"ㄉㄡˇ","徙":"ㄒㄧˇ","傅":"ㄈㄨˋ","博":"ㄅㄛˊ","搏":"ㄅㄛˊ","撿":"ㄐㄧㄢˇ","柴":"ㄔㄞˊ","檢":"ㄐㄧㄢˇ","臉":"ㄌㄧㄢˇ","此":"ㄘˇ","些":"ㄒㄧㄝ","鍋":"ㄍㄨㄛ","子":"˙ㄗ","渦":"ㄨㄛ","過":"ㄍㄨㄛˋ","冒":"ㄇㄛˋ","險":"ㄒㄧㄢˇ","帽":"ㄇㄠˋ","曼":"ㄇㄢˋ","沸":"ㄈㄟˋ","騰":"ㄊㄥˊ","謄":"ㄊㄥˊ","滕":"ㄊㄥˊ","揚":"ㄧㄤˊ","湯":"ㄊㄤ","止":"ㄓˇ","楊":"ㄧㄤˊ","場":"ㄔㄤˇ","燙":"ㄊㄤˋ","盪":"ㄉㄤˋ","正":"ㄓㄥˋ","只":"ㄓˇ","抽":"ㄔㄡ","出":"ㄔㄨ","油":"ㄧㄡˊ","軸":"ㄓㄡˊ","解":"ㄐㄧㄝˇ","決":"ㄐㄩㄝˊ","懈":"ㄒㄧㄝˋ","鮮":"ㄒㄧㄢ","釜":"ㄈㄨˇ","底":"ㄉㄧˇ","薪":"ㄒㄧㄣ","新":"ㄒㄧㄣ","欣":"ㄒㄧㄣ","學":"ㄒㄩㄝˊ","校":"ㄒㄧㄠˋ","的":"ㄉㄧˊ","每":"ㄇㄟˇ","天":"ㄊㄧㄢ","都":"ㄉㄡ","提":"ㄊㄧˊ","供":"ㄍㄨㄥ","豐":"ㄈㄥ","富":"ㄈㄨˋ","午":"ㄨˇ","餐":"ㄘㄢ","微":"ㄨㄟˊ","吹":"ㄔㄨㄟ","窗":"ㄔㄨㄤ","邊":"ㄅㄧㄢ","發":"ㄈㄚ","清":"ㄑㄧㄥ","脆":"ㄘㄨㄟˋ","響":"ㄒㄧㄤˇ","聲":"ㄕㄥ","他":"ㄊㄚ","們":"˙ㄇㄣ","這":"ㄓㄜˋ","對":"ㄉㄨㄟˋ","感":"ㄍㄢˇ","情":"ㄑㄧㄥˊ","深":"ㄕㄣ","厚":"ㄏㄡˋ","經":"ㄐㄧㄥ","常":"ㄔㄤˊ","一":"ㄧ","起":"ㄑㄧˇ","研":"ㄧㄢˊ","究":"ㄐㄧㄡˋ","問":"ㄨㄣˋ","位":"ㄨㄟˋ","木":"ㄇㄨˋ","工":"ㄍㄨㄥ","手":"ㄕㄡˇ","藝":"ㄧˋ","非":"ㄈㄟ","精":"ㄐㄧㄥ","湛":"ㄓㄢˋ","在":"ㄗㄞˋ","森":"ㄙㄣ","林":"ㄌㄧㄣˊ","裡":"ㄌㄧˇ","準":"ㄓㄨㄣˇ","備":"ㄅㄟˋ","用":"ㄩㄥˋ","來":"ㄌㄞˊ","生":"ㄕㄥ","火":"ㄏㄨㄛˇ","取":"ㄑㄩˇ","暖":"ㄋㄨㄢˇ","紫":"ㄗˇ","已":"ㄧˇ","曬":"ㄕㄞˋ","乾":"ㄍㄢ","可":"ㄎㄜˋ","以":"ㄧˇ","點":"ㄉㄧㄢˇ","了":"˙ㄌㄜ","媽":"ㄇㄚ","燉":"ㄉㄨㄣˋ","好":"ㄏㄠˇ","喝":"ㄏㄜ","雞":"ㄐㄧ","不":"ㄅㄨˋ","顧":"ㄍㄨˋ","危":"ㄨㄟˊ","著":"ㄓㄨˋ","大":"ㄉㄚˋ","雨":"ㄩˇ","爬":"ㄆㄚˊ","上":"ㄕㄤˋ","山":"ㄕㄢ","頂":"ㄉㄧㄥˇ","水":"ㄕㄨㄟˇ","壺":"ㄏㄨˊ","泡":"ㄆㄠˋ","茶":"ㄔㄚˊ","能":"ㄋㄥˊ","暫":"ㄓㄢˋ","時":"ㄕˊ","緩":"ㄏㄨㄢˇ","題":"ㄊㄧˊ","無":"ㄨˊ","法":"ㄈㄚˇ","根":"ㄍㄣ","治":"ㄓˋ","作":"ㄗㄨㄛˊ","是":"ㄕˋ","標":"ㄅㄧㄠ","本":"ㄅㄣˇ","如":"ㄖㄨˊ","果":"ㄍㄨㄛˇ","從":"ㄘㄨㄥˊ","源":"ㄩㄢˊ","頭":"ㄊㄡˊ","處":"ㄔㄨˋ","理":"ㄌㄧˇ","沒":"ㄇㄟˊ","有":"ㄧㄡˋ","老":"ㄌㄠˇ","書":"ㄕㄨ","架":"ㄐㄧㄚˋ","送":"ㄙㄨㄥˋ","給":"ㄍㄟˇ","我":"ㄨㄛˇ","要":"ㄧㄠ","冷":"ㄌㄥˇ","靜":"ㄐㄧㄥˋ","思":"ㄙ","考":"ㄎㄠˇ","才":"ㄘㄞˊ","找":"ㄓㄠˇ","到":"ㄉㄠˋ","方":"ㄈㄤ","與":"ㄩˋ","其":"ㄑㄧˊ","應":"ㄧㄥˋ","付":"ㄈㄨˋ","表":"ㄅㄧㄠˇ","面":"ㄇㄧㄢˋ","麻":"ㄇㄚˊ","煩":"ㄈㄢˊ","徹":"ㄔㄜˋ"};
+const CHAR_ZHUYIN = {"一":"ㄧ","上":"ㄕㄤˋ","不":"ㄅㄨˋ","乾":"ㄍㄢ","了":"˙ㄌㄜ","些":"ㄒㄧㄝ","他":"ㄊㄚ","付":"ㄈㄨˋ","以":"ㄧˇ","位":"ㄨㄟˋ","作":"ㄗㄨㄛˋ","來":"ㄌㄞˊ","供":"ㄍㄨㄥ","們":"˙ㄇㄣ","傅":"ㄈㄨˋ","備":"ㄅㄟˋ","其":"ㄑㄧˊ","冒":"ㄇㄠˋ","冷":"ㄌㄥˇ","出":"ㄔㄨ","到":"ㄉㄠˋ","午":"ㄨˇ","博":"ㄅㄛˊ","危":"ㄨㄟˊ","厚":"ㄏㄡˋ","取":"ㄑㄩˇ","只":"ㄓˇ","可":"ㄎㄜˇ","吹":"ㄔㄨㄟ","問":"ㄨㄣˋ","喝":"ㄏㄜ","在":"ㄗㄞˋ","堂":"ㄊㄤˊ","場":"ㄔㄤˇ","壺":"ㄏㄨˊ","大":"ㄉㄚˋ","天":"ㄊㄧㄢ","好":"ㄏㄠˇ","如":"ㄖㄨˊ","媽":"ㄇㄚ","子":"ㄗˇ","學":"ㄒㄩㄝˊ","富":"ㄈㄨˋ","對":"ㄉㄨㄟˋ","山":"ㄕㄢ","工":"ㄍㄨㄥ","已":"ㄧˇ","師":"ㄕ","常":"ㄔㄤˊ","帽":"ㄇㄠˋ","底":"ㄉㄧˇ","徒":"ㄊㄨˊ","徙":"ㄒㄧˇ","從":"ㄘㄨㄥˊ","微":"ㄨㄟˊ","徹":"ㄔㄜˋ","思":"ㄙ","情":"ㄑㄧㄥˊ","感":"ㄍㄢˇ","懈":"ㄒㄧㄝˋ","應":"ㄧㄥ","我":"ㄨㄛˇ","手":"ㄕㄡˇ","才":"ㄘㄞˊ","找":"ㄓㄠˇ","抽":"ㄔㄡ","提":"ㄊㄧˊ","揚":"ㄧㄤˊ","搏":"ㄅㄛˊ","撿":"ㄐㄧㄢˇ","新":"ㄒㄧㄣ","方":"ㄈㄤ","是":"ㄕˋ","時":"ㄕˊ","晒":"ㄕㄞˋ","暖":"ㄋㄨㄢˇ","暫":"ㄓㄢˋ","書":"ㄕㄨ","曼":"ㄇㄢˋ","有":"ㄧㄡˇ","木":"ㄇㄨˋ","本":"ㄅㄣˇ","林":"ㄌㄧㄣˊ","果":"ㄍㄨㄛˇ","架":"ㄐㄧㄚˋ","柴":"ㄔㄞˊ","校":"ㄒㄧㄠˋ","根":"ㄍㄣ","棠":"ㄊㄤˊ","森":"ㄙㄣ","楊":"ㄧㄤˊ","標":"ㄅㄧㄠ","檢":"ㄐㄧㄢˇ","欣":"ㄒㄧㄣ","止":"ㄓˇ","正":"ㄓㄥˋ","此":"ㄘˇ","每":"ㄇㄟˇ","水":"ㄕㄨㄟˇ","決":"ㄐㄩㄝˊ","沒":"ㄇㄟˊ","沸":"ㄈㄟˋ","油":"ㄧㄡˊ","治":"ㄓˋ","法":"ㄈㄚˇ","泡":"ㄆㄠˋ","深":"ㄕㄣ","清":"ㄑㄧㄥ","渦":"ㄨㄛ","湛":"ㄓㄢˋ","湯":"ㄊㄤ","源":"ㄩㄢˊ","準":"ㄓㄨㄣˇ","滕":"ㄊㄥˊ","火":"ㄏㄨㄛˇ","無":"ㄨˊ","煩":"ㄈㄢˊ","燉":"ㄉㄨㄣˋ","燙":"ㄊㄤˋ","爬":"ㄆㄚˊ","玲":"ㄌㄧㄥˊ","理":"ㄌㄧˇ","生":"ㄕㄥ","用":"ㄩㄥˋ","發":"ㄈㄚ","的":"˙ㄉㄜ","盪":"ㄉㄤˋ","研":"ㄧㄢˊ","究":"ㄐㄧㄡˋ","窗":"ㄔㄨㄤ","精":"ㄐㄧㄥ","紫":"ㄗˇ","給":"ㄍㄟˇ","經":"ㄐㄧㄥ","緩":"ㄏㄨㄢˇ","羚":"ㄌㄧㄥˊ","老":"ㄌㄠˇ","考":"ㄎㄠˇ","聲":"ㄕㄥ","能":"ㄋㄥˊ","脆":"ㄘㄨㄟˋ","膛":"ㄊㄤˊ","臉":"ㄌㄧㄢˇ","與":"ㄩˇ","茶":"ㄔㄚˊ","著":"˙ㄓㄜ","薪":"ㄒㄧㄣ","藝":"ㄧˋ","處":"ㄔㄨˇ","表":"ㄅㄧㄠˇ","裡":"ㄌㄧˇ","要":"ㄧㄠˋ","解":"ㄐㄧㄝˇ","謄":"ㄊㄥˊ","豐":"ㄈㄥ","起":"ㄑㄧˇ","軸":"ㄓㄡˊ","送":"ㄙㄨㄥˋ","這":"ㄓㄜˋ","過":"ㄍㄨㄛˋ","邊":"ㄅㄧㄢ","都":"ㄉㄡ","釜":"ㄈㄨˇ","鈴":"ㄌㄧㄥˊ","鍋":"ㄍㄨㄛ","陡":"ㄉㄡˇ","險":"ㄒㄧㄢˇ","雞":"ㄐㄧ","雨":"ㄩˇ","靜":"ㄐㄧㄥˋ","非":"ㄈㄟ","面":"ㄇㄧㄢˋ","響":"ㄒㄧㄤˇ","頂":"ㄉㄧㄥˇ","頭":"ㄊㄡˊ","題":"ㄊㄧˊ","顧":"ㄍㄨˋ","風":"ㄈㄥ","食":"ㄕˊ","餐":"ㄘㄢ","騰":"ㄊㄥˊ","鮮":"ㄒㄧㄢ","麻":"ㄇㄚˊ","點":"ㄉㄧㄢˇ"};
 
         const gameState = {
             studentName: '',
@@ -1339,7 +1097,7 @@ currentSelectedSpan: null
             document.documentElement.style.setProperty('--game-font-scale', scale);
             document.getElementById('fontPreviewText').style.fontSize = `calc(1.5rem * ${scale})`;
         }
-        function testVoice(text) { updateVoiceSettings(); speak(text); }
+        function testVoice(text) { speak(text); }
 
         function selectMechanic(mech) {
             gameState.mechanic = mech;
@@ -1380,7 +1138,7 @@ currentSelectedSpan: null
                         const ans = gameState.userAnswers[i];
                         if (ans) {
                             const q = gameState.questions[i];
-                            let isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.q[ans.charIndex] === q.wrong);
+                            let isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.at.includes(ans.charIndex));
                             if (!isCorrect) isWrong = true;
                         } else isWrong = true;
                     }
@@ -1477,9 +1235,9 @@ currentSelectedSpan: null
             const toneHtml = tone === '˙' ? '<span class="zhuyin-neutral" aria-hidden="true">˙</span>' : tone && tone !== 'ˉ' ? '<span class="zhuyin-tone" aria-hidden="true">' + escapeHtml(tone) + '</span>' : '';
             return '<span class="zhuyin-syllable" role="img" aria-label="' + escapeHtml(syllable) + '" style="--stack-top:' + stackTop + 'em;--tone-top:' + toneTop + 'em"><span class="zhuyin-stack" aria-hidden="true">' + stack + '</span>' + toneHtml + '</span>';
         }
-        function renderAnnotatedText(text) {
-            return Array.from(String(text ?? '')).map((char) => {
-                const zhuyin = gameState.showZhuyin ? String(CHAR_ZHUYIN[char] || '') : '';
+        function renderAnnotatedText(text, z = []) {
+            return Array.from(String(text ?? '')).map((char, i) => {
+                const zhuyin = gameState.showZhuyin ? String(z[i] || CHAR_ZHUYIN[char] || '') : '';
                 if (!zhuyin || !/[\u3400-\u9fff\uF900-\uFAFF]/.test(char)) return escapeHtml(char);
                 return '<span class="zhuyin-char"><span class="zhuyin-base">' + escapeHtml(char) + '</span>' + renderZhuyinSyllable(zhuyin) + '</span>';
             }).join('');
@@ -1487,15 +1245,16 @@ currentSelectedSpan: null
         function renderZhuyinPlaceholder(placeholderHtml, char) {
             return placeholderHtml;
         }
-        function renderQuestionTextWithPlaceholders(text, placeholderHtml, placeholderChar = '') {
+        function renderQuestionTextWithPlaceholders(text, placeholderHtml, placeholderChar = '', z = []) {
             const value = String(text ?? '');
             const pattern = /(?:\[\s*\]|［\s*］)/g;
-            let output = '', last = 0, match;
+            let output = '', last = 0, match, k = 0;
             while ((match = pattern.exec(value))) {
-                output += renderAnnotatedText(value.slice(last, match.index)) + renderZhuyinPlaceholder(placeholderHtml, placeholderChar);
+                output += renderAnnotatedText(value.slice(last, match.index), z.slice(k)) + renderZhuyinPlaceholder(placeholderHtml, placeholderChar);
+                k += match.index - last + 1;
                 last = pattern.lastIndex;
             }
-            return output + renderAnnotatedText(value.slice(last));
+            return output + renderAnnotatedText(value.slice(last), z.slice(k));
         }
 function renderWordQ(q) {
             const container = document.getElementById('wordContainer');
@@ -1509,9 +1268,9 @@ function renderWordQ(q) {
                 const res = gameState.results[gameState.currentIndex];
                 if (res && res.isCorrect) { answerText = q.a; isCorrect = true; }
             }
-            const answerHtml = answerText ? '<span style="color:' + (isCorrect ? '#4CAF50' : '#26A69A') + '">' + renderAnnotatedText(answerText) + '</span>' : '';
+            const answerHtml = answerText ? '<span style="color:' + (isCorrect ? '#4CAF50' : '#26A69A') + '">' + renderAnnotatedText(answerText, answerText === q.a ? [q.z[q.at[0]]] : []) + '</span>' : '';
             const placeholderHtml = '<span class="word-placeholder">' + answerHtml + '</span>';
-            container.innerHTML = renderQuestionTextWithPlaceholders(q.q, placeholderHtml, q.a);
+            container.innerHTML = renderQuestionTextWithPlaceholders(q.q, placeholderHtml, q.a, q.z);
             if (gameState.enableSpeech) {
                 const icon = document.createElement('span');
                 icon.className = 'speaker-icon'; icon.textContent = '🔊';
@@ -1524,7 +1283,7 @@ function renderWordQ(q) {
             if (!gameState.optionOrders[q.id]) gameState.optionOrders[q.id] = shuffleArray([...(q.options || [])]);
             gameState.optionOrders[q.id].forEach(opt => {
                 const btn = document.createElement('button');
-                btn.className = 'option-btn'; btn.innerHTML = renderAnnotatedText(opt);
+                btn.className = 'option-btn'; btn.innerHTML = renderAnnotatedText(opt, opt === q.a ? [q.z[q.at[0]]] : []);
                 if (gameState.mechanic === 'exam') {
                     if (gameState.userAnswers[gameState.currentIndex]?.userAnswer === opt) btn.classList.add('selected-exam');
                     btn.onclick = () => { gameState.userAnswers[gameState.currentIndex] = {questionId: q.id, userAnswer: opt}; renderQuestion(); };
@@ -1551,14 +1310,14 @@ function renderWordQ(q) {
             let isCorrectChallenge = gameState.mechanic === 'challenge' && gameState.results[gameState.currentIndex]?.isCorrect;
             q.q.split('').forEach((char, charIdx) => {
                 const span = document.createElement('span');
-                span.className = 'sentence-char'; span.innerHTML = renderAnnotatedText(char);
+                span.className = 'sentence-char'; span.innerHTML = renderAnnotatedText(char, q.at.includes(charIdx) ? [] : [q.z[charIdx]]);
                 if (gameState.mechanic === 'exam') {
                     const saved = gameState.userAnswers[gameState.currentIndex];
                     if (saved && saved.charIndex === charIdx) { span.innerHTML = renderAnnotatedText(saved.userAnswer); span.classList.add('exam-modified'); }
                     span.onclick = () => openCorrectionModal(q, char, charIdx, span);
                 } else {
                     if (isCorrectChallenge) {
-                        if (char === q.wrong) { span.innerHTML = renderAnnotatedText(q.a); span.classList.add('challenge-corrected'); }
+                        if (q.at.includes(charIdx)) { span.innerHTML = renderAnnotatedText(q.a, [q.z[q.at[0]]]); span.classList.add('challenge-corrected'); }
                     } else span.onclick = () => handleChallengeSentenceClick(q, char, charIdx, span);
                 }
                 container.appendChild(span);
@@ -1573,7 +1332,7 @@ function renderWordQ(q) {
                 gameState.isLocked = true; btn.classList.add('correct');
                 if (placeholders.length) {
                     placeholders.forEach((placeholder) => {
-                        placeholder.innerHTML = '<span style="color:#4CAF50">' + renderAnnotatedText(opt) + '</span>';
+                        placeholder.innerHTML = '<span style="color:#4CAF50">' + renderAnnotatedText(opt, [q.z[q.at[0]]]) + '</span>';
                         placeholder.style.borderBottom = 'none';
                     });
                 }
@@ -1600,7 +1359,7 @@ function renderWordQ(q) {
         }
         function handleChallengeSentenceClick(q, char, idx, span) {
             if (gameState.isLocked) return;
-            if (char === q.wrong) {
+            if (q.at.includes(idx)) {
                 span.classList.add('selected-error');
                 openCorrectionModal(q, char, idx, span);
             } else {
@@ -1629,7 +1388,7 @@ function renderWordQ(q) {
                 const val = input.value.trim(); if (!val) return;
                 if (gameState.mechanic === 'challenge') {
                     if (val === q.a) {
-                        spanElement.innerHTML = renderAnnotatedText(val); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
+                        spanElement.innerHTML = renderAnnotatedText(val, [q.z[q.at[0]]]); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
                         if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:true, passedOnFirstTry:true};
                         else gameState.results[gameState.currentIndex].isCorrect = true;
                         if (gameState.enableSpeech) speak(q.speakFull || q.full, () => setTimeout(nextQuestionChallenge, 500));
@@ -1667,7 +1426,7 @@ function renderWordQ(q) {
                     const ans = gameState.userAnswers[idx];
                     if (ans) {
                         userVal = ans.userAnswer;
-                        isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.q[ans.charIndex] === q.wrong);
+                        isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.at.includes(ans.charIndex));
                     }
                 }
                 if (isCorrect) correctCount++;

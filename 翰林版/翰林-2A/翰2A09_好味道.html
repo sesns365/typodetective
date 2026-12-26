@@ -1016,332 +1016,44 @@
         }
 const QUESTIONS_DB = {
   "word": [
-    {
-      "id": "w1",
-      "q": "[]色",
-      "options": [
-        "黃",
-        "橫",
-        "共"
-      ],
-      "a": "黃",
-      "full": "黃色"
-    },
-    {
-      "id": "w2",
-      "q": "[]澡",
-      "options": [
-        "沖",
-        "充",
-        "種"
-      ],
-      "a": "沖",
-      "full": "沖澡"
-    },
-    {
-      "id": "w3",
-      "q": "沖[]",
-      "options": [
-        "澡",
-        "燥",
-        "操"
-      ],
-      "a": "澡",
-      "full": "沖澡"
-    },
-    {
-      "id": "w4",
-      "q": "[]蔔",
-      "options": [
-        "蘿",
-        "羅",
-        "邏"
-      ],
-      "a": "蘿",
-      "full": "蘿蔔"
-    },
-    {
-      "id": "w5",
-      "q": "蘿[]",
-      "options": [
-        "蔔",
-        "卜",
-        "補"
-      ],
-      "a": "蔔",
-      "full": "蘿蔔"
-    },
-    {
-      "id": "w6",
-      "q": "[]裡",
-      "options": [
-        "哪",
-        "那",
-        "內"
-      ],
-      "a": "哪",
-      "full": "哪裡"
-    },
-    {
-      "id": "w7",
-      "q": "一[]",
-      "options": [
-        "粒",
-        "立",
-        "力"
-      ],
-      "a": "粒",
-      "full": "一粒"
-    },
-    {
-      "id": "w8",
-      "q": "[]水",
-      "options": [
-        "熱",
-        "熟",
-        "勢"
-      ],
-      "a": "熱",
-      "full": "熱水"
-    },
-    {
-      "id": "w9",
-      "q": "[]室",
-      "options": [
-        "浴",
-        "俗",
-        "谷"
-      ],
-      "a": "浴",
-      "full": "浴室"
-    },
-    {
-      "id": "w10",
-      "q": "[]熟",
-      "options": [
-        "蒸",
-        "真",
-        "整"
-      ],
-      "a": "蒸",
-      "full": "蒸熟"
-    },
-    {
-      "id": "w11",
-      "q": "[]胖",
-      "options": [
-        "胖",
-        "伴",
-        "判"
-      ],
-      "a": "胖",
-      "full": "胖胖"
-    },
-    {
-      "id": "w12",
-      "q": "[]字",
-      "options": [
-        "名",
-        "明",
-        "民"
-      ],
-      "a": "名",
-      "full": "名字"
-    },
-    {
-      "id": "w13",
-      "q": "海[]",
-      "options": [
-        "苔",
-        "抬",
-        "台"
-      ],
-      "a": "苔",
-      "full": "海苔"
-    },
-    {
-      "id": "w14",
-      "q": "雞[]",
-      "options": [
-        "蛋",
-        "但",
-        "旦"
-      ],
-      "a": "蛋",
-      "full": "雞蛋"
-    },
-    {
-      "id": "w15",
-      "q": "[]菜",
-      "options": [
-        "蔬",
-        "疏",
-        "舒"
-      ],
-      "a": "蔬",
-      "full": "蔬菜"
-    },
-    {
-      "id": "w16",
-      "q": "[]通",
-      "options": [
-        "通",
-        "桶",
-        "同"
-      ],
-      "a": "通",
-      "full": "通通"
-    },
-    {
-      "id": "w17",
-      "q": "[]細",
-      "options": [
-        "細",
-        "系",
-        "習"
-      ],
-      "a": "細",
-      "full": "細細"
-    },
-    {
-      "id": "w18",
-      "q": "[]淡",
-      "options": [
-        "淡",
-        "旦",
-        "談"
-      ],
-      "a": "淡",
-      "full": "淡淡"
-    }
+    {"id": "w1", "q": "[]色", "options": ["共", "橫", "黃"], "a": "黃", "full": "黃色", "at": [0], "z": ["ㄏㄨㄤˊ", "ㄙㄜˋ"]},
+    {"id": "w2", "q": "[]澡", "options": ["充", "種", "沖"], "a": "沖", "full": "沖澡", "at": [0], "z": ["ㄔㄨㄥ", "ㄗㄠˇ"]},
+    {"id": "w3", "q": "沖[]", "options": ["燥", "澡", "操"], "a": "澡", "full": "沖澡", "at": [1], "z": ["ㄔㄨㄥ", "ㄗㄠˇ"]},
+    {"id": "w4", "q": "[]蔔", "options": ["羅", "蘿", "邏"], "a": "蘿", "full": "蘿蔔", "at": [0], "z": ["ㄌㄨㄛˊ", "˙ㄅㄛ"]},
+    {"id": "w5", "q": "蘿[]", "options": ["蔔", "卜", "補"], "a": "蔔", "full": "蘿蔔", "at": [1], "z": ["ㄌㄨㄛˊ", "˙ㄅㄛ"]},
+    {"id": "w6", "q": "[]裡", "options": ["娜", "拿", "哪"], "a": "哪", "full": "哪裡", "at": [0], "z": ["ㄋㄚˇ", "ㄌㄧˇ"]},
+    {"id": "w7", "q": "一[]", "options": ["立", "力", "粒"], "a": "粒", "full": "一粒", "at": [1], "z": ["ㄧˊ", "ㄌㄧˋ"]},
+    {"id": "w8", "q": "[]水", "options": ["熟", "熱", "勢"], "a": "熱", "full": "熱水", "at": [0], "z": ["ㄖㄜˋ", "ㄕㄨㄟˇ"]},
+    {"id": "w9", "q": "[]室", "options": ["俗", "浴", "谷"], "a": "浴", "full": "浴室", "at": [0], "z": ["ㄩˋ", "ㄕˋ"]},
+    {"id": "w10", "q": "[]熟", "options": ["蒸", "整", "征"], "a": "蒸", "full": "蒸熟", "at": [0], "z": ["ㄓㄥ", "ㄕㄡˊ"]},
+    {"id": "w11", "q": "[]胖", "options": ["判", "伴", "胖"], "a": "胖", "full": "胖胖", "at": [0], "z": ["ㄆㄤˋ", "ㄆㄤˋ"]},
+    {"id": "w12", "q": "[]字", "options": ["明", "民", "名"], "a": "名", "full": "名字", "at": [0], "z": ["ㄇㄧㄥˊ", "ㄗˋ"]},
+    {"id": "w13", "q": "海[]", "options": ["抬", "台", "苔"], "a": "苔", "full": "海苔", "at": [1], "z": ["ㄏㄞˇ", "ㄊㄞˊ"]},
+    {"id": "w14", "q": "雞[]", "options": ["旦", "但", "蛋"], "a": "蛋", "full": "雞蛋", "at": [1], "z": ["ㄐㄧ", "ㄉㄢˋ"]},
+    {"id": "w15", "q": "[]菜", "options": ["疏", "舒", "蔬"], "a": "蔬", "full": "蔬菜", "at": [0], "z": ["ㄕㄨ", "ㄘㄞˋ"]},
+    {"id": "w16", "q": "[]通", "options": ["通", "同", "桶"], "a": "通", "full": "通通", "at": [0], "z": ["ㄊㄨㄥ", "ㄊㄨㄥ"]},
+    {"id": "w17", "q": "[]細", "options": ["細", "習", "系"], "a": "細", "full": "細細", "at": [0], "z": ["ㄒㄧˋ", "ㄒㄧˋ"]},
+    {"id": "w18", "q": "[]淡", "options": ["旦", "談", "淡"], "a": "淡", "full": "淡淡", "at": [0], "z": ["ㄉㄢˋ", "ㄉㄢˋ"]}
   ],
   "sentence": [
-    {
-      "id": "s1",
-      "q": "妹妹穿著一件皇色的洋裝。",
-      "wrong": "皇",
-      "a": "黃",
-      "full": "妹妹穿著一件黃色的洋裝。"
-    },
-    {
-      "id": "s2",
-      "q": "運動完後，充個熱水澡真舒服。",
-      "wrong": "充",
-      "a": "沖",
-      "full": "運動完後，沖個熱水澡真舒服。"
-    },
-    {
-      "id": "s3",
-      "q": "洗燥時要小心地板濕滑。",
-      "wrong": "燥",
-      "a": "澡",
-      "full": "洗澡時要小心地板濕滑。"
-    },
-    {
-      "id": "s4",
-      "q": "這道羅蔔排骨湯味道很鮮甜。",
-      "wrong": "羅",
-      "a": "蘿",
-      "full": "這道蘿蔔排骨湯味道很鮮甜。"
-    },
-    {
-      "id": "s5",
-      "q": "兔子最喜歡吃紅蘿卜了。",
-      "wrong": "卜",
-      "a": "蔔",
-      "full": "兔子最喜歡吃紅蘿蔔了。"
-    },
-    {
-      "id": "s6",
-      "q": "請問圖書館在那裡？",
-      "wrong": "那",
-      "a": "哪",
-      "full": "請問圖書館在哪裡？"
-    },
-    {
-      "id": "s7",
-      "q": "桌上掉了一立米飯。",
-      "wrong": "立",
-      "a": "粒",
-      "full": "桌上掉了一粒米飯。"
-    },
-    {
-      "id": "s8",
-      "q": "冬天的熟水澡讓人放鬆。",
-      "wrong": "熟",
-      "a": "熱",
-      "full": "冬天的熱水澡讓人放鬆。"
-    },
-    {
-      "id": "s9",
-      "q": "家裡的俗室剛打掃乾淨。",
-      "wrong": "俗",
-      "a": "浴",
-      "full": "家裡的浴室剛打掃乾淨。"
-    },
-    {
-      "id": "s10",
-      "q": "媽媽在廚房真饅頭。",
-      "wrong": "真",
-      "a": "蒸",
-      "full": "媽媽在廚房蒸饅頭。"
-    },
-    {
-      "id": "s11",
-      "q": "這隻貓長得判胖的，很可愛。",
-      "wrong": "判",
-      "a": "胖",
-      "full": "這隻貓長得胖胖的，很可愛。"
-    },
-    {
-      "id": "s12",
-      "q": "請在考卷上寫下你的明字。",
-      "wrong": "明",
-      "a": "名",
-      "full": "請在考卷上寫下你的名字。"
-    },
-    {
-      "id": "s13",
-      "q": "他最喜歡吃鹹鹹的台苔。",
-      "wrong": "台",
-      "a": "苔",
-      "full": "他最喜歡吃鹹鹹的海苔。"
-    },
-    {
-      "id": "s14",
-      "q": "早餐吃一顆雞但對身體很好。",
-      "wrong": "但",
-      "a": "蛋",
-      "full": "早餐吃一顆雞蛋對身體很好。"
-    },
-    {
-      "id": "s15",
-      "q": "多吃青疏對身體有益。",
-      "wrong": "疏",
-      "a": "蔬",
-      "full": "多吃青蔬對身體有益。"
-    },
-    {
-      "id": "s16",
-      "q": "這些玩具同同都要收好。",
-      "wrong": "同",
-      "a": "通",
-      "full": "這些玩具通通都要收好。"
-    },
-    {
-      "id": "s17",
-      "q": "窗外正下著系細的小雨。",
-      "wrong": "系",
-      "a": "細",
-      "full": "窗外正下著細細的小雨。"
-    },
-    {
-      "id": "s18",
-      "q": "空氣中散發著旦旦的花香。",
-      "wrong": "旦",
-      "a": "淡",
-      "full": "空氣中散發著淡淡的花香。"
-    }
+    {"id": "s1", "q": "妹妹穿著一件皇色的洋裝。", "wrong": "皇", "a": "黃", "full": "妹妹穿著一件黃色的洋裝。", "at": [6], "z": ["ㄇㄟˋ", "˙ㄇㄟ", "ㄔㄨㄢ", "˙ㄓㄜ", "ㄧˊ", "ㄐㄧㄢˋ", "ㄏㄨㄤˊ", "ㄙㄜˋ", "˙ㄉㄜ", "ㄧㄤˊ", "ㄓㄨㄤ", ""]},
+    {"id": "s2", "q": "運動完後，充個熱水澡真舒服。", "wrong": "充", "a": "沖", "full": "運動完後，沖個熱水澡真舒服。", "at": [5], "z": ["ㄩㄣˋ", "ㄉㄨㄥˋ", "ㄨㄢˊ", "ㄏㄡˋ", "", "ㄔㄨㄥ", "ㄍㄜˋ", "ㄖㄜˋ", "ㄕㄨㄟˇ", "ㄗㄠˇ", "ㄓㄣ", "ㄕㄨ", "ㄈㄨˊ", ""]},
+    {"id": "s3", "q": "洗燥時要小心地板濕滑。", "wrong": "燥", "a": "澡", "full": "洗澡時要小心地板濕滑。", "at": [1], "z": ["ㄒㄧˇ", "ㄗㄠˇ", "ㄕˊ", "ㄧㄠˋ", "ㄒㄧㄠˇ", "ㄒㄧㄣ", "ㄉㄧˋ", "ㄅㄢˇ", "ㄕ", "ㄏㄨㄚˊ", ""]},
+    {"id": "s4", "q": "這道羅蔔排骨湯味道很鮮甜。", "wrong": "羅", "a": "蘿", "full": "這道蘿蔔排骨湯味道很鮮甜。", "at": [2], "z": ["ㄓㄜˋ", "ㄉㄠˋ", "ㄌㄨㄛˊ", "˙ㄅㄛ", "ㄆㄞˊ", "ㄍㄨˇ", "ㄊㄤ", "ㄨㄟˋ", "ㄉㄠˋ", "ㄏㄣˇ", "ㄒㄧㄢ", "ㄊㄧㄢˊ", ""]},
+    {"id": "s5", "q": "兔子最喜歡吃紅蘿卜了。", "wrong": "卜", "a": "蔔", "full": "兔子最喜歡吃紅蘿蔔了。", "at": [8], "z": ["ㄊㄨˋ", "˙ㄗ", "ㄗㄨㄟˋ", "ㄒㄧˇ", "ㄏㄨㄢ", "ㄔ", "ㄏㄨㄥˊ", "ㄌㄨㄛˊ", "˙ㄅㄛ", "˙ㄌㄜ", ""]},
+    {"id": "s6", "q": "請問圖書館在那裡？", "wrong": "那", "a": "哪", "full": "請問圖書館在哪裡？", "at": [6], "z": ["ㄑㄧㄥˇ", "ㄨㄣˋ", "ㄊㄨˊ", "ㄕㄨ", "ㄍㄨㄢˇ", "ㄗㄞˋ", "ㄋㄚˇ", "ㄌㄧˇ", ""]},
+    {"id": "s7", "q": "桌上掉了一立米飯。", "wrong": "立", "a": "粒", "full": "桌上掉了一粒米飯。", "at": [5], "z": ["ㄓㄨㄛ", "ㄕㄤˋ", "ㄉㄧㄠˋ", "˙ㄌㄜ", "ㄧˊ", "ㄌㄧˋ", "ㄇㄧˇ", "ㄈㄢˋ", ""]},
+    {"id": "s8", "q": "冬天的熟水澡讓人放鬆。", "wrong": "熟", "a": "熱", "full": "冬天的熱水澡讓人放鬆。", "at": [3], "z": ["ㄉㄨㄥ", "ㄊㄧㄢ", "˙ㄉㄜ", "ㄖㄜˋ", "ㄕㄨㄟˇ", "ㄗㄠˇ", "ㄖㄤˋ", "ㄖㄣˊ", "ㄈㄤˋ", "ㄙㄨㄥ", ""]},
+    {"id": "s9", "q": "家裡的俗室剛打掃乾淨。", "wrong": "俗", "a": "浴", "full": "家裡的浴室剛打掃乾淨。", "at": [3], "z": ["ㄐㄧㄚ", "ㄌㄧˇ", "˙ㄉㄜ", "ㄩˋ", "ㄕˋ", "ㄍㄤ", "ㄉㄚˇ", "ㄙㄠˇ", "ㄍㄢ", "ㄐㄧㄥˋ", ""]},
+    {"id": "s10", "q": "媽媽在廚房真饅頭。", "wrong": "真", "a": "蒸", "full": "媽媽在廚房蒸饅頭。", "at": [5], "z": ["ㄇㄚ", "˙ㄇㄚ", "ㄗㄞˋ", "ㄔㄨˊ", "ㄈㄤˊ", "ㄓㄥ", "ㄇㄢˊ", "˙ㄊㄡ", ""]},
+    {"id": "s11", "q": "這隻貓長得判胖的，很可愛。", "wrong": "判", "a": "胖", "full": "這隻貓長得胖胖的，很可愛。", "at": [5], "z": ["ㄓㄜˋ", "ㄓ", "ㄇㄠ", "ㄓㄤˇ", "˙ㄉㄜ", "ㄆㄤˋ", "ㄆㄤˋ", "˙ㄉㄜ", "", "ㄏㄣˇ", "ㄎㄜˇ", "ㄞˋ", ""]},
+    {"id": "s12", "q": "請在考卷上寫下你的明字。", "wrong": "明", "a": "名", "full": "請在考卷上寫下你的名字。", "at": [9], "z": ["ㄑㄧㄥˇ", "ㄗㄞˋ", "ㄎㄠˇ", "ㄐㄩㄢˋ", "ㄕㄤˋ", "ㄒㄧㄝˇ", "ㄒㄧㄚˋ", "ㄋㄧˇ", "˙ㄉㄜ", "ㄇㄧㄥˊ", "ㄗˋ", ""]},
+    {"id": "s13", "q": "他最喜歡吃鹹鹹的海台。", "wrong": "台", "a": "苔", "full": "他最喜歡吃鹹鹹的海苔。", "at": [9], "z": ["ㄊㄚ", "ㄗㄨㄟˋ", "ㄒㄧˇ", "ㄏㄨㄢ", "ㄔ", "ㄒㄧㄢˊ", "ㄒㄧㄢˊ", "˙ㄉㄜ", "ㄏㄞˇ", "ㄊㄞˊ", ""]},
+    {"id": "s14", "q": "早餐吃一顆雞但對身體很好。", "wrong": "但", "a": "蛋", "full": "早餐吃一顆雞蛋對身體很好。", "at": [6], "z": ["ㄗㄠˇ", "ㄘㄢ", "ㄔ", "ㄧˋ", "ㄎㄜ", "ㄐㄧ", "ㄉㄢˋ", "ㄉㄨㄟˋ", "ㄕㄣ", "ㄊㄧˇ", "ㄏㄣˇ", "ㄏㄠˇ", ""]},
+    {"id": "s15", "q": "多吃青疏對身體有益。", "wrong": "疏", "a": "蔬", "full": "多吃青蔬對身體有益。", "at": [3], "z": ["ㄉㄨㄛ", "ㄔ", "ㄑㄧㄥ", "ㄕㄨ", "ㄉㄨㄟˋ", "ㄕㄣ", "ㄊㄧˇ", "ㄧㄡˇ", "ㄧˋ", ""]},
+    {"id": "s16", "q": "這些玩具同同都要收好。", "wrong": "同", "a": "通", "full": "這些玩具通通都要收好。", "at": [4, 5], "z": ["ㄓㄜˋ", "ㄒㄧㄝ", "ㄨㄢˊ", "ㄐㄩˋ", "ㄊㄨㄥ", "ㄊㄨㄥ", "ㄉㄡ", "ㄧㄠˋ", "ㄕㄡ", "ㄏㄠˇ", ""]},
+    {"id": "s17", "q": "窗外正下著系細的小雨。", "wrong": "系", "a": "細", "full": "窗外正下著細細的小雨。", "at": [5], "z": ["ㄔㄨㄤ", "ㄨㄞˋ", "ㄓㄥˋ", "ㄒㄧㄚˋ", "˙ㄓㄜ", "ㄒㄧˋ", "ㄒㄧˋ", "˙ㄉㄜ", "ㄒㄧㄠˇ", "ㄩˇ", ""]},
+    {"id": "s18", "q": "空氣中散發著旦旦的花香。", "wrong": "旦", "a": "淡", "full": "空氣中散發著淡淡的花香。", "at": [6, 7], "z": ["ㄎㄨㄥ", "ㄑㄧˋ", "ㄓㄨㄥ", "ㄙㄢˋ", "ㄈㄚ", "˙ㄓㄜ", "ㄉㄢˋ", "ㄉㄢˋ", "˙ㄉㄜ", "ㄏㄨㄚ", "ㄒㄧㄤ", ""]}
   ]
 }
 
@@ -1350,7 +1062,7 @@ const QUESTIONS_DB = {
         
 
         
-const CHAR_ZHUYIN = {"黃":"ㄏㄨㄤˊ","色":"ㄙㄜˋ","橫":"ㄏㄥˊ","共":"ㄍㄨㄥˋ","沖":"ㄔㄨㄥ","澡":"ㄗㄠˇ","充":"ㄔㄨㄥ","種":"ㄓㄨㄥˇ","燥":"ㄗㄠˋ","操":"ㄘㄠ","蘿":"ㄌㄨㄛˊ","蔔":"ㄅㄛˊ","羅":"ㄌㄨㄛˊ","邏":"ㄌㄨㄛˊ","卜":"ㄅㄨˇ","補":"ㄅㄨˇ","哪":"˙ㄋㄚ","裡":"ㄌㄧˇ","那":"ㄋㄚˋ","內":"ㄋㄟˋ","一":"ㄧ","粒":"ㄌㄧˋ","立":"ㄌㄧˋ","力":"ㄌㄧˋ","熱":"ㄖㄜˋ","水":"ㄕㄨㄟˇ","熟":"ㄕㄡˊ","勢":"ㄕˋ","浴":"ㄩˋ","室":"ㄕˋ","俗":"ㄙㄨˊ","谷":"ㄍㄨˇ","蒸":"ㄓㄥ","真":"ㄓㄣ","整":"ㄓㄥˇ","胖":"ㄆㄢˊ","伴":"ㄅㄢˋ","判":"ㄆㄢˋ","名":"ㄇㄧㄥˊ","字":"ㄗˋ","明":"ㄇㄧㄥˊ","民":"ㄇㄧㄣˊ","海":"ㄏㄞˇ","苔":"ㄊㄞˊ","抬":"ㄊㄞˊ","台":"ㄊㄞˊ","雞":"ㄐㄧ","蛋":"ㄉㄢˋ","但":"ㄉㄢˋ","旦":"ㄉㄢˋ","蔬":"ㄕㄨ","菜":"ㄘㄞˋ","疏":"ㄕㄨ","舒":"ㄕㄨ","通":"ㄊㄨㄥ","桶":"ㄊㄨㄥˇ","同":"ㄊㄨㄥˊ","細":"ㄒㄧˋ","系":"ㄒㄧˋ","習":"ㄒㄧˊ","淡":"ㄉㄢˋ","談":"ㄊㄢˊ","妹":"ㄇㄟˋ","穿":"ㄔㄨㄢ","著":"ㄓㄨˋ","件":"ㄐㄧㄢˋ","皇":"ㄏㄨㄤˊ","的":"ㄉㄧˊ","洋":"ㄧㄤˊ","裝":"ㄓㄨㄤ","運":"ㄩㄣˋ","動":"ㄉㄨㄥˋ","完":"ㄨㄢˊ","後":"ㄏㄡˋ","個":"ㄍㄜˋ","服":"ㄈㄨˊ","洗":"ㄒㄧˇ","時":"ㄕˊ","要":"ㄧㄠ","小":"ㄒㄧㄠˇ","心":"ㄒㄧㄣ","地":"ㄉㄧˋ","板":"ㄅㄢˇ","濕":"ㄕ","滑":"ㄏㄨㄚˊ","這":"ㄓㄜˋ","道":"ㄉㄠˋ","排":"ㄆㄞˊ","骨":"ㄍㄨˇ","湯":"ㄊㄤ","味":"ㄨㄟˋ","很":"ㄏㄣˇ","鮮":"ㄒㄧㄢ","甜":"ㄊㄧㄢˊ","兔":"ㄊㄨˋ","子":"˙ㄗ","最":"ㄗㄨㄟˋ","喜":"ㄒㄧˇ","歡":"ㄏㄨㄢ","吃":"ㄔ","紅":"ㄏㄨㄥˊ","了":"˙ㄌㄜ","請":"ㄑㄧㄥˇ","問":"ㄨㄣˋ","圖":"ㄊㄨˊ","書":"ㄕㄨ","館":"ㄍㄨㄢˇ","在":"ㄗㄞˋ","桌":"ㄓㄨㄛ","上":"ㄕㄤˋ","掉":"ㄉㄧㄠˋ","米":"ㄇㄧˇ","飯":"ㄈㄢˋ","冬":"ㄉㄨㄥ","天":"ㄊㄧㄢ","讓":"ㄖㄤˋ","人":"ㄖㄣˊ","放":"ㄈㄤˋ","鬆":"ㄙㄨㄥ","家":"ㄐㄧㄚ","剛":"ㄍㄤ","打":"ㄉㄚˇ","掃":"ㄙㄠˋ","乾":"ㄍㄢ","淨":"ㄐㄧㄥˋ","媽":"ㄇㄚ","廚":"ㄔㄨˊ","房":"ㄈㄤˊ","饅":"ㄇㄢˊ","頭":"ㄊㄡˊ","隻":"ㄓ","貓":"ㄇㄠ","長":"ㄓㄤˇ","得":"ㄉㄜˊ","可":"ㄎㄜˋ","愛":"ㄞˋ","考":"ㄎㄠˇ","卷":"ㄐㄩㄢˋ","寫":"ㄒㄧㄝˇ","下":"ㄒㄧㄚˋ","你":"ㄋㄧˇ","他":"ㄊㄚ","鹹":"ㄒㄧㄢˊ","早":"ㄗㄠˇ","餐":"ㄘㄢ","顆":"ㄎㄜ","對":"ㄉㄨㄟˋ","身":"ㄕㄣ","體":"ㄊㄧˇ","好":"ㄏㄠˇ","多":"ㄉㄨㄛ","青":"ㄑㄧㄥ","有":"ㄧㄡˋ","益":"ㄧˋ","些":"ㄒㄧㄝ","玩":"ㄨㄢˊ","具":"ㄐㄩˋ","都":"ㄉㄡ","收":"ㄕㄡ","窗":"ㄔㄨㄤ","外":"ㄨㄞˋ","正":"ㄓㄥˋ","雨":"ㄩˇ","空":"ㄎㄨㄥ","氣":"ㄑㄧˋ","中":"ㄓㄨㄥ","散":"ㄙㄢˋ","發":"ㄈㄚ","花":"ㄏㄨㄚ","香":"ㄒㄧㄤ"};
+const CHAR_ZHUYIN = {"一":"ㄧ","上":"ㄕㄤˋ","下":"ㄒㄧㄚˋ","中":"ㄓㄨㄥ","乾":"ㄍㄢ","了":"˙ㄌㄜ","些":"ㄒㄧㄝ","人":"ㄖㄣˊ","他":"ㄊㄚ","件":"ㄐㄧㄢˋ","伴":"ㄅㄢˋ","但":"ㄉㄢˋ","你":"ㄋㄧˇ","俗":"ㄙㄨˊ","個":"ㄍㄜˋ","充":"ㄔㄨㄥ","兔":"ㄊㄨˋ","共":"ㄍㄨㄥˋ","具":"ㄐㄩˋ","冬":"ㄉㄨㄥ","判":"ㄆㄢˋ","剛":"ㄍㄤ","力":"ㄌㄧˋ","動":"ㄉㄨㄥˋ","勢":"ㄕˋ","卜":"ㄅㄨˇ","卷":"ㄐㄩㄢˋ","可":"ㄎㄜˇ","台":"ㄊㄞˊ","吃":"ㄔ","同":"ㄊㄨㄥˊ","名":"ㄇㄧㄥˊ","味":"ㄨㄟˋ","哪":"ㄋㄚˇ","問":"ㄨㄣˋ","喜":"ㄒㄧˇ","圖":"ㄊㄨˊ","在":"ㄗㄞˋ","地":"ㄉㄧˋ","外":"ㄨㄞˋ","多":"ㄉㄨㄛ","天":"ㄊㄧㄢ","好":"ㄏㄠˇ","妹":"ㄇㄟˋ","娜":"ㄋㄚˋ","媽":"ㄇㄚ","子":"ㄗˇ","字":"ㄗˋ","完":"ㄨㄢˊ","室":"ㄕˋ","家":"ㄐㄧㄚ","寫":"ㄒㄧㄝˇ","對":"ㄉㄨㄟˋ","小":"ㄒㄧㄠˇ","廚":"ㄔㄨˊ","征":"ㄓㄥ","很":"ㄏㄣˇ","後":"ㄏㄡˋ","得":"ㄉㄜˊ","心":"ㄒㄧㄣ","愛":"ㄞˋ","房":"ㄈㄤˊ","打":"ㄉㄚˇ","抬":"ㄊㄞˊ","拿":"ㄋㄚˊ","掃":"ㄙㄠˇ","掉":"ㄉㄧㄠˋ","排":"ㄆㄞˊ","操":"ㄘㄠ","收":"ㄕㄡ","放":"ㄈㄤˋ","散":"ㄙㄢˋ","整":"ㄓㄥˇ","旦":"ㄉㄢˋ","早":"ㄗㄠˇ","明":"ㄇㄧㄥˊ","時":"ㄕˊ","書":"ㄕㄨ","最":"ㄗㄨㄟˋ","有":"ㄧㄡˇ","服":"ㄈㄨˊ","板":"ㄅㄢˇ","桌":"ㄓㄨㄛ","桶":"ㄊㄨㄥˇ","橫":"ㄏㄥˊ","歡":"ㄏㄨㄢ","正":"ㄓㄥˋ","民":"ㄇㄧㄣˊ","氣":"ㄑㄧˋ","水":"ㄕㄨㄟˇ","沖":"ㄔㄨㄥ","洋":"ㄧㄤˊ","洗":"ㄒㄧˇ","浴":"ㄩˋ","海":"ㄏㄞˇ","淡":"ㄉㄢˋ","淨":"ㄐㄧㄥˋ","湯":"ㄊㄤ","滑":"ㄏㄨㄚˊ","澡":"ㄗㄠˇ","濕":"ㄕ","熟":"ㄕㄡˊ","熱":"ㄖㄜˋ","燥":"ㄗㄠˋ","玩":"ㄨㄢˊ","甜":"ㄊㄧㄢˊ","疏":"ㄕㄨ","發":"ㄈㄚ","的":"˙ㄉㄜ","皇":"ㄏㄨㄤˊ","益":"ㄧˋ","真":"ㄓㄣ","種":"ㄓㄨㄥˇ","空":"ㄎㄨㄥ","穿":"ㄔㄨㄢ","窗":"ㄔㄨㄤ","立":"ㄌㄧˋ","米":"ㄇㄧˇ","粒":"ㄌㄧˋ","系":"ㄒㄧˋ","紅":"ㄏㄨㄥˊ","細":"ㄒㄧˋ","羅":"ㄌㄨㄛˊ","習":"ㄒㄧˊ","考":"ㄎㄠˇ","胖":"ㄆㄤˋ","舒":"ㄕㄨ","色":"ㄙㄜˋ","花":"ㄏㄨㄚ","苔":"ㄊㄞˊ","菜":"ㄘㄞˋ","著":"˙ㄓㄜ","蒸":"ㄓㄥ","蔔":"ㄅㄛˊ","蔬":"ㄕㄨ","蘿":"ㄌㄨㄛˊ","蛋":"ㄉㄢˋ","補":"ㄅㄨˇ","裝":"ㄓㄨㄤ","裡":"ㄌㄧˇ","要":"ㄧㄠˋ","談":"ㄊㄢˊ","請":"ㄑㄧㄥˇ","讓":"ㄖㄤˋ","谷":"ㄍㄨˇ","貓":"ㄇㄠ","身":"ㄕㄣ","這":"ㄓㄜˋ","通":"ㄊㄨㄥ","運":"ㄩㄣˋ","道":"ㄉㄠˋ","邏":"ㄌㄨㄛˊ","那":"ㄋㄚˋ","都":"ㄉㄡ","長":"ㄔㄤˊ","隻":"ㄓ","雞":"ㄐㄧ","雨":"ㄩˇ","青":"ㄑㄧㄥ","頭":"ㄊㄡˊ","顆":"ㄎㄜ","飯":"ㄈㄢˋ","餐":"ㄘㄢ","館":"ㄍㄨㄢˇ","饅":"ㄇㄢˊ","香":"ㄒㄧㄤ","骨":"ㄍㄨˇ","體":"ㄊㄧˇ","鬆":"ㄙㄨㄥ","鮮":"ㄒㄧㄢ","鹹":"ㄒㄧㄢˊ","黃":"ㄏㄨㄤˊ"};
 
         const gameState = {
             studentName: '',
@@ -1391,7 +1103,7 @@ currentSelectedSpan: null
             document.documentElement.style.setProperty('--game-font-scale', scale);
             document.getElementById('fontPreviewText').style.fontSize = `calc(1.5rem * ${scale})`;
         }
-        function testVoice(text) { updateVoiceSettings(); speak(text); }
+        function testVoice(text) { speak(text); }
 
         function selectMechanic(mech) {
             gameState.mechanic = mech;
@@ -1432,7 +1144,7 @@ currentSelectedSpan: null
                         const ans = gameState.userAnswers[i];
                         if (ans) {
                             const q = gameState.questions[i];
-                            let isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.q[ans.charIndex] === q.wrong);
+                            let isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.at.includes(ans.charIndex));
                             if (!isCorrect) isWrong = true;
                         } else isWrong = true;
                     }
@@ -1529,9 +1241,9 @@ currentSelectedSpan: null
             const toneHtml = tone === '˙' ? '<span class="zhuyin-neutral" aria-hidden="true">˙</span>' : tone && tone !== 'ˉ' ? '<span class="zhuyin-tone" aria-hidden="true">' + escapeHtml(tone) + '</span>' : '';
             return '<span class="zhuyin-syllable" role="img" aria-label="' + escapeHtml(syllable) + '" style="--stack-top:' + stackTop + 'em;--tone-top:' + toneTop + 'em"><span class="zhuyin-stack" aria-hidden="true">' + stack + '</span>' + toneHtml + '</span>';
         }
-        function renderAnnotatedText(text) {
-            return Array.from(String(text ?? '')).map((char) => {
-                const zhuyin = gameState.showZhuyin ? String(CHAR_ZHUYIN[char] || '') : '';
+        function renderAnnotatedText(text, z = []) {
+            return Array.from(String(text ?? '')).map((char, i) => {
+                const zhuyin = gameState.showZhuyin ? String(z[i] || CHAR_ZHUYIN[char] || '') : '';
                 if (!zhuyin || !/[\u3400-\u9fff\uF900-\uFAFF]/.test(char)) return escapeHtml(char);
                 return '<span class="zhuyin-char"><span class="zhuyin-base">' + escapeHtml(char) + '</span>' + renderZhuyinSyllable(zhuyin) + '</span>';
             }).join('');
@@ -1539,15 +1251,16 @@ currentSelectedSpan: null
         function renderZhuyinPlaceholder(placeholderHtml, char) {
             return placeholderHtml;
         }
-        function renderQuestionTextWithPlaceholders(text, placeholderHtml, placeholderChar = '') {
+        function renderQuestionTextWithPlaceholders(text, placeholderHtml, placeholderChar = '', z = []) {
             const value = String(text ?? '');
             const pattern = /(?:\[\s*\]|［\s*］)/g;
-            let output = '', last = 0, match;
+            let output = '', last = 0, match, k = 0;
             while ((match = pattern.exec(value))) {
-                output += renderAnnotatedText(value.slice(last, match.index)) + renderZhuyinPlaceholder(placeholderHtml, placeholderChar);
+                output += renderAnnotatedText(value.slice(last, match.index), z.slice(k)) + renderZhuyinPlaceholder(placeholderHtml, placeholderChar);
+                k += match.index - last + 1;
                 last = pattern.lastIndex;
             }
-            return output + renderAnnotatedText(value.slice(last));
+            return output + renderAnnotatedText(value.slice(last), z.slice(k));
         }
 function renderWordQ(q) {
             const container = document.getElementById('wordContainer');
@@ -1561,9 +1274,9 @@ function renderWordQ(q) {
                 const res = gameState.results[gameState.currentIndex];
                 if (res && res.isCorrect) { answerText = q.a; isCorrect = true; }
             }
-            const answerHtml = answerText ? '<span style="color:' + (isCorrect ? '#4CAF50' : '#26A69A') + '">' + renderAnnotatedText(answerText) + '</span>' : '';
+            const answerHtml = answerText ? '<span style="color:' + (isCorrect ? '#4CAF50' : '#26A69A') + '">' + renderAnnotatedText(answerText, answerText === q.a ? [q.z[q.at[0]]] : []) + '</span>' : '';
             const placeholderHtml = '<span class="word-placeholder">' + answerHtml + '</span>';
-            container.innerHTML = renderQuestionTextWithPlaceholders(q.q, placeholderHtml, q.a);
+            container.innerHTML = renderQuestionTextWithPlaceholders(q.q, placeholderHtml, q.a, q.z);
             if (gameState.enableSpeech) {
                 const icon = document.createElement('span');
                 icon.className = 'speaker-icon'; icon.textContent = '🔊';
@@ -1576,7 +1289,7 @@ function renderWordQ(q) {
             if (!gameState.optionOrders[q.id]) gameState.optionOrders[q.id] = shuffleArray([...(q.options || [])]);
             gameState.optionOrders[q.id].forEach(opt => {
                 const btn = document.createElement('button');
-                btn.className = 'option-btn'; btn.innerHTML = renderAnnotatedText(opt);
+                btn.className = 'option-btn'; btn.innerHTML = renderAnnotatedText(opt, opt === q.a ? [q.z[q.at[0]]] : []);
                 if (gameState.mechanic === 'exam') {
                     if (gameState.userAnswers[gameState.currentIndex]?.userAnswer === opt) btn.classList.add('selected-exam');
                     btn.onclick = () => { gameState.userAnswers[gameState.currentIndex] = {questionId: q.id, userAnswer: opt}; renderQuestion(); };
@@ -1603,14 +1316,14 @@ function renderWordQ(q) {
             let isCorrectChallenge = gameState.mechanic === 'challenge' && gameState.results[gameState.currentIndex]?.isCorrect;
             q.q.split('').forEach((char, charIdx) => {
                 const span = document.createElement('span');
-                span.className = 'sentence-char'; span.innerHTML = renderAnnotatedText(char);
+                span.className = 'sentence-char'; span.innerHTML = renderAnnotatedText(char, q.at.includes(charIdx) ? [] : [q.z[charIdx]]);
                 if (gameState.mechanic === 'exam') {
                     const saved = gameState.userAnswers[gameState.currentIndex];
                     if (saved && saved.charIndex === charIdx) { span.innerHTML = renderAnnotatedText(saved.userAnswer); span.classList.add('exam-modified'); }
                     span.onclick = () => openCorrectionModal(q, char, charIdx, span);
                 } else {
                     if (isCorrectChallenge) {
-                        if (char === q.wrong) { span.innerHTML = renderAnnotatedText(q.a); span.classList.add('challenge-corrected'); }
+                        if (q.at.includes(charIdx)) { span.innerHTML = renderAnnotatedText(q.a, [q.z[q.at[0]]]); span.classList.add('challenge-corrected'); }
                     } else span.onclick = () => handleChallengeSentenceClick(q, char, charIdx, span);
                 }
                 container.appendChild(span);
@@ -1625,7 +1338,7 @@ function renderWordQ(q) {
                 gameState.isLocked = true; btn.classList.add('correct');
                 if (placeholders.length) {
                     placeholders.forEach((placeholder) => {
-                        placeholder.innerHTML = '<span style="color:#4CAF50">' + renderAnnotatedText(opt) + '</span>';
+                        placeholder.innerHTML = '<span style="color:#4CAF50">' + renderAnnotatedText(opt, [q.z[q.at[0]]]) + '</span>';
                         placeholder.style.borderBottom = 'none';
                     });
                 }
@@ -1652,7 +1365,7 @@ function renderWordQ(q) {
         }
         function handleChallengeSentenceClick(q, char, idx, span) {
             if (gameState.isLocked) return;
-            if (char === q.wrong) {
+            if (q.at.includes(idx)) {
                 span.classList.add('selected-error');
                 openCorrectionModal(q, char, idx, span);
             } else {
@@ -1681,7 +1394,7 @@ function renderWordQ(q) {
                 const val = input.value.trim(); if (!val) return;
                 if (gameState.mechanic === 'challenge') {
                     if (val === q.a) {
-                        spanElement.innerHTML = renderAnnotatedText(val); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
+                        spanElement.innerHTML = renderAnnotatedText(val, [q.z[q.at[0]]]); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
                         if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:true, passedOnFirstTry:true};
                         else gameState.results[gameState.currentIndex].isCorrect = true;
                         if (gameState.enableSpeech) speak(q.speakFull || q.full, () => setTimeout(nextQuestionChallenge, 500));
@@ -1719,7 +1432,7 @@ function renderWordQ(q) {
                     const ans = gameState.userAnswers[idx];
                     if (ans) {
                         userVal = ans.userAnswer;
-                        isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.q[ans.charIndex] === q.wrong);
+                        isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.at.includes(ans.charIndex));
                     }
                 }
                 if (isCorrect) correctCount++;

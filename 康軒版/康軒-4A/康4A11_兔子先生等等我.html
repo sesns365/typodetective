@@ -220,9 +220,9 @@
         .zhuyin-syllable {
             display: inline-block;
             position: relative;
-            width: 1.55em;
+            width: 1.9em;
             height: 4em;
-            flex: 0 0 1.55em;
+            flex: 0 0 1.9em;
             vertical-align: middle;
             font-size: 0.42em;
             line-height: 1;
@@ -250,8 +250,8 @@
         }
         .zhuyin-tone {
             position: absolute;
-            left: 1.25em;
-            top: calc(var(--tone-top) - 0.35em);
+            left: 1.5em;
+            top: calc(var(--tone-top) - 0.62em);
             width: 0.7em;
             line-height: 1;
             text-align: center;
@@ -720,6 +720,11 @@
 
 
     </style>
+<style id="zhuyin-final-side-layout">
+        /* 直式注音的聲調與最後符號保持清楚間距 */
+        .zhuyin-syllable { width: 2.1em !important; flex-basis: 2.1em !important; }
+        .zhuyin-syllable > .zhuyin-tone { left: 1.7em !important; top: calc(var(--tone-top) - 0.62em) !important; }
+</style>
 <style id="zhuyin-tone-last-symbol">
         /* 聲調放在最後一個注音符號的右上角 */
         .zhuyin-syllable > .zhuyin-tone { left: 1.1em !important; top: calc(var(--tone-top) + 0.4em) !important; }
@@ -825,15 +830,15 @@
         <h2 class="text-2xl font-bold text-gray-700 mb-4 text-center">⚙️ 設定</h2>
         
         <div class="bg-gray-50 p-4 rounded-xl border border-gray-200 mb-6 text-left">
-            <div class="flex items-center justify-between mb-3">
-                <span class="text-lg font-bold text-gray-600">🔤 逐字注音</span>
+                                                                        <div class="flex items-center justify-between mb-3">
+                <span class="text-lg font-bold text-gray-600">🔤 注音顯示</span>
                 <label class="flex items-center cursor-pointer">
-                    <input type="checkbox" id="enableZhuyin" class="form-checkbox h-5 w-5 text-teal-600 rounded" onchange="updateZhuyinSettings()">
-                    <span class="ml-2 text-gray-700 font-bold">開啟逐字注音</span>
+                    <input type="checkbox" id="showZhuyin" class="form-checkbox h-5 w-5 text-teal-600 rounded" onchange="updateZhuyinSettings()">
+                    <span class="ml-2 text-gray-700 font-bold">顯示每字注音</span>
                 </label>
             </div>
-            <p class="text-sm text-gray-500 mb-3">開啟後，題目、句子與選項中的每個字都會顯示注音。</p>
-            <select id="voiceSelect" class="select-style w-full border-gray-300 mb-3 h-10 py-1 text-base"></select>
+            <p class="text-sm text-gray-500 mb-3">開啟後，題目、句子與選項中的每個字都會在右側顯示台灣注音。</p>
+<select id="voiceSelect" class="select-style w-full border-gray-300 mb-3 h-10 py-1 text-base"></select>
             <div class="flex items-center bg-gray-100 rounded-lg p-2 mb-3">
                 <span class="text-sm font-bold text-gray-500 mr-2">語速</span>
                 <input type="range" id="rateRange" min="0.5" max="2.0" step="0.1" value="1.0" class="flex-1 accent-teal-600" onchange="updateRateLabel()">
@@ -1010,36 +1015,42 @@
             return arr;
         }
 const QUESTIONS_DB = {
-  word: [
-    { id: "w1", q: "[]心", options: ["備","背","被"], a: "背", full: "背心" },
-    { id: "w2", q: "懷[]", options: ["表","標","錶"], a: "錶", full: "懷錶" },
-    { id: "w3", q: "上[]", options: ["瑣","鎖","所"], a: "鎖", full: "上鎖" },
-    { id: "w4", q: "[]匙", options: ["岳","鑰","藥"], a: "鑰", full: "鑰匙" },
-    { id: "w5", q: "鑰[]", options: ["是","匙","池"], a: "匙", full: "鑰匙" },
-    { id: "w6", q: "果[]", options: ["什","十","汁"], a: "汁", full: "果汁" },
-    { id: "w7", q: "標[]", options: ["世","市","示"], a: "示", full: "標示" },
-    { id: "w8", q: "[]不及待", options: ["魄","迫","破"], a: "迫", full: "迫不及待" },
-    { id: "w9", q: "口[]", options: ["帶","袋","代"], a: "袋", full: "口袋" },
-    { id: "w10", q: "[]子", options: ["合","和","盒"], a: "盒", full: "盒子" },
-    { id: "w11", q: "[]子", options: ["善","珊","扇"], a: "扇", full: "扇子" },
-    { id: "w12", q: "[]到", options: ["池","遲","持"], a: "遲", full: "遲到" }
+  "word": [
+    {"id": "w1", "q": "[]心", "options": ["備", "被", "背"], "a": "背", "full": "背心", "at": [0], "z": ["ㄅㄟˋ", "ㄒㄧㄣ"]},
+    {"id": "w2", "q": "懷[]", "options": ["標", "表", "錶"], "a": "錶", "full": "懷錶", "at": [1], "z": ["ㄏㄨㄞˊ", "ㄅㄧㄠˇ"]},
+    {"id": "w3", "q": "上[]", "options": ["所", "鎖", "瑣"], "a": "鎖", "full": "上鎖", "at": [1], "z": ["ㄕㄤˋ", "ㄙㄨㄛˇ"]},
+    {"id": "w4", "q": "[]匙", "options": ["藥", "鑰", "岳"], "a": "鑰", "full": "鑰匙", "at": [0], "z": ["ㄧㄠˋ", "˙ㄕ"]},
+    {"id": "w5", "q": "鑰[]", "options": ["是", "池", "匙"], "a": "匙", "full": "鑰匙", "at": [1], "z": ["ㄧㄠˋ", "˙ㄕ"]},
+    {"id": "w6", "q": "果[]", "options": ["汁", "什", "十"], "a": "汁", "full": "果汁", "at": [1], "z": ["ㄍㄨㄛˇ", "ㄓ"]},
+    {"id": "w7", "q": "標[]", "options": ["市", "示", "世"], "a": "示", "full": "標示", "at": [1], "z": ["ㄅㄧㄠ", "ㄕˋ"]},
+    {"id": "w8", "q": "[]不及待", "options": ["魄", "破", "迫"], "a": "迫", "full": "迫不及待", "at": [0], "z": ["ㄆㄛˋ", "ㄅㄨˋ", "ㄐㄧˊ", "ㄉㄞˋ"]},
+    {"id": "w9", "q": "口[]", "options": ["代", "袋", "帶"], "a": "袋", "full": "口袋", "at": [1], "z": ["ㄎㄡˇ", "ㄉㄞˋ"]},
+    {"id": "w10", "q": "[]子", "options": ["合", "和", "盒"], "a": "盒", "full": "盒子", "at": [0], "z": ["ㄏㄜˊ", "˙ㄗ"]},
+    {"id": "w11", "q": "[]子", "options": ["扇", "珊", "善"], "a": "扇", "full": "扇子", "at": [0], "z": ["ㄕㄢˋ", "˙ㄗ"]},
+    {"id": "w12", "q": "[]到", "options": ["持", "遲", "池"], "a": "遲", "full": "遲到", "at": [0], "z": ["ㄔˊ", "ㄉㄠˋ"]}
   ],
-  sentence: [
-    { id: "s1", q: "他在運動後穿上了一件藍色的備心。", wrong: "備", a: "背", full: "他在運動後穿上了一件藍色的背心。" },
-    { id: "s2", q: "爺爺有一只傳承下來的古董懷表。", wrong: "表", a: "錶", full: "爺爺有一只傳承下來的古董懷錶。" },
-    { id: "s3", q: "出門前別忘了把門窗都上所。", wrong: "所", a: "鎖", full: "出門前別忘了把門窗都上鎖。" },
-    { id: "s4", q: "我不小心把家裡的藥匙弄丟了。", wrong: "藥", a: "鑰", full: "我不小心把家裡的鑰匙弄丟了。" },
-    { id: "s5", q: "這副鑰池的形狀非常特別。", wrong: "池", a: "匙", full: "這副鑰匙的形狀非常特別。" },
-    { id: "s6", q: "現榨的果十含有豐富的維他命。", wrong: "十", a: "汁", full: "現榨的果汁含有豐富的維他命。" },
-    { id: "s7", q: "路口有明顯的交通標世提醒路人。", wrong: "世", a: "示", full: "路口有明顯的交通標示提醒路人。" },
-    { id: "s8", q: "看到美食，他破不及待地想吃一口。", wrong: "破", a: "迫", full: "看到美食，他迫不及待地想吃一口。" },
-    { id: "s9", q: "我把零錢放在外套的口帶裡。", wrong: "帶", a: "袋", full: "我把零錢放在外套的口袋裡。" },
-    { id: "s10", q: "桌上放著一個裝滿禮物的合子。", wrong: "合", a: "盒", full: "桌上放著一個裝滿禮物的盒子。" },
-    { id: "s11", q: "夏天的午後，爺爺拿著善子在樹下乘涼。", wrong: "善", a: "扇", full: "夏天的午後，爺爺拿著扇子在樹下乘涼。" },
-    { id: "s12", q: "因為塞車的關係，他今天上班持到了。", wrong: "持", a: "遲", full: "因為塞車的關係，他今天上班遲到了。" }
+  "sentence": [
+    {"id": "s1", "q": "他在運動後穿上了一件藍色的備心。", "wrong": "備", "a": "背", "full": "他在運動後穿上了一件藍色的背心。", "at": [13], "z": ["ㄊㄚ", "ㄗㄞˋ", "ㄩㄣˋ", "ㄉㄨㄥˋ", "ㄏㄡˋ", "ㄔㄨㄢ", "ㄕㄤˋ", "˙ㄌㄜ", "ㄧˊ", "ㄐㄧㄢˋ", "ㄌㄢˊ", "ㄙㄜˋ", "˙ㄉㄜ", "ㄅㄟˋ", "ㄒㄧㄣ", ""]},
+    {"id": "s2", "q": "爺爺有一只傳承下來的古董懷表。", "wrong": "表", "a": "錶", "full": "爺爺有一只傳承下來的古董懷錶。", "at": [13], "z": ["ㄧㄝˊ", "˙ㄧㄝ", "ㄧㄡˇ", "ㄧˋ", "ㄓˇ", "ㄔㄨㄢˊ", "ㄔㄥˊ", "ㄒㄧㄚˋ", "ㄌㄞˊ", "˙ㄉㄜ", "ㄍㄨˇ", "ㄉㄨㄥˇ", "ㄏㄨㄞˊ", "ㄅㄧㄠˇ", ""]},
+    {"id": "s3", "q": "出門前別忘了把門窗都上所。", "wrong": "所", "a": "鎖", "full": "出門前別忘了把門窗都上鎖。", "at": [11], "z": ["ㄔㄨ", "ㄇㄣˊ", "ㄑㄧㄢˊ", "ㄅㄧㄝˊ", "ㄨㄤˋ", "˙ㄌㄜ", "ㄅㄚˇ", "ㄇㄣˊ", "ㄔㄨㄤ", "ㄉㄡ", "ㄕㄤˋ", "ㄙㄨㄛˇ", ""]},
+    {"id": "s4", "q": "我不小心把家裡的藥匙弄丟了。", "wrong": "藥", "a": "鑰", "full": "我不小心把家裡的鑰匙弄丟了。", "at": [8], "z": ["ㄨㄛˇ", "ㄅㄨˋ", "ㄒㄧㄠˇ", "ㄒㄧㄣ", "ㄅㄚˇ", "ㄐㄧㄚ", "ㄌㄧˇ", "˙ㄉㄜ", "ㄧㄠˋ", "˙ㄕ", "ㄋㄨㄥˋ", "ㄉㄧㄡ", "˙ㄌㄜ", ""]},
+    {"id": "s5", "q": "這副鑰池的形狀非常特別。", "wrong": "池", "a": "匙", "full": "這副鑰匙的形狀非常特別。", "at": [3], "z": ["ㄓㄜˋ", "ㄈㄨˋ", "ㄧㄠˋ", "˙ㄕ", "˙ㄉㄜ", "ㄒㄧㄥˊ", "ㄓㄨㄤˋ", "ㄈㄟ", "ㄔㄤˊ", "ㄊㄜˋ", "ㄅㄧㄝˊ", ""]},
+    {"id": "s6", "q": "現榨的果十含有豐富的維他命。", "wrong": "十", "a": "汁", "full": "現榨的果汁含有豐富的維他命。", "at": [4], "z": ["ㄒㄧㄢˋ", "ㄓㄚˋ", "˙ㄉㄜ", "ㄍㄨㄛˇ", "ㄓ", "ㄏㄢˊ", "ㄧㄡˇ", "ㄈㄥ", "ㄈㄨˋ", "˙ㄉㄜ", "ㄨㄟˊ", "ㄊㄚ", "ㄇㄧㄥˋ", ""]},
+    {"id": "s7", "q": "路口有明顯的交通標世提醒路人。", "wrong": "世", "a": "示", "full": "路口有明顯的交通標示提醒路人。", "at": [9], "z": ["ㄌㄨˋ", "ㄎㄡˇ", "ㄧㄡˇ", "ㄇㄧㄥˊ", "ㄒㄧㄢˇ", "˙ㄉㄜ", "ㄐㄧㄠ", "ㄊㄨㄥ", "ㄅㄧㄠ", "ㄕˋ", "ㄊㄧˊ", "ㄒㄧㄥˇ", "ㄌㄨˋ", "ㄖㄣˊ", ""]},
+    {"id": "s8", "q": "看到美食，他破不及待地想吃一口。", "wrong": "破", "a": "迫", "full": "看到美食，他迫不及待地想吃一口。", "at": [6], "z": ["ㄎㄢˋ", "ㄉㄠˋ", "ㄇㄟˇ", "ㄕˊ", "", "ㄊㄚ", "ㄆㄛˋ", "ㄅㄨˋ", "ㄐㄧˊ", "ㄉㄞˋ", "˙ㄉㄜ", "ㄒㄧㄤˇ", "ㄔ", "ㄧˋ", "ㄎㄡˇ", ""]},
+    {"id": "s9", "q": "我把零錢放在外套的口帶裡。", "wrong": "帶", "a": "袋", "full": "我把零錢放在外套的口袋裡。", "at": [10], "z": ["ㄨㄛˇ", "ㄅㄚˇ", "ㄌㄧㄥˊ", "ㄑㄧㄢˊ", "ㄈㄤˋ", "ㄗㄞˋ", "ㄨㄞˋ", "ㄊㄠˋ", "˙ㄉㄜ", "ㄎㄡˇ", "ㄉㄞˋ", "ㄌㄧˇ", ""]},
+    {"id": "s10", "q": "桌上放著一個裝滿禮物的合子。", "wrong": "合", "a": "盒", "full": "桌上放著一個裝滿禮物的盒子。", "at": [11], "z": ["ㄓㄨㄛ", "ㄕㄤˋ", "ㄈㄤˋ", "˙ㄓㄜ", "ㄧˊ", "˙ㄍㄜ", "ㄓㄨㄤ", "ㄇㄢˇ", "ㄌㄧˇ", "ㄨˋ", "˙ㄉㄜ", "ㄏㄜˊ", "˙ㄗ", ""]},
+    {"id": "s11", "q": "夏天的午後，爺爺拿著善子在樹下乘涼。", "wrong": "善", "a": "扇", "full": "夏天的午後，爺爺拿著扇子在樹下乘涼。", "at": [10], "z": ["ㄒㄧㄚˋ", "ㄊㄧㄢ", "˙ㄉㄜ", "ㄨˇ", "ㄏㄡˋ", "", "ㄧㄝˊ", "˙ㄧㄝ", "ㄋㄚˊ", "˙ㄓㄜ", "ㄕㄢˋ", "˙ㄗ", "ㄗㄞˋ", "ㄕㄨˋ", "ㄒㄧㄚˋ", "ㄔㄥˊ", "ㄌㄧㄤˊ", ""]},
+    {"id": "s12", "q": "因為塞車的關係，他今天上班持到了。", "wrong": "持", "a": "遲", "full": "因為塞車的關係，他今天上班遲到了。", "at": [13], "z": ["ㄧㄣ", "ㄨㄟˋ", "ㄙㄞ", "ㄔㄜ", "˙ㄉㄜ", "ㄍㄨㄢ", "ㄒㄧˋ", "", "ㄊㄚ", "ㄐㄧㄣ", "ㄊㄧㄢ", "ㄕㄤˋ", "ㄅㄢ", "ㄔˊ", "ㄉㄠˋ", "˙ㄌㄜ", ""]}
   ]
 }
-const BOPOMOFO_MAP = {"背":"ㄅㄟˋ","心":"ㄒㄧㄣ","備":"ㄅㄟˋ","被":"ㄅㄟˋ","懷":"ㄏㄨㄞˊ","錶":"ㄅㄧㄠˇ","表":"ㄅㄧㄠˇ","標":"ㄅㄧㄠ","上":"ㄕㄤˋ","鎖":"ㄙㄨㄛˇ","瑣":"ㄙㄨㄛˇ","所":"ㄙㄨㄛˇ","鑰":"ㄧㄠˋ","匙":"˙ㄕ","岳":"ㄩㄝˋ","藥":"ㄧㄠˋ","是":"ㄕˋ","池":"ㄔˊ","果":"ㄍㄨㄛˇ","汁":"ㄓ","什":"ㄕㄣˊ","十":"ㄕˊ","示":"ㄕˋ","世":"ㄕˋ","市":"ㄕˋ","迫":"ㄆㄛˋ","不":"ㄅㄨˋ","及":"ㄐㄧˊ","待":"ㄉㄞˋ","魄":"ㄆㄛˋ","破":"ㄆㄛˋ","口":"ㄎㄡˇ","袋":"ㄉㄞˋ","帶":"ㄉㄞˋ","代":"ㄉㄞˋ","盒":"ㄏㄜˊ","子":"˙ㄗ","合":"ㄏㄜˊ","和":"ㄏㄜˊ","扇":"ㄕㄢˋ","善":"ㄕㄢˋ","珊":"ㄕㄢ","遲":"ㄔˊ","到":"ㄉㄠˋ","持":"ㄔˊ","他":"ㄊㄚ","在":"ㄗㄞˋ","運":"ㄩㄣˋ","動":"ㄉㄨㄥˋ","後":"ㄏㄡˋ","穿":"ㄔㄨㄢ","了":"˙ㄌㄜ","一":"ㄧ","件":"ㄐㄧㄢˋ","藍":"ㄌㄢˊ","色":"ㄙㄜˋ","的":"ㄉㄧˊ","爺":"ㄧㄝˊ","有":"ㄧㄡˋ","只":"ㄓˇ","傳":"ㄔㄨㄢˊ","承":"ㄔㄥˊ","下":"ㄒㄧㄚˋ","來":"ㄌㄞˊ","古":"ㄍㄨˇ","董":"ㄉㄨㄥˇ","出":"ㄔㄨ","門":"ㄇㄣˊ","前":"ㄑㄧㄢˊ","別":"ㄅㄧㄝˊ","忘":"ㄨㄤˋ","把":"ㄅㄚˋ","窗":"ㄔㄨㄤ","都":"ㄉㄡ","我":"ㄨㄛˇ","小":"ㄒㄧㄠˇ","家":"ㄐㄧㄚ","裡":"ㄌㄧˇ","弄":"ㄌㄨㄥˋ","丟":"ㄉㄧㄡ","這":"ㄓㄜˋ","副":"ㄈㄨˋ","形":"ㄒㄧㄥˊ","狀":"ㄓㄨㄤˋ","非":"ㄈㄟ","常":"ㄔㄤˊ","特":"ㄊㄜˋ","現":"ㄒㄧㄢˋ","榨":"ㄓㄚˋ","含":"ㄏㄢˊ","豐":"ㄈㄥ","富":"ㄈㄨˋ","維":"ㄨㄟˊ","命":"ㄇㄧㄥˋ","路":"ㄌㄨˋ","明":"ㄇㄧㄥˊ","顯":"ㄒㄧㄢˇ","交":"ㄐㄧㄠ","通":"ㄊㄨㄥ","提":"ㄊㄧˊ","醒":"ㄒㄧㄥˇ","人":"ㄖㄣˊ","看":"ㄎㄢ","美":"ㄇㄟˇ","食":"ㄕˊ","地":"ㄉㄧˋ","想":"ㄒㄧㄤˇ","吃":"ㄔ","零":"ㄌㄧㄥˊ","錢":"ㄑㄧㄢˊ","放":"ㄈㄤˋ","外":"ㄨㄞˋ","套":"ㄊㄠˋ","桌":"ㄓㄨㄛ","著":"ㄓㄨˋ","個":"ㄍㄜˋ","裝":"ㄓㄨㄤ","滿":"ㄇㄢˇ","禮":"ㄌㄧˇ","物":"ㄨˋ","夏":"ㄒㄧㄚˋ","天":"ㄊㄧㄢ","午":"ㄨˇ","拿":"ㄋㄚˊ","樹":"ㄕㄨˋ","乘":"ㄔㄥˊ","涼":"ㄌㄧㄤˊ","因":"ㄧㄣ","為":"ㄨㄟˊ","塞":"ㄙㄜˋ","車":"ㄔㄜ","關":"ㄍㄨㄢ","係":"ㄒㄧˋ","今":"ㄐㄧㄣ","班":"ㄅㄢ"};
+
+        
+
+        
+
+        
+const CHAR_ZHUYIN = {"一":"ㄧ","上":"ㄕㄤˋ","下":"ㄒㄧㄚˋ","不":"ㄅㄨˋ","世":"ㄕˋ","丟":"ㄉㄧㄡ","乘":"ㄔㄥˊ","了":"˙ㄌㄜ","交":"ㄐㄧㄠ","人":"ㄖㄣˊ","什":"ㄕㄣˊ","今":"ㄐㄧㄣ","他":"ㄊㄚ","代":"ㄉㄞˋ","件":"ㄐㄧㄢˋ","來":"ㄌㄞˊ","係":"ㄒㄧˋ","個":"ㄍㄜˋ","備":"ㄅㄟˋ","傳":"ㄔㄨㄢˊ","出":"ㄔㄨ","別":"ㄅㄧㄝˊ","到":"ㄉㄠˋ","前":"ㄑㄧㄢˊ","副":"ㄈㄨˋ","動":"ㄉㄨㄥˋ","匙":"ㄔˊ","十":"ㄕˊ","午":"ㄨˇ","及":"ㄐㄧˊ","口":"ㄎㄡˇ","古":"ㄍㄨˇ","只":"ㄓˇ","吃":"ㄔ","合":"ㄏㄜˊ","含":"ㄏㄢˊ","命":"ㄇㄧㄥˋ","和":"ㄏㄜˊ","善":"ㄕㄢˋ","因":"ㄧㄣ","在":"ㄗㄞˋ","地":"ㄉㄧˋ","塞":"ㄙㄞ","夏":"ㄒㄧㄚˋ","外":"ㄨㄞˋ","天":"ㄊㄧㄢ","套":"ㄊㄠˋ","子":"ㄗˇ","家":"ㄐㄧㄚ","富":"ㄈㄨˋ","小":"ㄒㄧㄠˇ","岳":"ㄩㄝˋ","市":"ㄕˋ","帶":"ㄉㄞˋ","常":"ㄔㄤˊ","弄":"ㄋㄨㄥˋ","形":"ㄒㄧㄥˊ","待":"ㄉㄞˋ","後":"ㄏㄡˋ","心":"ㄒㄧㄣ","忘":"ㄨㄤˋ","想":"ㄒㄧㄤˇ","懷":"ㄏㄨㄞˊ","我":"ㄨㄛˇ","所":"ㄙㄨㄛˇ","扇":"ㄕㄢˋ","承":"ㄔㄥˊ","把":"ㄅㄚˇ","拿":"ㄋㄚˊ","持":"ㄔˊ","提":"ㄊㄧˊ","放":"ㄈㄤˋ","明":"ㄇㄧㄥˊ","是":"ㄕˋ","有":"ㄧㄡˇ","果":"ㄍㄨㄛˇ","桌":"ㄓㄨㄛ","榨":"ㄓㄚˋ","標":"ㄅㄧㄠ","樹":"ㄕㄨˋ","汁":"ㄓ","池":"ㄔˊ","涼":"ㄌㄧㄤˊ","滿":"ㄇㄢˇ","為":"ㄨㄟˊ","爺":"ㄧㄝˊ","物":"ㄨˋ","特":"ㄊㄜˋ","狀":"ㄓㄨㄤˋ","珊":"ㄕㄢ","班":"ㄅㄢ","現":"ㄒㄧㄢˋ","瑣":"ㄙㄨㄛˇ","的":"˙ㄉㄜ","盒":"ㄏㄜˊ","看":"ㄎㄢˋ","破":"ㄆㄛˋ","示":"ㄕˋ","禮":"ㄌㄧˇ","穿":"ㄔㄨㄢ","窗":"ㄔㄨㄤ","維":"ㄨㄟˊ","美":"ㄇㄟˇ","背":"ㄅㄟˋ","色":"ㄙㄜˋ","著":"˙ㄓㄜ","董":"ㄉㄨㄥˇ","藍":"ㄌㄢˊ","藥":"ㄧㄠˋ","表":"ㄅㄧㄠˇ","袋":"ㄉㄞˋ","被":"ㄅㄟˋ","裝":"ㄓㄨㄤ","裡":"ㄌㄧˇ","豐":"ㄈㄥ","路":"ㄌㄨˋ","車":"ㄔㄜ","迫":"ㄆㄛˋ","這":"ㄓㄜˋ","通":"ㄊㄨㄥ","運":"ㄩㄣˋ","遲":"ㄔˊ","都":"ㄉㄡ","醒":"ㄒㄧㄥˇ","錢":"ㄑㄧㄢˊ","錶":"ㄅㄧㄠˇ","鎖":"ㄙㄨㄛˇ","鑰":"ㄧㄠˋ","門":"ㄇㄣˊ","關":"ㄍㄨㄢ","零":"ㄌㄧㄥˊ","非":"ㄈㄟ","顯":"ㄒㄧㄢˇ","食":"ㄕˊ","魄":"ㄆㄛˋ"};
 
         const gameState = {
             studentName: '',
@@ -1053,7 +1064,12 @@ const BOPOMOFO_MAP = {"背":"ㄅㄟˋ","心":"ㄒㄧㄣ","備":"ㄅㄟˋ","被":
             results: [],
             isLocked: false,
             enableSpeech: true,
-            enableZhuyin: false,
+            showZhuyin: false,
+
+
+
+
+
 currentSelectedSpan: null
         };
 
@@ -1063,7 +1079,7 @@ currentSelectedSpan: null
         function closeSettingsModal() { document.getElementById('settings-modal').style.display = 'none'; }
         function updateVoiceSettings() { gameState.enableSpeech = document.getElementById('enableSpeech').checked; }
         function updateZhuyinSettings() {
-            gameState.enableZhuyin = document.getElementById('enableZhuyin').checked;
+            gameState.showZhuyin = document.getElementById('showZhuyin').checked;
             const gameScreen = document.getElementById('gameScreen');
             if (gameScreen && gameScreen.classList.contains('active') && gameState.questions.length) renderQuestion();
         }
@@ -1075,7 +1091,7 @@ currentSelectedSpan: null
             document.documentElement.style.setProperty('--game-font-scale', scale);
             document.getElementById('fontPreviewText').style.fontSize = `calc(1.5rem * ${scale})`;
         }
-        function testVoice(text) { updateVoiceSettings(); speak(text); }
+        function testVoice(text) { speak(text); }
 
         function selectMechanic(mech) {
             gameState.mechanic = mech;
@@ -1099,6 +1115,10 @@ currentSelectedSpan: null
         }
 
         function restartGame(isReview = false) {
+            gameState.optionOrders = {};
+
+
+
 
             let qs = [];
             if (isReview) {
@@ -1112,7 +1132,7 @@ currentSelectedSpan: null
                         const ans = gameState.userAnswers[i];
                         if (ans) {
                             const q = gameState.questions[i];
-                            let isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.q[ans.charIndex] === q.wrong);
+                            let isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.at.includes(ans.charIndex));
                             if (!isCorrect) isWrong = true;
                         } else isWrong = true;
                     }
@@ -1123,11 +1143,6 @@ currentSelectedSpan: null
             } else {
                 qs = [...QUESTIONS_DB[gameState.gameType]].sort(() => 0.5 - Math.random());
             }
-
-            qs = qs.map((question) => ({
-                ...question,
-                options: Array.isArray(question.options) ? shuffleArray([...question.options]) : question.options
-            }));
 
             gameState.questions = qs;
             gameState.currentIndex = 0;
@@ -1214,9 +1229,9 @@ currentSelectedSpan: null
             const toneHtml = tone === '˙' ? '<span class="zhuyin-neutral" aria-hidden="true">˙</span>' : tone && tone !== 'ˉ' ? '<span class="zhuyin-tone" aria-hidden="true">' + escapeHtml(tone) + '</span>' : '';
             return '<span class="zhuyin-syllable" role="img" aria-label="' + escapeHtml(syllable) + '" style="--stack-top:' + stackTop + 'em;--tone-top:' + toneTop + 'em"><span class="zhuyin-stack" aria-hidden="true">' + stack + '</span>' + toneHtml + '</span>';
         }
-        function renderZhuyinText(text) {
-            return Array.from(String(text ?? '')).map((char) => {
-                const zhuyin = gameState.enableZhuyin ? String(BOPOMOFO_MAP[char] || '') : '';
+        function renderAnnotatedText(text, z = []) {
+            return Array.from(String(text ?? '')).map((char, i) => {
+                const zhuyin = gameState.showZhuyin ? String(z[i] || CHAR_ZHUYIN[char] || '') : '';
                 if (!zhuyin || !/[\u3400-\u9fff\uF900-\uFAFF]/.test(char)) return escapeHtml(char);
                 return '<span class="zhuyin-char"><span class="zhuyin-base">' + escapeHtml(char) + '</span>' + renderZhuyinSyllable(zhuyin) + '</span>';
             }).join('');
@@ -1224,15 +1239,16 @@ currentSelectedSpan: null
         function renderZhuyinPlaceholder(placeholderHtml, char) {
             return placeholderHtml;
         }
-        function renderQuestionTextWithPlaceholders(text, placeholderHtml, placeholderChar = '') {
+        function renderQuestionTextWithPlaceholders(text, placeholderHtml, placeholderChar = '', z = []) {
             const value = String(text ?? '');
             const pattern = /(?:\[\s*\]|［\s*］)/g;
-            let output = '', last = 0, match;
+            let output = '', last = 0, match, k = 0;
             while ((match = pattern.exec(value))) {
-                output += renderZhuyinText(value.slice(last, match.index)) + renderZhuyinPlaceholder(placeholderHtml, placeholderChar);
+                output += renderAnnotatedText(value.slice(last, match.index), z.slice(k)) + renderZhuyinPlaceholder(placeholderHtml, placeholderChar);
+                k += match.index - last + 1;
                 last = pattern.lastIndex;
             }
-            return output + renderZhuyinText(value.slice(last));
+            return output + renderAnnotatedText(value.slice(last), z.slice(k));
         }
 function renderWordQ(q) {
             const container = document.getElementById('wordContainer');
@@ -1246,9 +1262,9 @@ function renderWordQ(q) {
                 const res = gameState.results[gameState.currentIndex];
                 if (res && res.isCorrect) { answerText = q.a; isCorrect = true; }
             }
-            const answerHtml = answerText ? '<span style="color:' + (isCorrect ? '#4CAF50' : '#26A69A') + '">' + renderZhuyinText(answerText) + '</span>' : '';
+            const answerHtml = answerText ? '<span style="color:' + (isCorrect ? '#4CAF50' : '#26A69A') + '">' + renderAnnotatedText(answerText, answerText === q.a ? [q.z[q.at[0]]] : []) + '</span>' : '';
             const placeholderHtml = '<span class="word-placeholder">' + answerHtml + '</span>';
-            container.innerHTML = renderQuestionTextWithPlaceholders(q.q, placeholderHtml, q.a);
+            container.innerHTML = renderQuestionTextWithPlaceholders(q.q, placeholderHtml, q.a, q.z);
             if (gameState.enableSpeech) {
                 const icon = document.createElement('span');
                 icon.className = 'speaker-icon'; icon.textContent = '🔊';
@@ -1257,9 +1273,11 @@ function renderWordQ(q) {
                 container.appendChild(icon);
             }
             grid.innerHTML = '';
-            q.options.forEach(opt => {
+            if (!gameState.optionOrders) gameState.optionOrders = {};
+            if (!gameState.optionOrders[q.id]) gameState.optionOrders[q.id] = shuffleArray([...(q.options || [])]);
+            gameState.optionOrders[q.id].forEach(opt => {
                 const btn = document.createElement('button');
-                btn.className = 'option-btn'; btn.innerHTML = renderZhuyinText(opt);
+                btn.className = 'option-btn'; btn.innerHTML = renderAnnotatedText(opt, opt === q.a ? [q.z[q.at[0]]] : []);
                 if (gameState.mechanic === 'exam') {
                     if (gameState.userAnswers[gameState.currentIndex]?.userAnswer === opt) btn.classList.add('selected-exam');
                     btn.onclick = () => { gameState.userAnswers[gameState.currentIndex] = {questionId: q.id, userAnswer: opt}; renderQuestion(); };
@@ -1286,14 +1304,14 @@ function renderWordQ(q) {
             let isCorrectChallenge = gameState.mechanic === 'challenge' && gameState.results[gameState.currentIndex]?.isCorrect;
             q.q.split('').forEach((char, charIdx) => {
                 const span = document.createElement('span');
-                span.className = 'sentence-char'; span.innerHTML = renderZhuyinText(char);
+                span.className = 'sentence-char'; span.innerHTML = renderAnnotatedText(char, q.at.includes(charIdx) ? [] : [q.z[charIdx]]);
                 if (gameState.mechanic === 'exam') {
                     const saved = gameState.userAnswers[gameState.currentIndex];
-                    if (saved && saved.charIndex === charIdx) { span.innerHTML = renderZhuyinText(saved.userAnswer); span.classList.add('exam-modified'); }
+                    if (saved && saved.charIndex === charIdx) { span.innerHTML = renderAnnotatedText(saved.userAnswer); span.classList.add('exam-modified'); }
                     span.onclick = () => openCorrectionModal(q, char, charIdx, span);
                 } else {
                     if (isCorrectChallenge) {
-                        if (char === q.wrong) { span.innerHTML = renderZhuyinText(q.a); span.classList.add('challenge-corrected'); }
+                        if (q.at.includes(charIdx)) { span.innerHTML = renderAnnotatedText(q.a, [q.z[q.at[0]]]); span.classList.add('challenge-corrected'); }
                     } else span.onclick = () => handleChallengeSentenceClick(q, char, charIdx, span);
                 }
                 container.appendChild(span);
@@ -1308,7 +1326,7 @@ function renderWordQ(q) {
                 gameState.isLocked = true; btn.classList.add('correct');
                 if (placeholders.length) {
                     placeholders.forEach((placeholder) => {
-                        placeholder.innerHTML = '<span style="color:#4CAF50">' + renderZhuyinText(opt) + '</span>';
+                        placeholder.innerHTML = '<span style="color:#4CAF50">' + renderAnnotatedText(opt, [q.z[q.at[0]]]) + '</span>';
                         placeholder.style.borderBottom = 'none';
                     });
                 }
@@ -1321,7 +1339,7 @@ function renderWordQ(q) {
                 btn.classList.add('wrong'); loseLife();
                 if (placeholders.length) {
                     placeholders.forEach((placeholder) => {
-                        placeholder.innerHTML = '<span style="color:#EF5350">' + renderZhuyinText(opt) + '</span>';
+                        placeholder.innerHTML = '<span style="color:#EF5350">' + renderAnnotatedText(opt) + '</span>';
                     });
                     setTimeout(() => {
                         if (!gameState.results[gameState.currentIndex]?.isCorrect) {
@@ -1335,7 +1353,7 @@ function renderWordQ(q) {
         }
         function handleChallengeSentenceClick(q, char, idx, span) {
             if (gameState.isLocked) return;
-            if (char === q.wrong) {
+            if (q.at.includes(idx)) {
                 span.classList.add('selected-error');
                 openCorrectionModal(q, char, idx, span);
             } else {
@@ -1364,7 +1382,7 @@ function renderWordQ(q) {
                 const val = input.value.trim(); if (!val) return;
                 if (gameState.mechanic === 'challenge') {
                     if (val === q.a) {
-                        spanElement.innerHTML = renderZhuyinText(val); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
+                        spanElement.innerHTML = renderAnnotatedText(val, [q.z[q.at[0]]]); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
                         if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:true, passedOnFirstTry:true};
                         else gameState.results[gameState.currentIndex].isCorrect = true;
                         if (gameState.enableSpeech) speak(q.speakFull || q.full, () => setTimeout(nextQuestionChallenge, 500));
@@ -1402,7 +1420,7 @@ function renderWordQ(q) {
                     const ans = gameState.userAnswers[idx];
                     if (ans) {
                         userVal = ans.userAnswer;
-                        isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.q[ans.charIndex] === q.wrong);
+                        isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.at.includes(ans.charIndex));
                     }
                 }
                 if (isCorrect) correctCount++;

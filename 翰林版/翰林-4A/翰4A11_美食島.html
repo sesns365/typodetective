@@ -1016,278 +1016,38 @@
         }
 const QUESTIONS_DB = {
   "word": [
-    {
-      "id": "w1",
-      "q": "廣[]",
-      "options": [
-        "闊",
-        "括",
-        "活"
-      ],
-      "a": "闊",
-      "full": "廣闊"
-    },
-    {
-      "id": "w2",
-      "q": "[]魚",
-      "options": [
-        "鯊",
-        "沙",
-        "紗"
-      ],
-      "a": "鯊",
-      "full": "鯊魚"
-    },
-    {
-      "id": "w3",
-      "q": "[]盤",
-      "options": [
-        "拼",
-        "併",
-        "并"
-      ],
-      "a": "拼",
-      "full": "拼盤"
-    },
-    {
-      "id": "w4",
-      "q": "[]鯨",
-      "options": [
-        "虎",
-        "琥",
-        "苦"
-      ],
-      "a": "虎",
-      "full": "虎鯨"
-    },
-    {
-      "id": "w5",
-      "q": "虎[]",
-      "options": [
-        "鯨",
-        "驚",
-        "涼"
-      ],
-      "a": "鯨",
-      "full": "虎鯨"
-    },
-    {
-      "id": "w6",
-      "q": "[]著",
-      "options": [
-        "叼",
-        "叨",
-        "刀"
-      ],
-      "a": "叼",
-      "full": "叼著"
-    },
-    {
-      "id": "w7",
-      "q": "[]食",
-      "options": [
-        "餵",
-        "喂",
-        "畏"
-      ],
-      "a": "餵",
-      "full": "餵食"
-    },
-    {
-      "id": "w8",
-      "q": "[]鮮",
-      "options": [
-        "嘗",
-        "常",
-        "賞"
-      ],
-      "a": "嘗",
-      "full": "嘗鮮"
-    },
-    {
-      "id": "w9",
-      "q": "嘗[]",
-      "options": [
-        "鮮",
-        "先",
-        "仙"
-      ],
-      "a": "鮮",
-      "full": "嘗鮮"
-    },
-    {
-      "id": "w10",
-      "q": "燈[]魚",
-      "options": [
-        "籠",
-        "龍",
-        "隆"
-      ],
-      "a": "籠",
-      "full": "燈籠魚"
-    },
-    {
-      "id": "w11",
-      "q": "[]沒",
-      "options": [
-        "沉",
-        "沈",
-        "陳"
-      ],
-      "a": "沉",
-      "full": "沉沒"
-    },
-    {
-      "id": "w12",
-      "q": "海[]",
-      "options": [
-        "豚",
-        "逐",
-        "敦"
-      ],
-      "a": "豚",
-      "full": "海豚"
-    },
-    {
-      "id": "w13",
-      "q": "[]進",
-      "options": [
-        "鑽",
-        "賺",
-        "站"
-      ],
-      "a": "鑽",
-      "full": "鑽進"
-    },
-    {
-      "id": "w14",
-      "q": "[]住",
-      "options": [
-        "纏",
-        "蟬",
-        "彈"
-      ],
-      "a": "纏",
-      "full": "纏住"
-    },
-    {
-      "id": "w15",
-      "q": "浪[]",
-      "options": [
-        "潮",
-        "朝",
-        "嘲"
-      ],
-      "a": "潮",
-      "full": "浪潮"
-    }
+    {"id": "w1", "q": "廣[]", "options": ["活", "闊", "括"], "a": "闊", "full": "廣闊", "at": [1], "z": ["ㄍㄨㄤˇ", "ㄎㄨㄛˋ"]},
+    {"id": "w2", "q": "[]魚", "options": ["沙", "鯊", "紗"], "a": "鯊", "full": "鯊魚", "at": [0], "z": ["ㄕㄚ", "ㄩˊ"]},
+    {"id": "w3", "q": "[]盤", "options": ["拼", "并", "併"], "a": "拼", "full": "拼盤", "at": [0], "z": ["ㄆㄧㄣ", "ㄆㄢˊ"]},
+    {"id": "w4", "q": "[]鯨", "options": ["苦", "琥", "虎"], "a": "虎", "full": "虎鯨", "at": [0], "z": ["ㄏㄨˇ", "ㄐㄧㄥ"]},
+    {"id": "w5", "q": "虎[]", "options": ["涼", "鯨", "驚"], "a": "鯨", "full": "虎鯨", "at": [1], "z": ["ㄏㄨˇ", "ㄐㄧㄥ"]},
+    {"id": "w6", "q": "[]著", "options": ["叨", "刀", "叼"], "a": "叼", "full": "叼著", "at": [0], "z": ["ㄉㄧㄠ", "˙ㄓㄜ"]},
+    {"id": "w7", "q": "[]食", "options": ["畏", "喂", "餵"], "a": "餵", "full": "餵食", "at": [0], "z": ["ㄨㄟˋ", "ㄕˊ"]},
+    {"id": "w8", "q": "[]鮮", "options": ["常", "嘗", "賞"], "a": "嘗", "full": "嘗鮮", "at": [0], "z": ["ㄔㄤˊ", "ㄒㄧㄢ"]},
+    {"id": "w9", "q": "嘗[]", "options": ["鮮", "仙", "先"], "a": "鮮", "full": "嘗鮮", "at": [1], "z": ["ㄔㄤˊ", "ㄒㄧㄢ"]},
+    {"id": "w10", "q": "燈[]魚", "options": ["隆", "龍", "籠"], "a": "籠", "full": "燈籠魚", "at": [1], "z": ["ㄉㄥ", "ㄌㄨㄥˊ", "ㄩˊ"]},
+    {"id": "w11", "q": "[]沒", "options": ["陳", "沉", "忱"], "a": "沉", "full": "沉沒", "at": [0], "z": ["ㄔㄣˊ", "ㄇㄛˋ"]},
+    {"id": "w12", "q": "海[]", "options": ["逐", "敦", "豚"], "a": "豚", "full": "海豚", "at": [1], "z": ["ㄏㄞˇ", "ㄊㄨㄣˊ"]},
+    {"id": "w13", "q": "[]進", "options": ["鑽", "站", "賺"], "a": "鑽", "full": "鑽進", "at": [0], "z": ["ㄗㄨㄢ", "ㄐㄧㄣˋ"]},
+    {"id": "w14", "q": "[]住", "options": ["蟬", "纏", "彈"], "a": "纏", "full": "纏住", "at": [0], "z": ["ㄔㄢˊ", "ㄓㄨˋ"]},
+    {"id": "w15", "q": "浪[]", "options": ["朝", "嘲", "潮"], "a": "潮", "full": "浪潮", "at": [1], "z": ["ㄌㄤˋ", "ㄔㄠˊ"]}
   ],
   "sentence": [
-    {
-      "id": "s1",
-      "q": "這片廣括的草原一眼望不到盡頭。",
-      "wrong": "括",
-      "a": "闊",
-      "full": "這片廣闊的草原一眼望不到盡頭。"
-    },
-    {
-      "id": "s2",
-      "q": "沙魚是海洋中嗅覺非常靈敏的掠食者。",
-      "wrong": "沙",
-      "a": "鯊",
-      "full": "鯊魚是海洋中嗅覺非常靈敏的掠食者。"
-    },
-    {
-      "id": "s3",
-      "q": "這份海鮮併盤看起來非常豪華。",
-      "wrong": "併",
-      "a": "拼",
-      "full": "這份海鮮拼盤看起來非常豪華。"
-    },
-    {
-      "id": "s4",
-      "q": "琥鯨擁有黑白分明的體色，十分好辨認。",
-      "wrong": "琥",
-      "a": "虎",
-      "full": "虎鯨擁有黑白分明的體色，十分好辨認。"
-    },
-    {
-      "id": "s5",
-      "q": "藍驚是世界上體型最大的哺乳動物。",
-      "wrong": "驚",
-      "a": "鯨",
-      "full": "藍鯨是世界上體型最大的哺乳動物。"
-    },
-    {
-      "id": "s6",
-      "q": "小狗叨著骨頭開心地跑向主人。",
-      "wrong": "叨",
-      "a": "叼",
-      "full": "小狗叼著骨頭開心地跑向主人。"
-    },
-    {
-      "id": "s7",
-      "q": "請不要隨便喂食公園裡的野生動物。",
-      "wrong": "喂",
-      "a": "餵",
-      "full": "請不要隨便餵食公園裡的野生動物。"
-    },
-    {
-      "id": "s8",
-      "q": "這家新開的餐廳吸引了很多人前來品常美食。",
-      "wrong": "常",
-      "a": "嘗",
-      "full": "這家新開的餐廳吸引了很多人前來品嘗美食。"
-    },
-    {
-      "id": "s9",
-      "q": "剛摘下的水果吃起來最新先甜美。",
-      "wrong": "先",
-      "a": "鮮",
-      "full": "剛摘下的水果吃起來最新鮮甜美。"
-    },
-    {
-      "id": "s10",
-      "q": "燈龍魚在漆黑的深海中利用發光器來誘捕獵物。",
-      "wrong": "龍",
-      "a": "籠",
-      "full": "燈籠魚在漆黑的深海中利用發光器來誘捕獵物。"
-    },
-    {
-      "id": "s11",
-      "q": "夕陽緩緩沈入了海平線以下。",
-      "wrong": "沈",
-      "a": "沉",
-      "full": "夕陽緩緩沉入了海平線以下。"
-    },
-    {
-      "id": "s12",
-      "q": "海逐是聰明的動物，常在船隻旁跳躍。",
-      "wrong": "逐",
-      "a": "豚",
-      "full": "海豚是聰明的動物，常在船隻旁跳躍。"
-    },
-    {
-      "id": "s13",
-      "q": "小老鼠一溜煙就賺進了牆角的洞穴。",
-      "wrong": "賺",
-      "a": "鑽",
-      "full": "小老鼠一溜煙就鑽進了牆角的洞穴。"
-    },
-    {
-      "id": "s14",
-      "q": "風箏的線被高高的樹枝蟬住了。",
-      "wrong": "蟬",
-      "a": "纏",
-      "full": "風箏的線被高高的樹枝纏住了。"
-    },
-    {
-      "id": "s15",
-      "q": "巨大的浪朝拍打著岸邊的岩石。",
-      "wrong": "朝",
-      "a": "潮",
-      "full": "巨大的浪潮拍打著岸邊的岩石。"
-    }
+    {"id": "s1", "q": "這片廣括的草原一眼望不到盡頭。", "wrong": "括", "a": "闊", "full": "這片廣闊的草原一眼望不到盡頭。", "at": [3], "z": ["ㄓㄜˋ", "ㄆㄧㄢˋ", "ㄍㄨㄤˇ", "ㄎㄨㄛˋ", "˙ㄉㄜ", "ㄘㄠˇ", "ㄩㄢˊ", "ㄧˋ", "ㄧㄢˇ", "ㄨㄤˋ", "ㄅㄨˊ", "ㄉㄠˋ", "ㄐㄧㄣˋ", "ㄊㄡˊ", ""]},
+    {"id": "s2", "q": "沙魚是海洋中嗅覺非常靈敏的掠食者。", "wrong": "沙", "a": "鯊", "full": "鯊魚是海洋中嗅覺非常靈敏的掠食者。", "at": [0], "z": ["ㄕㄚ", "ㄩˊ", "ㄕˋ", "ㄏㄞˇ", "ㄧㄤˊ", "ㄓㄨㄥ", "ㄒㄧㄡˋ", "ㄐㄩㄝˊ", "ㄈㄟ", "ㄔㄤˊ", "ㄌㄧㄥˊ", "ㄇㄧㄣˇ", "˙ㄉㄜ", "ㄌㄩㄝˋ", "ㄕˊ", "ㄓㄜˇ", ""]},
+    {"id": "s3", "q": "這份海鮮併盤看起來非常豪華。", "wrong": "併", "a": "拼", "full": "這份海鮮拼盤看起來非常豪華。", "at": [4], "z": ["ㄓㄜˋ", "ㄈㄣˋ", "ㄏㄞˇ", "ㄒㄧㄢ", "ㄆㄧㄣ", "ㄆㄢˊ", "ㄎㄢˋ", "ㄑㄧˇ", "ㄌㄞˊ", "ㄈㄟ", "ㄔㄤˊ", "ㄏㄠˊ", "ㄏㄨㄚˊ", ""]},
+    {"id": "s4", "q": "琥鯨擁有黑白分明的體色，十分好辨認。", "wrong": "琥", "a": "虎", "full": "虎鯨擁有黑白分明的體色，十分好辨認。", "at": [0], "z": ["ㄏㄨˇ", "ㄐㄧㄥ", "ㄩㄥˇ", "ㄧㄡˇ", "ㄏㄟ", "ㄅㄞˊ", "ㄈㄣ", "ㄇㄧㄥˊ", "˙ㄉㄜ", "ㄊㄧˇ", "ㄙㄜˋ", "", "ㄕˊ", "ㄈㄣ", "ㄏㄠˇ", "ㄅㄧㄢˋ", "ㄖㄣˋ", ""]},
+    {"id": "s5", "q": "藍驚是世界上體型最大的哺乳動物。", "wrong": "驚", "a": "鯨", "full": "藍鯨是世界上體型最大的哺乳動物。", "at": [1], "z": ["ㄌㄢˊ", "ㄐㄧㄥ", "ㄕˋ", "ㄕˋ", "ㄐㄧㄝˋ", "ㄕㄤˋ", "ㄊㄧˇ", "ㄒㄧㄥˊ", "ㄗㄨㄟˋ", "ㄉㄚˋ", "˙ㄉㄜ", "ㄅㄨˇ", "ㄖㄨˇ", "ㄉㄨㄥˋ", "ㄨˋ", ""]},
+    {"id": "s6", "q": "小狗叨著骨頭開心地跑向主人。", "wrong": "叨", "a": "叼", "full": "小狗叼著骨頭開心地跑向主人。", "at": [2], "z": ["ㄒㄧㄠˇ", "ㄍㄡˇ", "ㄉㄧㄠ", "˙ㄓㄜ", "ㄍㄨˇ", "˙ㄊㄡ", "ㄎㄞ", "ㄒㄧㄣ", "˙ㄉㄜ", "ㄆㄠˇ", "ㄒㄧㄤˋ", "ㄓㄨˇ", "ㄖㄣˊ", ""]},
+    {"id": "s7", "q": "請不要隨便喂食公園裡的野生動物。", "wrong": "喂", "a": "餵", "full": "請不要隨便餵食公園裡的野生動物。", "at": [5], "z": ["ㄑㄧㄥˇ", "ㄅㄨˊ", "ㄧㄠˋ", "ㄙㄨㄟˊ", "ㄅㄧㄢˋ", "ㄨㄟˋ", "ㄕˊ", "ㄍㄨㄥ", "ㄩㄢˊ", "ㄌㄧˇ", "˙ㄉㄜ", "ㄧㄝˇ", "ㄕㄥ", "ㄉㄨㄥˋ", "ㄨˋ", ""]},
+    {"id": "s8", "q": "這家新開的餐廳吸引了很多人前來品常美食。", "wrong": "常", "a": "嘗", "full": "這家新開的餐廳吸引了很多人前來品嘗美食。", "at": [16], "z": ["ㄓㄜˋ", "ㄐㄧㄚ", "ㄒㄧㄣ", "ㄎㄞ", "˙ㄉㄜ", "ㄘㄢ", "ㄊㄧㄥ", "ㄒㄧ", "ㄧㄣˇ", "˙ㄌㄜ", "ㄏㄣˇ", "ㄉㄨㄛ", "ㄖㄣˊ", "ㄑㄧㄢˊ", "ㄌㄞˊ", "ㄆㄧㄣˇ", "ㄔㄤˊ", "ㄇㄟˇ", "ㄕˊ", ""]},
+    {"id": "s9", "q": "剛摘下的水果吃起來最新先甜美。", "wrong": "先", "a": "鮮", "full": "剛摘下的水果吃起來最新鮮甜美。", "at": [11], "z": ["ㄍㄤ", "ㄓㄞ", "ㄒㄧㄚˋ", "˙ㄉㄜ", "ㄕㄨㄟˇ", "ㄍㄨㄛˇ", "ㄔ", "ㄑㄧˇ", "ㄌㄞˊ", "ㄗㄨㄟˋ", "ㄒㄧㄣ", "ㄒㄧㄢ", "ㄊㄧㄢˊ", "ㄇㄟˇ", ""]},
+    {"id": "s10", "q": "燈龍魚在漆黑的深海中利用發光器來誘捕獵物。", "wrong": "龍", "a": "籠", "full": "燈籠魚在漆黑的深海中利用發光器來誘捕獵物。", "at": [1], "z": ["ㄉㄥ", "ㄌㄨㄥˊ", "ㄩˊ", "ㄗㄞˋ", "ㄑㄧ", "ㄏㄟ", "˙ㄉㄜ", "ㄕㄣ", "ㄏㄞˇ", "ㄓㄨㄥ", "ㄌㄧˋ", "ㄩㄥˋ", "ㄈㄚ", "ㄍㄨㄤ", "ㄑㄧˋ", "ㄌㄞˊ", "ㄧㄡˋ", "ㄅㄨˇ", "ㄌㄧㄝˋ", "ㄨˋ", ""]},
+    {"id": "s11", "q": "夕陽緩緩沈入了海平線以下。", "wrong": "沈", "a": "沉", "full": "夕陽緩緩沉入了海平線以下。", "at": [4], "z": ["ㄒㄧˋ", "ㄧㄤˊ", "ㄏㄨㄢˇ", "ㄏㄨㄢˇ", "ㄔㄣˊ", "ㄖㄨˋ", "˙ㄌㄜ", "ㄏㄞˇ", "ㄆㄧㄥˊ", "ㄒㄧㄢˋ", "ㄧˇ", "ㄒㄧㄚˋ", ""]},
+    {"id": "s12", "q": "海逐是聰明的動物，常在船隻旁跳躍。", "wrong": "逐", "a": "豚", "full": "海豚是聰明的動物，常在船隻旁跳躍。", "at": [1], "z": ["ㄏㄞˇ", "ㄊㄨㄣˊ", "ㄕˋ", "ㄘㄨㄥ", "ㄇㄧㄥˊ", "˙ㄉㄜ", "ㄉㄨㄥˋ", "ㄨˋ", "", "ㄔㄤˊ", "ㄗㄞˋ", "ㄔㄨㄢˊ", "ㄓ", "ㄆㄤˊ", "ㄊㄧㄠˋ", "ㄩㄝˋ", ""]},
+    {"id": "s13", "q": "小老鼠一溜煙就賺進了牆角的洞穴。", "wrong": "賺", "a": "鑽", "full": "小老鼠一溜煙就鑽進了牆角的洞穴。", "at": [7], "z": ["ㄒㄧㄠˇ", "ㄌㄠˇ", "ㄕㄨˇ", "ㄧˋ", "ㄌㄧㄡ", "ㄧㄢ", "ㄐㄧㄡˋ", "ㄗㄨㄢ", "ㄐㄧㄣˋ", "˙ㄌㄜ", "ㄑㄧㄤˊ", "ㄐㄧㄠˇ", "˙ㄉㄜ", "ㄉㄨㄥˋ", "ㄒㄩㄝˋ", ""]},
+    {"id": "s14", "q": "風箏的線被高高的樹枝蟬住了。", "wrong": "蟬", "a": "纏", "full": "風箏的線被高高的樹枝纏住了。", "at": [10], "z": ["ㄈㄥ", "ㄓㄥ", "˙ㄉㄜ", "ㄒㄧㄢˋ", "ㄅㄟˋ", "ㄍㄠ", "ㄍㄠ", "˙ㄉㄜ", "ㄕㄨˋ", "ㄓ", "ㄔㄢˊ", "ㄓㄨˋ", "˙ㄌㄜ", ""]},
+    {"id": "s15", "q": "巨大的浪朝拍打著岸邊的岩石。", "wrong": "朝", "a": "潮", "full": "巨大的浪潮拍打著岸邊的岩石。", "at": [4], "z": ["ㄐㄩˋ", "ㄉㄚˋ", "˙ㄉㄜ", "ㄌㄤˋ", "ㄔㄠˊ", "ㄆㄞ", "ㄉㄚˇ", "˙ㄓㄜ", "ㄢˋ", "ㄅㄧㄢ", "˙ㄉㄜ", "ㄧㄢˊ", "ㄕˊ", ""]}
   ]
 }
 
@@ -1296,7 +1056,7 @@ const QUESTIONS_DB = {
         
 
         
-const CHAR_ZHUYIN = {"廣":"ㄍㄨㄤˇ","闊":"ㄎㄨㄛˋ","括":"ㄍㄨㄚ","活":"ㄏㄨㄛˊ","鯊":"ㄕㄚ","魚":"ㄩˊ","沙":"ㄕㄚ","紗":"ㄕㄚ","拼":"ㄆㄧㄣ","盤":"ㄆㄢˊ","併":"ㄅㄧㄥˋ","并":"ㄅㄧㄥˋ","虎":"ㄏㄨˇ","鯨":"ㄐㄧㄥ","琥":"ㄏㄨˇ","苦":"ㄎㄨˇ","驚":"ㄐㄧㄥ","涼":"ㄌㄧㄤˊ","叼":"ㄉㄧㄠ","著":"ㄓㄨˋ","叨":"ㄉㄠ","刀":"ㄉㄠ","餵":"ㄨㄟˋ","食":"ㄕˊ","喂":"ㄨㄟˋ","畏":"ㄨㄟˋ","嘗":"ㄔㄤˊ","鮮":"ㄒㄧㄢ","常":"ㄔㄤˊ","賞":"ㄕㄤˇ","先":"ㄒㄧㄢ","仙":"ㄒㄧㄢ","燈":"ㄉㄥ","籠":"ㄌㄨㄥˊ","龍":"ㄌㄨㄥˊ","隆":"ㄌㄨㄥˊ","沉":"ㄔㄣˊ","沒":"ㄇㄟˊ","沈":"ㄕㄣˇ","陳":"ㄔㄣˊ","海":"ㄏㄞˇ","豚":"ㄊㄨㄣˊ","逐":"ㄓㄨˊ","敦":"ㄉㄨㄣ","鑽":"ㄗㄨㄢˋ","進":"ㄐㄧㄣˋ","賺":"ㄓㄨㄢˋ","站":"ㄓㄢˋ","纏":"ㄔㄢˊ","住":"ㄓㄨˋ","蟬":"ㄔㄢˊ","彈":"ㄉㄢˋ","浪":"ㄌㄤˋ","潮":"ㄔㄠˊ","朝":"ㄔㄠˊ","嘲":"ㄔㄠˊ","這":"ㄓㄜˋ","片":"ㄆㄧㄢˋ","的":"ㄉㄧˊ","草":"ㄘㄠˇ","原":"ㄩㄢˊ","一":"ㄧ","眼":"ㄧㄢˇ","望":"ㄨㄤˋ","不":"ㄅㄨˋ","到":"ㄉㄠˋ","盡":"ㄐㄧㄣˋ","頭":"ㄊㄡˊ","是":"ㄕˋ","洋":"ㄧㄤˊ","中":"ㄓㄨㄥ","嗅":"ㄒㄧㄡˋ","覺":"ㄐㄩㄝˊ","非":"ㄈㄟ","靈":"ㄌㄧㄥˊ","敏":"ㄇㄧㄣˇ","掠":"ㄌㄩㄝˋ","者":"ㄓㄜˇ","份":"ㄈㄣˋ","看":"ㄎㄢ","起":"ㄑㄧˇ","來":"ㄌㄞˊ","豪":"ㄏㄠˊ","華":"ㄏㄨㄚˊ","擁":"ㄩㄥˇ","有":"ㄧㄡˋ","黑":"ㄏㄟ","白":"ㄅㄞˊ","分":"ㄈㄣˋ","明":"ㄇㄧㄥˊ","體":"ㄊㄧˇ","色":"ㄙㄜˋ","十":"ㄕˊ","好":"ㄏㄠˇ","辨":"ㄅㄧㄢˋ","認":"ㄖㄣˋ","藍":"ㄌㄢˊ","世":"ㄕˋ","界":"ㄐㄧㄝˋ","上":"ㄕㄤˋ","型":"ㄒㄧㄥˊ","最":"ㄗㄨㄟˋ","大":"ㄉㄚˋ","哺":"ㄅㄨˇ","乳":"ㄖㄨˇ","動":"ㄉㄨㄥˋ","物":"ㄨˋ","小":"ㄒㄧㄠˇ","狗":"ㄍㄡˇ","骨":"ㄍㄨˇ","開":"ㄎㄞ","心":"ㄒㄧㄣ","地":"ㄉㄧˋ","跑":"ㄆㄠˇ","向":"ㄒㄧㄤˋ","主":"ㄓㄨˇ","人":"ㄖㄣˊ","請":"ㄑㄧㄥˇ","要":"ㄧㄠ","隨":"ㄙㄨㄟˊ","便":"ㄅㄧㄢˋ","公":"ㄍㄨㄥ","園":"ㄩㄢˊ","裡":"ㄌㄧˇ","野":"ㄧㄝˇ","生":"ㄕㄥ","家":"ㄐㄧㄚ","新":"ㄒㄧㄣ","餐":"ㄘㄢ","廳":"ㄊㄧㄥ","吸":"ㄒㄧ","引":"ㄧㄣˇ","了":"˙ㄌㄜ","很":"ㄏㄣˇ","多":"ㄉㄨㄛ","前":"ㄑㄧㄢˊ","品":"ㄆㄧㄣˇ","美":"ㄇㄟˇ","剛":"ㄍㄤ","摘":"ㄓㄞ","下":"ㄒㄧㄚˋ","水":"ㄕㄨㄟˇ","果":"ㄍㄨㄛˇ","吃":"ㄔ","甜":"ㄊㄧㄢˊ","在":"ㄗㄞˋ","漆":"ㄑㄧ","深":"ㄕㄣ","利":"ㄌㄧˋ","用":"ㄩㄥˋ","發":"ㄈㄚ","光":"ㄍㄨㄤ","器":"ㄑㄧˋ","誘":"ㄧㄡˋ","捕":"ㄅㄨˇ","獵":"ㄌㄧㄝˋ","夕":"ㄒㄧˋ","陽":"ㄧㄤˊ","緩":"ㄏㄨㄢˇ","入":"ㄖㄨˋ","平":"ㄆㄧㄥˊ","線":"ㄒㄧㄢˋ","以":"ㄧˇ","聰":"ㄘㄨㄥ","船":"ㄔㄨㄢˊ","隻":"ㄓ","旁":"ㄆㄤˊ","跳":"ㄊㄧㄠˋ","躍":"ㄩㄝˋ","老":"ㄌㄠˇ","鼠":"ㄕㄨˇ","溜":"ㄌㄧㄡˋ","煙":"ㄧㄢ","就":"ㄐㄧㄡˋ","牆":"ㄑㄧㄤˊ","角":"ㄐㄩㄝˊ","洞":"ㄉㄨㄥˋ","穴":"ㄒㄩㄝˋ","風":"ㄈㄥ","箏":"ㄓㄥ","被":"ㄅㄟˋ","高":"ㄍㄠ","樹":"ㄕㄨˋ","枝":"ㄓ","巨":"ㄐㄩˋ","拍":"ㄆㄞ","打":"ㄉㄚˇ","岸":"ㄢˋ","邊":"ㄅㄧㄢ","岩":"ㄧㄢˊ","石":"ㄕˊ"};
+const CHAR_ZHUYIN = {"一":"ㄧ","上":"ㄕㄤˋ","下":"ㄒㄧㄚˋ","不":"ㄅㄨˋ","世":"ㄕˋ","中":"ㄓㄨㄥ","主":"ㄓㄨˇ","乳":"ㄖㄨˇ","了":"˙ㄌㄜ","人":"ㄖㄣˊ","仙":"ㄒㄧㄢ","以":"ㄧˇ","份":"ㄈㄣˋ","住":"ㄓㄨˋ","併":"ㄅㄧㄥˋ","來":"ㄌㄞˊ","便":"ㄅㄧㄢˋ","先":"ㄒㄧㄢ","光":"ㄍㄨㄤ","入":"ㄖㄨˋ","公":"ㄍㄨㄥ","刀":"ㄉㄠ","分":"ㄈㄣ","利":"ㄌㄧˋ","到":"ㄉㄠˋ","前":"ㄑㄧㄢˊ","剛":"ㄍㄤ","動":"ㄉㄨㄥˋ","十":"ㄕˊ","原":"ㄩㄢˊ","叨":"ㄉㄠ","叼":"ㄉㄧㄠ","吃":"ㄔ","向":"ㄒㄧㄤˋ","吸":"ㄒㄧ","品":"ㄆㄧㄣˇ","哺":"ㄅㄨˇ","喂":"ㄨㄟˋ","嗅":"ㄒㄧㄡˋ","嘗":"ㄔㄤˊ","嘲":"ㄔㄠˊ","器":"ㄑㄧˋ","園":"ㄩㄢˊ","在":"ㄗㄞˋ","地":"ㄉㄧˋ","型":"ㄒㄧㄥˊ","夕":"ㄒㄧˋ","多":"ㄉㄨㄛ","大":"ㄉㄚˋ","好":"ㄏㄠˇ","家":"ㄐㄧㄚ","小":"ㄒㄧㄠˇ","就":"ㄐㄧㄡˋ","岩":"ㄧㄢˊ","岸":"ㄢˋ","巨":"ㄐㄩˋ","常":"ㄔㄤˊ","平":"ㄆㄧㄥˊ","并":"ㄅㄧㄥˋ","廣":"ㄍㄨㄤˇ","廳":"ㄊㄧㄥ","引":"ㄧㄣˇ","彈":"ㄉㄢˋ","很":"ㄏㄣˇ","心":"ㄒㄧㄣ","忱":"ㄔㄣˊ","打":"ㄉㄚˇ","拍":"ㄆㄞ","括":"ㄍㄨㄚ","拼":"ㄆㄧㄣ","捕":"ㄅㄨˇ","掠":"ㄌㄩㄝˋ","摘":"ㄓㄞ","擁":"ㄩㄥˇ","敏":"ㄇㄧㄣˇ","敦":"ㄉㄨㄣ","新":"ㄒㄧㄣ","旁":"ㄆㄤˊ","明":"ㄇㄧㄥˊ","是":"ㄕˋ","最":"ㄗㄨㄟˋ","有":"ㄧㄡˇ","望":"ㄨㄤˋ","朝":"ㄔㄠˊ","果":"ㄍㄨㄛˇ","枝":"ㄓ","樹":"ㄕㄨˋ","水":"ㄕㄨㄟˇ","沈":"ㄕㄣˇ","沉":"ㄔㄣˊ","沒":"ㄇㄟˊ","沙":"ㄕㄚ","洋":"ㄧㄤˊ","洞":"ㄉㄨㄥˋ","活":"ㄏㄨㄛˊ","浪":"ㄌㄤˋ","海":"ㄏㄞˇ","涼":"ㄌㄧㄤˊ","深":"ㄕㄣ","溜":"ㄌㄧㄡ","漆":"ㄑㄧ","潮":"ㄔㄠˊ","煙":"ㄧㄢ","燈":"ㄉㄥ","牆":"ㄑㄧㄤˊ","片":"ㄆㄧㄢˋ","物":"ㄨˋ","狗":"ㄍㄡˇ","獵":"ㄌㄧㄝˋ","琥":"ㄏㄨˇ","甜":"ㄊㄧㄢˊ","生":"ㄕㄥ","用":"ㄩㄥˋ","界":"ㄐㄧㄝˋ","畏":"ㄨㄟˋ","發":"ㄈㄚ","白":"ㄅㄞˊ","的":"˙ㄉㄜ","盡":"ㄐㄧㄣˋ","盤":"ㄆㄢˊ","看":"ㄎㄢˋ","眼":"ㄧㄢˇ","石":"ㄕˊ","穴":"ㄒㄩㄝˋ","站":"ㄓㄢˋ","箏":"ㄓㄥ","籠":"ㄌㄨㄥˊ","紗":"ㄕㄚ","線":"ㄒㄧㄢˋ","緩":"ㄏㄨㄢˇ","纏":"ㄔㄢˊ","美":"ㄇㄟˇ","老":"ㄌㄠˇ","者":"ㄓㄜˇ","聰":"ㄘㄨㄥ","船":"ㄔㄨㄢˊ","色":"ㄙㄜˋ","苦":"ㄎㄨˇ","草":"ㄘㄠˇ","華":"ㄏㄨㄚˊ","著":"˙ㄓㄜ","藍":"ㄌㄢˊ","虎":"ㄏㄨˇ","蟬":"ㄔㄢˊ","被":"ㄅㄟˋ","裡":"ㄌㄧˇ","要":"ㄧㄠˋ","覺":"ㄐㄩㄝˊ","角":"ㄐㄧㄠˇ","認":"ㄖㄣˋ","誘":"ㄧㄡˋ","請":"ㄑㄧㄥˇ","豚":"ㄊㄨㄣˊ","豪":"ㄏㄠˊ","賞":"ㄕㄤˇ","賺":"ㄓㄨㄢˋ","起":"ㄑㄧˇ","跑":"ㄆㄠˇ","跳":"ㄊㄧㄠˋ","躍":"ㄩㄝˋ","辨":"ㄅㄧㄢˋ","逐":"ㄓㄨˊ","這":"ㄓㄜˋ","進":"ㄐㄧㄣˋ","邊":"ㄅㄧㄢ","野":"ㄧㄝˇ","鑽":"ㄗㄨㄢ","開":"ㄎㄞ","闊":"ㄎㄨㄛˋ","陳":"ㄔㄣˊ","陽":"ㄧㄤˊ","隆":"ㄌㄨㄥˊ","隨":"ㄙㄨㄟˊ","隻":"ㄓ","靈":"ㄌㄧㄥˊ","非":"ㄈㄟ","頭":"ㄊㄡˊ","風":"ㄈㄥ","食":"ㄕˊ","餐":"ㄘㄢ","餵":"ㄨㄟˋ","驚":"ㄐㄧㄥ","骨":"ㄍㄨˇ","體":"ㄊㄧˇ","高":"ㄍㄠ","魚":"ㄩˊ","鮮":"ㄒㄧㄢ","鯊":"ㄕㄚ","鯨":"ㄐㄧㄥ","黑":"ㄏㄟ","鼠":"ㄕㄨˇ","龍":"ㄌㄨㄥˊ"};
 
         const gameState = {
             studentName: '',
@@ -1337,7 +1097,7 @@ currentSelectedSpan: null
             document.documentElement.style.setProperty('--game-font-scale', scale);
             document.getElementById('fontPreviewText').style.fontSize = `calc(1.5rem * ${scale})`;
         }
-        function testVoice(text) { updateVoiceSettings(); speak(text); }
+        function testVoice(text) { speak(text); }
 
         function selectMechanic(mech) {
             gameState.mechanic = mech;
@@ -1378,7 +1138,7 @@ currentSelectedSpan: null
                         const ans = gameState.userAnswers[i];
                         if (ans) {
                             const q = gameState.questions[i];
-                            let isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.q[ans.charIndex] === q.wrong);
+                            let isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.at.includes(ans.charIndex));
                             if (!isCorrect) isWrong = true;
                         } else isWrong = true;
                     }
@@ -1475,9 +1235,9 @@ currentSelectedSpan: null
             const toneHtml = tone === '˙' ? '<span class="zhuyin-neutral" aria-hidden="true">˙</span>' : tone && tone !== 'ˉ' ? '<span class="zhuyin-tone" aria-hidden="true">' + escapeHtml(tone) + '</span>' : '';
             return '<span class="zhuyin-syllable" role="img" aria-label="' + escapeHtml(syllable) + '" style="--stack-top:' + stackTop + 'em;--tone-top:' + toneTop + 'em"><span class="zhuyin-stack" aria-hidden="true">' + stack + '</span>' + toneHtml + '</span>';
         }
-        function renderAnnotatedText(text) {
-            return Array.from(String(text ?? '')).map((char) => {
-                const zhuyin = gameState.showZhuyin ? String(CHAR_ZHUYIN[char] || '') : '';
+        function renderAnnotatedText(text, z = []) {
+            return Array.from(String(text ?? '')).map((char, i) => {
+                const zhuyin = gameState.showZhuyin ? String(z[i] || CHAR_ZHUYIN[char] || '') : '';
                 if (!zhuyin || !/[\u3400-\u9fff\uF900-\uFAFF]/.test(char)) return escapeHtml(char);
                 return '<span class="zhuyin-char"><span class="zhuyin-base">' + escapeHtml(char) + '</span>' + renderZhuyinSyllable(zhuyin) + '</span>';
             }).join('');
@@ -1485,15 +1245,16 @@ currentSelectedSpan: null
         function renderZhuyinPlaceholder(placeholderHtml, char) {
             return placeholderHtml;
         }
-        function renderQuestionTextWithPlaceholders(text, placeholderHtml, placeholderChar = '') {
+        function renderQuestionTextWithPlaceholders(text, placeholderHtml, placeholderChar = '', z = []) {
             const value = String(text ?? '');
             const pattern = /(?:\[\s*\]|［\s*］)/g;
-            let output = '', last = 0, match;
+            let output = '', last = 0, match, k = 0;
             while ((match = pattern.exec(value))) {
-                output += renderAnnotatedText(value.slice(last, match.index)) + renderZhuyinPlaceholder(placeholderHtml, placeholderChar);
+                output += renderAnnotatedText(value.slice(last, match.index), z.slice(k)) + renderZhuyinPlaceholder(placeholderHtml, placeholderChar);
+                k += match.index - last + 1;
                 last = pattern.lastIndex;
             }
-            return output + renderAnnotatedText(value.slice(last));
+            return output + renderAnnotatedText(value.slice(last), z.slice(k));
         }
 function renderWordQ(q) {
             const container = document.getElementById('wordContainer');
@@ -1507,9 +1268,9 @@ function renderWordQ(q) {
                 const res = gameState.results[gameState.currentIndex];
                 if (res && res.isCorrect) { answerText = q.a; isCorrect = true; }
             }
-            const answerHtml = answerText ? '<span style="color:' + (isCorrect ? '#4CAF50' : '#26A69A') + '">' + renderAnnotatedText(answerText) + '</span>' : '';
+            const answerHtml = answerText ? '<span style="color:' + (isCorrect ? '#4CAF50' : '#26A69A') + '">' + renderAnnotatedText(answerText, answerText === q.a ? [q.z[q.at[0]]] : []) + '</span>' : '';
             const placeholderHtml = '<span class="word-placeholder">' + answerHtml + '</span>';
-            container.innerHTML = renderQuestionTextWithPlaceholders(q.q, placeholderHtml, q.a);
+            container.innerHTML = renderQuestionTextWithPlaceholders(q.q, placeholderHtml, q.a, q.z);
             if (gameState.enableSpeech) {
                 const icon = document.createElement('span');
                 icon.className = 'speaker-icon'; icon.textContent = '🔊';
@@ -1522,7 +1283,7 @@ function renderWordQ(q) {
             if (!gameState.optionOrders[q.id]) gameState.optionOrders[q.id] = shuffleArray([...(q.options || [])]);
             gameState.optionOrders[q.id].forEach(opt => {
                 const btn = document.createElement('button');
-                btn.className = 'option-btn'; btn.innerHTML = renderAnnotatedText(opt);
+                btn.className = 'option-btn'; btn.innerHTML = renderAnnotatedText(opt, opt === q.a ? [q.z[q.at[0]]] : []);
                 if (gameState.mechanic === 'exam') {
                     if (gameState.userAnswers[gameState.currentIndex]?.userAnswer === opt) btn.classList.add('selected-exam');
                     btn.onclick = () => { gameState.userAnswers[gameState.currentIndex] = {questionId: q.id, userAnswer: opt}; renderQuestion(); };
@@ -1549,14 +1310,14 @@ function renderWordQ(q) {
             let isCorrectChallenge = gameState.mechanic === 'challenge' && gameState.results[gameState.currentIndex]?.isCorrect;
             q.q.split('').forEach((char, charIdx) => {
                 const span = document.createElement('span');
-                span.className = 'sentence-char'; span.innerHTML = renderAnnotatedText(char);
+                span.className = 'sentence-char'; span.innerHTML = renderAnnotatedText(char, q.at.includes(charIdx) ? [] : [q.z[charIdx]]);
                 if (gameState.mechanic === 'exam') {
                     const saved = gameState.userAnswers[gameState.currentIndex];
                     if (saved && saved.charIndex === charIdx) { span.innerHTML = renderAnnotatedText(saved.userAnswer); span.classList.add('exam-modified'); }
                     span.onclick = () => openCorrectionModal(q, char, charIdx, span);
                 } else {
                     if (isCorrectChallenge) {
-                        if (char === q.wrong) { span.innerHTML = renderAnnotatedText(q.a); span.classList.add('challenge-corrected'); }
+                        if (q.at.includes(charIdx)) { span.innerHTML = renderAnnotatedText(q.a, [q.z[q.at[0]]]); span.classList.add('challenge-corrected'); }
                     } else span.onclick = () => handleChallengeSentenceClick(q, char, charIdx, span);
                 }
                 container.appendChild(span);
@@ -1571,7 +1332,7 @@ function renderWordQ(q) {
                 gameState.isLocked = true; btn.classList.add('correct');
                 if (placeholders.length) {
                     placeholders.forEach((placeholder) => {
-                        placeholder.innerHTML = '<span style="color:#4CAF50">' + renderAnnotatedText(opt) + '</span>';
+                        placeholder.innerHTML = '<span style="color:#4CAF50">' + renderAnnotatedText(opt, [q.z[q.at[0]]]) + '</span>';
                         placeholder.style.borderBottom = 'none';
                     });
                 }
@@ -1598,7 +1359,7 @@ function renderWordQ(q) {
         }
         function handleChallengeSentenceClick(q, char, idx, span) {
             if (gameState.isLocked) return;
-            if (char === q.wrong) {
+            if (q.at.includes(idx)) {
                 span.classList.add('selected-error');
                 openCorrectionModal(q, char, idx, span);
             } else {
@@ -1627,7 +1388,7 @@ function renderWordQ(q) {
                 const val = input.value.trim(); if (!val) return;
                 if (gameState.mechanic === 'challenge') {
                     if (val === q.a) {
-                        spanElement.innerHTML = renderAnnotatedText(val); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
+                        spanElement.innerHTML = renderAnnotatedText(val, [q.z[q.at[0]]]); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
                         if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:true, passedOnFirstTry:true};
                         else gameState.results[gameState.currentIndex].isCorrect = true;
                         if (gameState.enableSpeech) speak(q.speakFull || q.full, () => setTimeout(nextQuestionChallenge, 500));
@@ -1665,7 +1426,7 @@ function renderWordQ(q) {
                     const ans = gameState.userAnswers[idx];
                     if (ans) {
                         userVal = ans.userAnswer;
-                        isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.q[ans.charIndex] === q.wrong);
+                        isCorrect = gameState.gameType === 'word' ? (ans.userAnswer === q.a) : (ans.userAnswer === q.a && q.at.includes(ans.charIndex));
                     }
                 }
                 if (isCorrect) correctCount++;
