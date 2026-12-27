@@ -735,6 +735,19 @@
         .word-container, .sentence-container, .word-placeholder { color: #263238; }
         input[type="checkbox"], input[type="radio"] { color-scheme: light; }
 </style>
+<style id="ux-improve-style">
+        .card-logo { position: absolute; top: 14px; right: 14px; width: 60px; height: 60px; pointer-events: none; background: url(data:image/png;base64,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) center / contain no-repeat; }
+        #centralInstruction.hint { color: #7A4B00; background: #FFF3CD; border-radius: 12px; padding: 0.4rem 1rem; }
+        .option-btn.tried { background-color: #ECEFF1; border-color: #90A4AE; color: #546E7A; box-shadow: none; text-decoration: line-through; cursor: default; }
+        .option-btn { position: relative; }
+        .option-btn.tried::after { content: "✕"; position: absolute; top: 4px; right: 8px; font-size: 1.1rem; line-height: 1; }
+        #settings-modal { max-height: 94vh; overflow-y: auto; }
+        .sentence-char.hint-area { background-color: #FFF3CD; border-bottom: 3px solid #FF9800; border-radius: 0; }
+        #correction-hint { min-height: 2rem; text-align: center; font-size: 1.2rem; font-weight: bold; color: #7A4B00; margin-bottom: 0.5rem; }
+        #correction-hint .zhuyin-syllable { font-size: 1.1rem; }
+        #correction-options { display: none; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 0.5rem; }
+        #timerContainer.off, #resultsTime.off, #resultsName:empty { display: none; }
+</style>
 </head>
 <body class="flex items-center justify-center min-h-screen relative bg-gray-100">
 <style id="lesson-home-link-style">
@@ -769,13 +782,7 @@
     <!-- 1. 首頁 (Home) -->
     <div id="mainScreen" class="screen active">
         <div class="card">
-            <!-- 設定按鈕 -->
-            <button onclick="openSettingsModal()" class="absolute top-4 right-4 text-gray-400 hover:text-teal-600 transition" title="設定">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-            </button>
+            <div class="card-logo" role="img" aria-label="特工365"></div>
 
             <div class="flex flex-col h-full justify-between items-center py-2">
                 <!-- 標題 -->
@@ -788,8 +795,8 @@
 
                 <!-- 姓名輸入 -->
                 <div class="w-full max-w-md mx-auto">
-                    <label for="studentName" class="block text-gray-700 font-bold mb-1 text-lg text-left pl-2">請輸入姓名：</label>
-                    <input type="text" id="studentName" class="w-full p-2 border-2 border-teal-300 rounded-xl focus:outline-none focus:border-teal-500 text-xl text-center bg-gray-50 shadow-inner" placeholder="例如：王小明">
+                    <label for="studentName" class="block text-gray-700 font-bold mb-1 text-lg text-left pl-2">姓名（可以不填）：</label>
+                    <input type="text" id="studentName" class="w-full p-2 border-2 border-teal-300 rounded-xl focus:outline-none focus:border-teal-500 text-xl text-center bg-gray-50 shadow-inner" autocomplete="off">
                 </div>
 
                 <!-- 模式選擇 -->
@@ -816,6 +823,7 @@
 
                 <!-- 下載區 -->
                 <div class="w-full max-w-md mx-auto border-t border-teal-100 pt-2 mt-2">
+                    <button onclick="openSettingsModal()" class="btn btn-secondary w-full text-xl mb-3">⚙️ 設定</button>
                     <button onclick="generateWorksheet(this)" class="btn btn-secondary w-full text-base py-2 bg-teal-50 text-teal-700 hover:bg-teal-100 border-teal-200 shadow-sm hover:shadow">
                         📄 下載 Word 學習單 (A4題目+解答)
                     </button>
@@ -837,7 +845,24 @@
                     <span class="ml-2 text-gray-700 font-bold">顯示每字注音</span>
                 </label>
             </div>
-            <p class="text-sm text-gray-500 mb-3">開啟後，題目、句子與選項中的每個字都會在右側顯示台灣注音。</p>
+            <div class="flex items-center justify-between mb-3">
+                <label for="roundSize" class="text-lg font-bold text-gray-600">🎯 每回題數</label>
+                <select id="roundSize" class="border-2 border-teal-300 rounded-xl h-11 px-3 text-lg font-bold" onchange="uxRound = this.value; saveUxSettings()"></select>
+            </div>
+            <div class="flex items-center justify-between mb-3">
+                <span class="text-lg font-bold text-gray-600">👆 句子改錯</span>
+                <label class="flex items-center cursor-pointer">
+                    <input type="checkbox" id="pickMode" class="form-checkbox h-6 w-6 text-teal-600 rounded" onchange="saveUxSettings()">
+                    <span class="ml-2 text-gray-700 font-bold">選字作答</span>
+                </label>
+            </div>
+            <div class="flex items-center justify-between mb-3">
+                <span class="text-lg font-bold text-gray-600">⏱️ 計時</span>
+                <label class="flex items-center cursor-pointer">
+                    <input type="checkbox" id="showTimer" class="form-checkbox h-6 w-6 text-teal-600 rounded" onchange="saveUxSettings()">
+                    <span class="ml-2 text-gray-700 font-bold">顯示時間</span>
+                </label>
+            </div>
 <select id="voiceSelect" class="select-style w-full border-gray-300 mb-3 h-10 py-1 text-base"></select>
             <div class="flex items-center bg-gray-100 rounded-lg p-2 mb-3">
                 <span class="text-sm font-bold text-gray-500 mr-2">語速</span>
@@ -872,6 +897,7 @@
     <!-- 2. 主選單 -->
     <div id="modeScreen" class="screen">
         <div class="card text-center items-center justify-center">
+            <div class="card-logo" role="img" aria-label="特工365"></div>
             <h2 class="text-3xl font-bold mb-2 text-gray-700">選擇題型</h2>
             <p id="welcomeMsg" class="text-xl text-teal-600 font-bold mb-6"></p>
             <div id="modeDescription" class="mb-6 p-3 bg-yellow-50 text-yellow-800 rounded-lg font-bold w-full max-w-md"></div>
@@ -900,7 +926,7 @@
                 </div>
             </div>
             
-            <p id="centralInstruction" class="text-center"></p>
+            <p id="centralInstruction" class="text-center" aria-live="polite"></p>
 
             <div class="flex justify-between items-center mb-2 px-2 flex-shrink-0">
                 <div id="progressContainer" class="info-text">1 / 10</div>
@@ -920,10 +946,12 @@
                 </div>
             </div>
 
-            <!-- 修正輸入彈窗 -->
+            <!-- 修正輸入彈窗（打字或選字） -->
             <div id="correction-modal">
                 <span class="close-modal-x" onclick="closeCorrectionModal()">✕</span>
-                <h3 class="text-xl font-bold text-gray-700 mb-4 text-center">請輸入正確的字</h3>
+                <h3 class="text-xl font-bold text-gray-700 mb-4 text-center" id="correction-title">請輸入正確的字</h3>
+                <div id="correction-hint" aria-live="polite"></div>
+                <div id="correction-options"></div>
                 <input type="text" id="correction-input" maxlength="1" autocomplete="off">
                 <div class="flex gap-4">
                     <button id="correction-cancel" class="btn btn-secondary flex-1 text-lg py-3 hidden">取消</button>
@@ -950,6 +978,7 @@
     <div id="resultsScreen" class="screen">
         <div class="card text-center flex flex-col h-full">
             <div class="flex-shrink-0">
+                <div class="card-logo" role="img" aria-label="特工365"></div>
                 <h2 id="resultsTitle" class="text-4xl font-bold text-green-700 mb-4">測驗結束</h2>
                 <p id="resultsName" class="text-2xl text-gray-800 font-bold mb-2"></p>
 
@@ -960,6 +989,7 @@
             
                 <div class="bg-gray-50 p-4 rounded-xl border border-gray-200 mb-4 text-left">
                     <h3 class="text-lg font-bold text-gray-700 mb-2">📄 下載成績報告：</h3>
+                    <input type="text" id="reportName" class="w-full p-2 mb-2 border-2 border-teal-300 rounded-xl text-lg bg-white" placeholder="姓名（可以不填）" aria-label="姓名，可以不填" autocomplete="off" oninput="gameState.studentName = this.value.trim(); showResultsName()">
                     <div class="flex flex-col sm:flex-row gap-2">
                         <select id="downloadFormat" class="select-style flex-1 h-12 py-2">
                             <option value="pdf">PDF (列印格式)</option>
@@ -1002,8 +1032,6 @@
 
     <script>
         const synth = window.speechSynthesis;
-        const speechUtterance = new SpeechSynthesisUtterance();
-        speechUtterance.lang = 'zh-TW'; 
 
         // Helper function to shuffle an array (used for options)
         function shuffleArray(array) {
@@ -1030,18 +1058,18 @@ const QUESTIONS_DB = {
     {"id": "w12", "q": "[]底", "options": ["浴", "容", "谷"], "a": "谷", "full": "谷底", "at": [0], "z": ["ㄍㄨˇ", "ㄉㄧˇ"]}
   ],
   "sentence": [
-    {"id": "s1", "q": "江繡真小姐是台灣首位完成聖母峰登頂的女性。", "wrong": "繡", "a": "秀", "full": "江秀真小姐是台灣首位完成聖母峰登頂的女性。", "at": [1], "z": ["ㄐㄧㄤ", "ㄒㄧㄡˋ", "ㄓㄣ", "ㄒㄧㄠˇ", "ㄐㄧㄝˇ", "ㄕˋ", "ㄊㄞˊ", "ㄨㄢ", "ㄕㄡˇ", "ㄨㄟˋ", "ㄨㄢˊ", "ㄔㄥˊ", "ㄕㄥˋ", "ㄇㄨˇ", "ㄈㄥ", "ㄉㄥ", "ㄉㄧㄥˇ", "˙ㄉㄜ", "ㄋㄩˇ", "ㄒㄧㄥˋ", ""]},
-    {"id": "s2", "q": "自從他出國旅遊回來後，個性變得非常開浪。", "wrong": "浪", "a": "朗", "full": "自從他出國旅遊回來後，個性變得非常開朗。", "at": [18], "z": ["ㄗˋ", "ㄘㄨㄥˊ", "ㄊㄚ", "ㄔㄨ", "ㄍㄨㄛˊ", "ㄌㄩˇ", "ㄧㄡˊ", "ㄏㄨㄟˊ", "ㄌㄞˊ", "ㄏㄡˋ", "", "ㄍㄜˋ", "ㄒㄧㄥˋ", "ㄅㄧㄢˋ", "˙ㄉㄜ", "ㄈㄟ", "ㄔㄤˊ", "ㄎㄞ", "ㄌㄤˇ", ""]},
-    {"id": "s3", "q": "這群冒險家計畫今年夏天挑戰燈上玉山。", "wrong": "燈", "a": "登", "full": "這群冒險家計畫今年夏天挑戰登上玉山。", "at": [13], "z": ["ㄓㄜˋ", "ㄑㄩㄣˊ", "ㄇㄠˋ", "ㄒㄧㄢˇ", "ㄐㄧㄚ", "ㄐㄧˋ", "ㄏㄨㄚˋ", "ㄐㄧㄣ", "ㄋㄧㄢˊ", "ㄒㄧㄚˋ", "ㄊㄧㄢ", "ㄊㄧㄠˇ", "ㄓㄢˋ", "ㄉㄥ", "ㄕㄤˋ", "ㄩˋ", "ㄕㄢ", ""]},
-    {"id": "s4", "q": "珠幕朗瑪峰是喜馬拉雅山脈的主峰。", "wrong": "幕", "a": "穆", "full": "珠穆朗瑪峰是喜馬拉雅山脈的主峰。", "at": [1], "z": ["ㄓㄨ", "ㄇㄨˋ", "ㄌㄤˇ", "ㄇㄚˇ", "ㄈㄥ", "ㄕˋ", "ㄒㄧˇ", "ㄇㄚˇ", "ㄌㄚ", "ㄧㄚˇ", "ㄕㄢ", "ㄇㄞˋ", "˙ㄉㄜ", "ㄓㄨˇ", "ㄈㄥ", ""]},
-    {"id": "s5", "q": "挑戰珠穆朗馬峰需要具備極佳的體力與毅力。", "wrong": "馬", "a": "瑪", "full": "挑戰珠穆朗瑪峰需要具備極佳的體力與毅力。", "at": [5], "z": ["ㄊㄧㄠˇ", "ㄓㄢˋ", "ㄓㄨ", "ㄇㄨˋ", "ㄌㄤˇ", "ㄇㄚˇ", "ㄈㄥ", "ㄒㄩ", "ㄧㄠˋ", "ㄐㄩˋ", "ㄅㄟˋ", "ㄐㄧˊ", "ㄐㄧㄚ", "˙ㄉㄜ", "ㄊㄧˇ", "ㄌㄧˋ", "ㄩˇ", "ㄧˋ", "ㄌㄧˋ", ""]},
-    {"id": "s6", "q": "這座山鋒高聳入雲，氣勢相當驚人。", "wrong": "鋒", "a": "峰", "full": "這座山峰高聳入雲，氣勢相當驚人。", "at": [3], "z": ["ㄓㄜˋ", "ㄗㄨㄛˋ", "ㄕㄢ", "ㄈㄥ", "ㄍㄠ", "ㄙㄨㄥˇ", "ㄖㄨˋ", "ㄩㄣˊ", "", "ㄑㄧˋ", "ㄕˋ", "ㄒㄧㄤ", "ㄉㄤ", "ㄐㄧㄥ", "ㄖㄣˊ", ""]},
-    {"id": "s7", "q": "姆親對我們的照顧是無微不至的。", "wrong": "姆", "a": "母", "full": "母親對我們的照顧是無微不至的。", "at": [0], "z": ["ㄇㄨˇ", "ㄑㄧㄣ", "ㄉㄨㄟˋ", "ㄨㄛˇ", "˙ㄇㄣ", "˙ㄉㄜ", "ㄓㄠˋ", "ㄍㄨˋ", "ㄕˋ", "ㄨˊ", "ㄨㄟˊ", "ㄅㄨˊ", "ㄓˋ", "˙ㄉㄜ", ""]},
-    {"id": "s8", "q": "這部電影的主角外表冷庫，其實內心很溫暖。", "wrong": "庫", "a": "酷", "full": "這部電影的主角外表冷酷，其實內心很溫暖。", "at": [10], "z": ["ㄓㄜˋ", "ㄅㄨˋ", "ㄉㄧㄢˋ", "ㄧㄥˇ", "˙ㄉㄜ", "ㄓㄨˇ", "ㄐㄩㄝˊ", "ㄨㄞˋ", "ㄅㄧㄠˇ", "ㄌㄥˇ", "ㄎㄨˋ", "", "ㄑㄧˊ", "ㄕˊ", "ㄋㄟˋ", "ㄒㄧㄣ", "ㄏㄣˇ", "ㄨㄣ", "ㄋㄨㄢˇ", ""]},
-    {"id": "s9", "q": "經過多年的摩練，他的劍術已達到爐火純青的境界。", "wrong": "摩", "a": "磨", "full": "經過多年的磨練，他的劍術已達到爐火純青的境界。", "at": [5], "z": ["ㄐㄧㄥ", "ㄍㄨㄛˋ", "ㄉㄨㄛ", "ㄋㄧㄢˊ", "˙ㄉㄜ", "ㄇㄛˊ", "ㄌㄧㄢˋ", "", "ㄊㄚ", "˙ㄉㄜ", "ㄐㄧㄢˋ", "ㄕㄨˋ", "ㄧˇ", "ㄉㄚˊ", "ㄉㄠˋ", "ㄌㄨˊ", "ㄏㄨㄛˇ", "ㄔㄨㄣˊ", "ㄑㄧㄥ", "˙ㄉㄜ", "ㄐㄧㄥˋ", "ㄐㄧㄝˋ", ""]},
-    {"id": "s10", "q": "選手們正試著沿著陡峭的岩壁向上潘登。", "wrong": "潘", "a": "攀", "full": "選手們正試著沿著陡峭的岩壁向上攀登。", "at": [15], "z": ["ㄒㄩㄢˇ", "ㄕㄡˇ", "˙ㄇㄣ", "ㄓㄥˋ", "ㄕˋ", "˙ㄓㄜ", "ㄧㄢˊ", "˙ㄓㄜ", "ㄉㄡˇ", "ㄑㄧㄠˋ", "˙ㄉㄜ", "ㄧㄢˊ", "ㄅㄧˋ", "ㄒㄧㄤˋ", "ㄕㄤˋ", "ㄆㄢ", "ㄉㄥ", ""]},
-    {"id": "s11", "q": "運動員每天都要接受艱苦的訊練來提升體能。", "wrong": "訊", "a": "訓", "full": "運動員每天都要接受艱苦的訓練來提升體能。", "at": [12], "z": ["ㄩㄣˋ", "ㄉㄨㄥˋ", "ㄩㄢˊ", "ㄇㄟˇ", "ㄊㄧㄢ", "ㄉㄡ", "ㄧㄠˋ", "ㄐㄧㄝ", "ㄕㄡˋ", "ㄐㄧㄢ", "ㄎㄨˇ", "˙ㄉㄜ", "ㄒㄩㄣˋ", "ㄌㄧㄢˋ", "ㄌㄞˊ", "ㄊㄧˊ", "ㄕㄥ", "ㄊㄧˇ", "ㄋㄥˊ", ""]},
-    {"id": "s12", "q": "即便身處人生俗底，我們也要抱持希望。", "wrong": "俗", "a": "谷", "full": "即便身處人生谷底，我們也要抱持希望。", "at": [6], "z": ["ㄐㄧˊ", "ㄅㄧㄢˋ", "ㄕㄣ", "ㄔㄨˇ", "ㄖㄣˊ", "ㄕㄥ", "ㄍㄨˇ", "ㄉㄧˇ", "", "ㄨㄛˇ", "˙ㄇㄣ", "ㄧㄝˇ", "ㄧㄠˋ", "ㄅㄠˋ", "ㄔˊ", "ㄒㄧ", "ㄨㄤˋ", ""]}
+    {"id": "s1", "q": "江繡真小姐是台灣首位完成聖母峰登頂的女性。", "wrong": "繡", "a": "秀", "options": ["秀", "繡", "琇"], "full": "江秀真小姐是台灣首位完成聖母峰登頂的女性。", "at": [1], "z": ["ㄐㄧㄤ", "ㄒㄧㄡˋ", "ㄓㄣ", "ㄒㄧㄠˇ", "ㄐㄧㄝˇ", "ㄕˋ", "ㄊㄞˊ", "ㄨㄢ", "ㄕㄡˇ", "ㄨㄟˋ", "ㄨㄢˊ", "ㄔㄥˊ", "ㄕㄥˋ", "ㄇㄨˇ", "ㄈㄥ", "ㄉㄥ", "ㄉㄧㄥˇ", "˙ㄉㄜ", "ㄋㄩˇ", "ㄒㄧㄥˋ", ""]},
+    {"id": "s2", "q": "自從他出國旅遊回來後，個性變得非常開浪。", "wrong": "浪", "a": "朗", "options": ["朗", "浪", "郎"], "full": "自從他出國旅遊回來後，個性變得非常開朗。", "at": [18], "z": ["ㄗˋ", "ㄘㄨㄥˊ", "ㄊㄚ", "ㄔㄨ", "ㄍㄨㄛˊ", "ㄌㄩˇ", "ㄧㄡˊ", "ㄏㄨㄟˊ", "ㄌㄞˊ", "ㄏㄡˋ", "", "ㄍㄜˋ", "ㄒㄧㄥˋ", "ㄅㄧㄢˋ", "˙ㄉㄜ", "ㄈㄟ", "ㄔㄤˊ", "ㄎㄞ", "ㄌㄤˇ", ""]},
+    {"id": "s3", "q": "這群冒險家計畫今年夏天挑戰燈上玉山。", "wrong": "燈", "a": "登", "options": ["登", "燈", "澄"], "full": "這群冒險家計畫今年夏天挑戰登上玉山。", "at": [13], "z": ["ㄓㄜˋ", "ㄑㄩㄣˊ", "ㄇㄠˋ", "ㄒㄧㄢˇ", "ㄐㄧㄚ", "ㄐㄧˋ", "ㄏㄨㄚˋ", "ㄐㄧㄣ", "ㄋㄧㄢˊ", "ㄒㄧㄚˋ", "ㄊㄧㄢ", "ㄊㄧㄠˇ", "ㄓㄢˋ", "ㄉㄥ", "ㄕㄤˋ", "ㄩˋ", "ㄕㄢ", ""]},
+    {"id": "s4", "q": "珠幕朗瑪峰是喜馬拉雅山脈的主峰。", "wrong": "幕", "a": "穆", "options": ["穆", "幕", "拇"], "full": "珠穆朗瑪峰是喜馬拉雅山脈的主峰。", "at": [1], "z": ["ㄓㄨ", "ㄇㄨˋ", "ㄌㄤˇ", "ㄇㄚˇ", "ㄈㄥ", "ㄕˋ", "ㄒㄧˇ", "ㄇㄚˇ", "ㄌㄚ", "ㄧㄚˇ", "ㄕㄢ", "ㄇㄞˋ", "˙ㄉㄜ", "ㄓㄨˇ", "ㄈㄥ", ""]},
+    {"id": "s5", "q": "挑戰珠穆朗馬峰需要具備極佳的體力與毅力。", "wrong": "馬", "a": "瑪", "options": ["瑪", "馬", "拇"], "full": "挑戰珠穆朗瑪峰需要具備極佳的體力與毅力。", "at": [5], "z": ["ㄊㄧㄠˇ", "ㄓㄢˋ", "ㄓㄨ", "ㄇㄨˋ", "ㄌㄤˇ", "ㄇㄚˇ", "ㄈㄥ", "ㄒㄩ", "ㄧㄠˋ", "ㄐㄩˋ", "ㄅㄟˋ", "ㄐㄧˊ", "ㄐㄧㄚ", "˙ㄉㄜ", "ㄊㄧˇ", "ㄌㄧˋ", "ㄩˇ", "ㄧˋ", "ㄌㄧˋ", ""]},
+    {"id": "s6", "q": "這座山鋒高聳入雲，氣勢相當驚人。", "wrong": "鋒", "a": "峰", "options": ["峰", "鋒", "奉"], "full": "這座山峰高聳入雲，氣勢相當驚人。", "at": [3], "z": ["ㄓㄜˋ", "ㄗㄨㄛˋ", "ㄕㄢ", "ㄈㄥ", "ㄍㄠ", "ㄙㄨㄥˇ", "ㄖㄨˋ", "ㄩㄣˊ", "", "ㄑㄧˋ", "ㄕˋ", "ㄒㄧㄤ", "ㄉㄤ", "ㄐㄧㄥ", "ㄖㄣˊ", ""]},
+    {"id": "s7", "q": "姆親對我們的照顧是無微不至的。", "wrong": "姆", "a": "母", "options": ["母", "姆", "每"], "full": "母親對我們的照顧是無微不至的。", "at": [0], "z": ["ㄇㄨˇ", "ㄑㄧㄣ", "ㄉㄨㄟˋ", "ㄨㄛˇ", "˙ㄇㄣ", "˙ㄉㄜ", "ㄓㄠˋ", "ㄍㄨˋ", "ㄕˋ", "ㄨˊ", "ㄨㄟˊ", "ㄅㄨˊ", "ㄓˋ", "˙ㄉㄜ", ""]},
+    {"id": "s8", "q": "這部電影的主角外表冷庫，其實內心很溫暖。", "wrong": "庫", "a": "酷", "options": ["酷", "庫", "拇"], "full": "這部電影的主角外表冷酷，其實內心很溫暖。", "at": [10], "z": ["ㄓㄜˋ", "ㄅㄨˋ", "ㄉㄧㄢˋ", "ㄧㄥˇ", "˙ㄉㄜ", "ㄓㄨˇ", "ㄐㄩㄝˊ", "ㄨㄞˋ", "ㄅㄧㄠˇ", "ㄌㄥˇ", "ㄎㄨˋ", "", "ㄑㄧˊ", "ㄕˊ", "ㄋㄟˋ", "ㄒㄧㄣ", "ㄏㄣˇ", "ㄨㄣ", "ㄋㄨㄢˇ", ""]},
+    {"id": "s9", "q": "經過多年的摩練，他的劍術已達到爐火純青的境界。", "wrong": "摩", "a": "磨", "options": ["磨", "摩", "膜"], "full": "經過多年的磨練，他的劍術已達到爐火純青的境界。", "at": [5], "z": ["ㄐㄧㄥ", "ㄍㄨㄛˋ", "ㄉㄨㄛ", "ㄋㄧㄢˊ", "˙ㄉㄜ", "ㄇㄛˊ", "ㄌㄧㄢˋ", "", "ㄊㄚ", "˙ㄉㄜ", "ㄐㄧㄢˋ", "ㄕㄨˋ", "ㄧˇ", "ㄉㄚˊ", "ㄉㄠˋ", "ㄌㄨˊ", "ㄏㄨㄛˇ", "ㄔㄨㄣˊ", "ㄑㄧㄥ", "˙ㄉㄜ", "ㄐㄧㄥˋ", "ㄐㄧㄝˋ", ""]},
+    {"id": "s10", "q": "選手們正試著沿著陡峭的岩壁向上潘登。", "wrong": "潘", "a": "攀", "options": ["攀", "潘", "幡"], "full": "選手們正試著沿著陡峭的岩壁向上攀登。", "at": [15], "z": ["ㄒㄩㄢˇ", "ㄕㄡˇ", "˙ㄇㄣ", "ㄓㄥˋ", "ㄕˋ", "˙ㄓㄜ", "ㄧㄢˊ", "˙ㄓㄜ", "ㄉㄡˇ", "ㄑㄧㄠˋ", "˙ㄉㄜ", "ㄧㄢˊ", "ㄅㄧˋ", "ㄒㄧㄤˋ", "ㄕㄤˋ", "ㄆㄢ", "ㄉㄥ", ""]},
+    {"id": "s11", "q": "運動員每天都要接受艱苦的訊練來提升體能。", "wrong": "訊", "a": "訓", "options": ["訓", "訊", "詢"], "full": "運動員每天都要接受艱苦的訓練來提升體能。", "at": [12], "z": ["ㄩㄣˋ", "ㄉㄨㄥˋ", "ㄩㄢˊ", "ㄇㄟˇ", "ㄊㄧㄢ", "ㄉㄡ", "ㄧㄠˋ", "ㄐㄧㄝ", "ㄕㄡˋ", "ㄐㄧㄢ", "ㄎㄨˇ", "˙ㄉㄜ", "ㄒㄩㄣˋ", "ㄌㄧㄢˋ", "ㄌㄞˊ", "ㄊㄧˊ", "ㄕㄥ", "ㄊㄧˇ", "ㄋㄥˊ", ""]},
+    {"id": "s12", "q": "即便身處人生俗底，我們也要抱持希望。", "wrong": "俗", "a": "谷", "options": ["谷", "俗", "浴"], "full": "即便身處人生谷底，我們也要抱持希望。", "at": [6], "z": ["ㄐㄧˊ", "ㄅㄧㄢˋ", "ㄕㄣ", "ㄔㄨˇ", "ㄖㄣˊ", "ㄕㄥ", "ㄍㄨˇ", "ㄉㄧˇ", "", "ㄨㄛˇ", "˙ㄇㄣ", "ㄧㄝˇ", "ㄧㄠˋ", "ㄅㄠˋ", "ㄔˊ", "ㄒㄧ", "ㄨㄤˋ", ""]}
   ]
 }
 
@@ -1050,7 +1078,7 @@ const QUESTIONS_DB = {
         
 
         
-const CHAR_ZHUYIN = {"上":"ㄕㄤˋ","不":"ㄅㄨˋ","主":"ㄓㄨˇ","也":"ㄧㄝˇ","人":"ㄖㄣˊ","今":"ㄐㄧㄣ","他":"ㄊㄚ","位":"ㄨㄟˋ","佳":"ㄐㄧㄚ","來":"ㄌㄞˊ","便":"ㄅㄧㄢˋ","俗":"ㄙㄨˊ","個":"ㄍㄜˋ","們":"˙ㄇㄣ","備":"ㄅㄟˋ","入":"ㄖㄨˋ","內":"ㄋㄟˋ","其":"ㄑㄧˊ","具":"ㄐㄩˋ","冒":"ㄇㄠˋ","冷":"ㄌㄥˇ","凳":"ㄉㄥˋ","出":"ㄔㄨ","到":"ㄉㄠˋ","劍":"ㄐㄧㄢˋ","力":"ㄌㄧˋ","動":"ㄉㄨㄥˋ","勢":"ㄕˋ","升":"ㄕㄥ","即":"ㄐㄧˊ","受":"ㄕㄡˋ","台":"ㄊㄞˊ","向":"ㄒㄧㄤˋ","員":"ㄩㄢˊ","喜":"ㄒㄧˇ","回":"ㄏㄨㄟˊ","國":"ㄍㄨㄛˊ","境":"ㄐㄧㄥˋ","壁":"ㄅㄧˋ","夏":"ㄒㄧㄚˋ","外":"ㄨㄞˋ","多":"ㄉㄨㄛ","天":"ㄊㄧㄢ","女":"ㄋㄩˇ","姆":"ㄇㄨˇ","姐":"ㄐㄧㄝˇ","媽":"ㄇㄚ","季":"ㄐㄧˋ","完":"ㄨㄢˊ","家":"ㄐㄧㄚ","容":"ㄖㄨㄥˊ","實":"ㄕˊ","對":"ㄉㄨㄟˋ","小":"ㄒㄧㄠˇ","山":"ㄕㄢ","岩":"ㄧㄢˊ","峭":"ㄑㄧㄠˋ","峰":"ㄈㄥ","已":"ㄧˇ","希":"ㄒㄧ","常":"ㄔㄤˊ","幕":"ㄇㄨˋ","年":"ㄋㄧㄢˊ","底":"ㄉㄧˇ","座":"ㄗㄨㄛˋ","庫":"ㄎㄨˋ","影":"ㄧㄥˇ","很":"ㄏㄣˇ","後":"ㄏㄡˋ","得":"ㄉㄜˊ","從":"ㄘㄨㄥˊ","微":"ㄨㄟˊ","心":"ㄒㄧㄣ","性":"ㄒㄧㄥˋ","慕":"ㄇㄨˋ","成":"ㄔㄥˊ","我":"ㄨㄛˇ","戰":"ㄓㄢˋ","手":"ㄕㄡˇ","抱":"ㄅㄠˋ","拇":"ㄇㄨˇ","拉":"ㄌㄚ","持":"ㄔˊ","挑":"ㄊㄧㄠˇ","接":"ㄐㄧㄝ","提":"ㄊㄧˊ","摩":"ㄇㄛˊ","攀":"ㄆㄢ","旅":"ㄌㄩˇ","是":"ㄕˋ","暖":"ㄋㄨㄢˇ","朗":"ㄌㄤˇ","望":"ㄨㄤˋ","梵":"ㄈㄢˋ","極":"ㄐㄧˊ","正":"ㄓㄥˋ","毅":"ㄧˋ","母":"ㄇㄨˇ","每":"ㄇㄟˇ","氣":"ㄑㄧˋ","江":"ㄐㄧㄤ","沿":"ㄧㄢˊ","浩":"ㄏㄠˋ","浪":"ㄌㄤˋ","浴":"ㄩˋ","溫":"ㄨㄣ","潘":"ㄆㄢ","灣":"ㄨㄢ","火":"ㄏㄨㄛˇ","無":"ㄨˊ","照":"ㄓㄠˋ","燈":"ㄉㄥ","爐":"ㄌㄨˊ","玉":"ㄩˋ","珠":"ㄓㄨ","瑪":"ㄇㄚˇ","生":"ㄕㄥ","界":"ㄐㄧㄝˋ","畫":"ㄏㄨㄚˋ","當":"ㄉㄤ","登":"ㄉㄥ","的":"˙ㄉㄜ","相":"ㄒㄧㄤˋ","真":"ㄓㄣ","磨":"ㄇㄛˊ","秀":"ㄒㄧㄡˋ","穆":"ㄇㄨˋ","純":"ㄔㄨㄣˊ","經":"ㄐㄧㄥ","練":"ㄌㄧㄢˋ","繡":"ㄒㄧㄡˋ","群":"ㄑㄩㄣˊ","聖":"ㄕㄥˋ","聳":"ㄙㄨㄥˇ","能":"ㄋㄥˊ","脈":"ㄇㄞˋ","自":"ㄗˋ","至":"ㄓˋ","與":"ㄩˇ","艱":"ㄐㄧㄢ","苦":"ㄎㄨˇ","著":"˙ㄓㄜ","處":"ㄔㄨˇ","蜂":"ㄈㄥ","術":"ㄕㄨˋ","表":"ㄅㄧㄠˇ","要":"ㄧㄠˋ","親":"ㄑㄧㄣ","角":"ㄐㄧㄠˇ","計":"ㄐㄧˋ","訊":"ㄒㄩㄣˋ","訓":"ㄒㄩㄣˋ","試":"ㄕˋ","變":"ㄅㄧㄢˋ","谷":"ㄍㄨˇ","身":"ㄕㄣ","這":"ㄓㄜˋ","遊":"ㄧㄡˊ","運":"ㄩㄣˋ","過":"ㄍㄨㄛˋ","達":"ㄉㄚˊ","選":"ㄒㄩㄢˇ","郎":"ㄌㄤˊ","部":"ㄅㄨˋ","都":"ㄉㄡ","酷":"ㄎㄨˋ","鋒":"ㄈㄥ","開":"ㄎㄞ","陡":"ㄉㄡˇ","險":"ㄒㄧㄢˇ","雅":"ㄧㄚˇ","雲":"ㄩㄣˊ","電":"ㄉㄧㄢˋ","需":"ㄒㄩ","青":"ㄑㄧㄥ","非":"ㄈㄟ","頂":"ㄉㄧㄥˇ","顧":"ㄍㄨˋ","首":"ㄕㄡˇ","香":"ㄒㄧㄤ","馬":"ㄇㄚˇ","馴":"ㄒㄩㄣˊ","驚":"ㄐㄧㄥ","體":"ㄊㄧˇ","高":"ㄍㄠ","魔":"ㄇㄛˊ"};
+const CHAR_ZHUYIN = {"上":"ㄕㄤˋ","不":"ㄅㄨˋ","主":"ㄓㄨˇ","也":"ㄧㄝˇ","人":"ㄖㄣˊ","今":"ㄐㄧㄣ","他":"ㄊㄚ","位":"ㄨㄟˋ","佳":"ㄐㄧㄚ","來":"ㄌㄞˊ","便":"ㄅㄧㄢˋ","俗":"ㄙㄨˊ","個":"ㄍㄜˋ","們":"˙ㄇㄣ","備":"ㄅㄟˋ","入":"ㄖㄨˋ","內":"ㄋㄟˋ","其":"ㄑㄧˊ","具":"ㄐㄩˋ","冒":"ㄇㄠˋ","冷":"ㄌㄥˇ","凳":"ㄉㄥˋ","出":"ㄔㄨ","到":"ㄉㄠˋ","劍":"ㄐㄧㄢˋ","力":"ㄌㄧˋ","動":"ㄉㄨㄥˋ","勢":"ㄕˋ","升":"ㄕㄥ","即":"ㄐㄧˊ","受":"ㄕㄡˋ","台":"ㄊㄞˊ","向":"ㄒㄧㄤˋ","員":"ㄩㄢˊ","喜":"ㄒㄧˇ","回":"ㄏㄨㄟˊ","國":"ㄍㄨㄛˊ","境":"ㄐㄧㄥˋ","壁":"ㄅㄧˋ","夏":"ㄒㄧㄚˋ","外":"ㄨㄞˋ","多":"ㄉㄨㄛ","天":"ㄊㄧㄢ","奉":"ㄈㄥˋ","女":"ㄋㄩˇ","姆":"ㄇㄨˇ","姐":"ㄐㄧㄝˇ","媽":"ㄇㄚ","季":"ㄐㄧˋ","完":"ㄨㄢˊ","家":"ㄐㄧㄚ","容":"ㄖㄨㄥˊ","實":"ㄕˊ","對":"ㄉㄨㄟˋ","小":"ㄒㄧㄠˇ","山":"ㄕㄢ","岩":"ㄧㄢˊ","峭":"ㄑㄧㄠˋ","峰":"ㄈㄥ","已":"ㄧˇ","希":"ㄒㄧ","常":"ㄔㄤˊ","幕":"ㄇㄨˋ","幡":"ㄈㄢ","年":"ㄋㄧㄢˊ","底":"ㄉㄧˇ","座":"ㄗㄨㄛˋ","庫":"ㄎㄨˋ","影":"ㄧㄥˇ","很":"ㄏㄣˇ","後":"ㄏㄡˋ","得":"ㄉㄜˊ","從":"ㄘㄨㄥˊ","微":"ㄨㄟˊ","心":"ㄒㄧㄣ","性":"ㄒㄧㄥˋ","慕":"ㄇㄨˋ","成":"ㄔㄥˊ","我":"ㄨㄛˇ","戰":"ㄓㄢˋ","手":"ㄕㄡˇ","抱":"ㄅㄠˋ","拇":"ㄇㄨˇ","拉":"ㄌㄚ","持":"ㄔˊ","挑":"ㄊㄧㄠˇ","接":"ㄐㄧㄝ","提":"ㄊㄧˊ","摩":"ㄇㄛˊ","攀":"ㄆㄢ","旅":"ㄌㄩˇ","是":"ㄕˋ","暖":"ㄋㄨㄢˇ","朗":"ㄌㄤˇ","望":"ㄨㄤˋ","梵":"ㄈㄢˋ","極":"ㄐㄧˊ","正":"ㄓㄥˋ","毅":"ㄧˋ","母":"ㄇㄨˇ","每":"ㄇㄟˇ","氣":"ㄑㄧˋ","江":"ㄐㄧㄤ","沿":"ㄧㄢˊ","浩":"ㄏㄠˋ","浪":"ㄌㄤˋ","浴":"ㄩˋ","溫":"ㄨㄣ","潘":"ㄆㄢ","澄":"ㄔㄥˊ","灣":"ㄨㄢ","火":"ㄏㄨㄛˇ","無":"ㄨˊ","照":"ㄓㄠˋ","燈":"ㄉㄥ","爐":"ㄌㄨˊ","玉":"ㄩˋ","珠":"ㄓㄨ","琇":"ㄒㄧㄡˋ","瑪":"ㄇㄚˇ","生":"ㄕㄥ","界":"ㄐㄧㄝˋ","畫":"ㄏㄨㄚˋ","當":"ㄉㄤ","登":"ㄉㄥ","的":"˙ㄉㄜ","相":"ㄒㄧㄤˋ","真":"ㄓㄣ","磨":"ㄇㄛˊ","秀":"ㄒㄧㄡˋ","穆":"ㄇㄨˋ","純":"ㄔㄨㄣˊ","經":"ㄐㄧㄥ","練":"ㄌㄧㄢˋ","繡":"ㄒㄧㄡˋ","群":"ㄑㄩㄣˊ","聖":"ㄕㄥˋ","聳":"ㄙㄨㄥˇ","能":"ㄋㄥˊ","脈":"ㄇㄞˋ","膜":"ㄇㄛˊ","自":"ㄗˋ","至":"ㄓˋ","與":"ㄩˇ","艱":"ㄐㄧㄢ","苦":"ㄎㄨˇ","著":"˙ㄓㄜ","處":"ㄔㄨˇ","蜂":"ㄈㄥ","術":"ㄕㄨˋ","表":"ㄅㄧㄠˇ","要":"ㄧㄠˋ","親":"ㄑㄧㄣ","角":"ㄐㄧㄠˇ","計":"ㄐㄧˋ","訊":"ㄒㄩㄣˋ","訓":"ㄒㄩㄣˋ","詢":"ㄒㄩㄣˊ","試":"ㄕˋ","變":"ㄅㄧㄢˋ","谷":"ㄍㄨˇ","身":"ㄕㄣ","這":"ㄓㄜˋ","遊":"ㄧㄡˊ","運":"ㄩㄣˋ","過":"ㄍㄨㄛˋ","達":"ㄉㄚˊ","選":"ㄒㄩㄢˇ","郎":"ㄌㄤˊ","部":"ㄅㄨˋ","都":"ㄉㄡ","酷":"ㄎㄨˋ","鋒":"ㄈㄥ","開":"ㄎㄞ","陡":"ㄉㄡˇ","險":"ㄒㄧㄢˇ","雅":"ㄧㄚˇ","雲":"ㄩㄣˊ","電":"ㄉㄧㄢˋ","需":"ㄒㄩ","青":"ㄑㄧㄥ","非":"ㄈㄟ","頂":"ㄉㄧㄥˇ","顧":"ㄍㄨˋ","首":"ㄕㄡˇ","香":"ㄒㄧㄤ","馬":"ㄇㄚˇ","馴":"ㄒㄩㄣˊ","驚":"ㄐㄧㄥ","體":"ㄊㄧˇ","高":"ㄍㄠ","魔":"ㄇㄛˊ"};
 
         const gameState = {
             studentName: '',
@@ -1083,6 +1111,48 @@ currentSelectedSpan: null
             const gameScreen = document.getElementById('gameScreen');
             if (gameScreen && gameScreen.classList.contains('active') && gameState.questions.length) renderQuestion();
         }
+        const UX_KEY = 'typoSquadSettings';
+        let uxRound = '0'; // 老師選的題數；0 是全部
+        function saveUxSettings() {
+            const v = { round: uxRound, pick: document.getElementById('pickMode').checked, timer: document.getElementById('showTimer').checked };
+            try { localStorage.setItem(UX_KEY, JSON.stringify(v)); } catch (e) {}
+            applyTimerSetting();
+        }
+        function loadUxSettings() {
+            let v = {};
+            try { v = JSON.parse(localStorage.getItem(UX_KEY)) || {}; } catch (e) {}
+            const max = Math.max(QUESTIONS_DB.word.length, QUESTIONS_DB.sentence.length); // 這一課有幾題就能選幾題
+            const sel = document.getElementById('roundSize');
+            sel.innerHTML = '<option value="0">全部（' + max + ' 題）</option>';
+            for (let i = 1; i < max; i++) sel.add(new Option(i + ' 題', i));
+            uxRound = /^\d+$/.test(v.round) ? String(v.round) : '0';
+            sel.value = Number(uxRound) < max ? uxRound : '0'; // 選的題數比這一課多時，就做全部
+            document.getElementById('pickMode').checked = v.pick === true;
+            document.getElementById('showTimer').checked = v.timer === true;
+            applyTimerSetting();
+        }
+        function applyTimerSetting() {
+            const off = !document.getElementById('showTimer').checked;
+            document.getElementById('timerContainer').classList.toggle('off', off);
+            document.getElementById('resultsTime').classList.toggle('off', off);
+        }
+        function showResultsName() { document.getElementById('resultsName').textContent = gameState.studentName ? `姓名：${gameState.studentName}` : ''; }
+        // 答錯：同一題第一次只提示，第二次起才扣心
+        function showHint(text) { const el = document.getElementById('centralInstruction'); el.textContent = text; el.classList.add('hint'); }
+        function missOnce(q) {
+            const n = gameState.misses[q.id] = (gameState.misses[q.id] || 0) + 1;
+            if (n > 1) loseLife();
+            return n;
+        }
+        // 答對後念完才換題；中途離開或按上下題就取消
+        function advanceAfterSpeech(q) {
+            gameState.isLocked = true;
+            const token = gameState.advanceToken = {};
+            const go = () => setTimeout(() => { if (gameState.advanceToken === token) nextQuestionChallenge(); }, 500);
+            gameState.replay = () => speak(q.speakFull || q.full, go);
+            if (gameState.enableSpeech) gameState.replay(); else setTimeout(go, 1000);
+        }
+        function cancelAdvance() { gameState.advanceToken = null; gameState.replay = null; gameState.isLocked = false; stopSpeak(); }
         function updateRateLabel() { document.getElementById('rateLabel').textContent = document.getElementById('rateRange').value; }
 
         function updateFontScale() {
@@ -1101,10 +1171,9 @@ currentSelectedSpan: null
 
         function checkNameAndStart() {
             const name = document.getElementById('studentName').value.trim();
-            if (!name) { alertMsg("請先輸入姓名喔！"); return; }
             gameState.studentName = name;
-            document.getElementById('welcomeMsg').textContent = `${name}同學，你好！`;
-            const mechText = gameState.mechanic === 'challenge' ? '🏰 闖關模式 (答錯扣血)' : '📝 測驗模式 (自由作答)';
+            document.getElementById('welcomeMsg').textContent = name ? `${name}同學，你好！` : '你好！';
+            const mechText = gameState.mechanic === 'challenge' ? '🏰 闖關模式 (同一題第二次答錯才扣心)' : '📝 測驗模式 (自由作答)';
             document.getElementById('modeDescription').textContent = `目前模式：${mechText}`;
             showScreen('modeScreen');
         }
@@ -1116,6 +1185,10 @@ currentSelectedSpan: null
 
         function restartGame(isReview = false) {
             gameState.optionOrders = {};
+            gameState.misses = {};
+            gameState.tried = {};
+            cancelAdvance();
+            closeCorrectionModal();
 
 
 
@@ -1142,6 +1215,8 @@ currentSelectedSpan: null
                 qs = wrongIndices.map(i => gameState.questions[i]);
             } else {
                 qs = [...QUESTIONS_DB[gameState.gameType]].sort(() => 0.5 - Math.random());
+                const size = Number(document.getElementById('roundSize').value);
+                if (size) qs = qs.slice(0, size);
             }
 
             gameState.questions = qs;
@@ -1169,6 +1244,7 @@ currentSelectedSpan: null
         }
 
         function showScreen(id) {
+            if (id !== 'gameScreen') { cancelAdvance(); closeCorrectionModal(); clearInterval(timerInterval); }
             document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
             document.getElementById(id).classList.add('active');
             window.scrollTo(0,0);
@@ -1189,6 +1265,7 @@ currentSelectedSpan: null
             document.getElementById('progressContainer').textContent = `${idx + 1} / ${total}`;
             document.getElementById('gameTitle').textContent = gameState.gameType === 'word' ? '詞語填空' : '句子改錯';
             const instruction = document.getElementById('centralInstruction');
+            instruction.classList.remove('hint');
             if (gameState.mechanic === 'exam') {
                 instruction.textContent = gameState.gameType === 'word' ? '請點選答案 (可修改)' : '請點選錯字並修正';
                 document.getElementById('btnPrev').disabled = (idx === 0);
@@ -1269,7 +1346,7 @@ function renderWordQ(q) {
                 const icon = document.createElement('span');
                 icon.className = 'speaker-icon'; icon.textContent = '🔊';
                 const speakText = String(q.speakFull || q.full || '').replace(/\[\s*\]/g, q.a);
-                icon.onclick = (e) => { e.stopPropagation(); speak(speakText); };
+                icon.onclick = (e) => { e.stopPropagation(); if (gameState.replay) gameState.replay(); else speak(speakText); };
                 container.appendChild(icon);
             }
             grid.innerHTML = '';
@@ -1286,7 +1363,8 @@ function renderWordQ(q) {
                         btn.classList.add('disabled-btn');
                         if (opt === q.a) btn.classList.add('correct');
                         btn.disabled = true;
-                    } else btn.onclick = () => handleChallengeWordSelect(q, opt, btn);
+                    } else if ((gameState.tried[q.id] || []).includes(opt)) { btn.classList.add('tried'); btn.disabled = true; }
+                    else btn.onclick = () => handleChallengeWordSelect(q, opt, btn);
                 }
                 grid.appendChild(btn);
             });
@@ -1298,7 +1376,7 @@ function renderWordQ(q) {
             if (gameState.enableSpeech) {
                 const icon = document.createElement('span');
                 icon.className = 'speaker-icon'; icon.textContent = '🔊';
-                icon.onclick = (e) => { e.stopPropagation(); speak(q.speakFull || q.full); };
+                icon.onclick = (e) => { e.stopPropagation(); if (gameState.replay) gameState.replay(); else speak(q.speakFull || q.full); };
                 container.appendChild(icon);
             }
             let isCorrectChallenge = gameState.mechanic === 'challenge' && gameState.results[gameState.currentIndex]?.isCorrect;
@@ -1333,10 +1411,10 @@ function renderWordQ(q) {
                 
                 if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:true, passedOnFirstTry:true};
                 else gameState.results[gameState.currentIndex].isCorrect = true;
-                if (gameState.enableSpeech) speak(q.speakFull || q.full, () => setTimeout(nextQuestionChallenge, 500));
-                else setTimeout(nextQuestionChallenge, 1500);
+                advanceAfterSpeech(q);
             } else {
-                btn.classList.add('wrong'); loseLife();
+                btn.classList.add('wrong'); btn.disabled = true;
+                (gameState.tried[q.id] = gameState.tried[q.id] || []).push(opt);
                 if (placeholders.length) {
                     placeholders.forEach((placeholder) => {
                         placeholder.innerHTML = '<span style="color:#EF5350">' + renderAnnotatedText(opt) + '</span>';
@@ -1348,7 +1426,9 @@ function renderWordQ(q) {
                     }, 500);
                 }
                 if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:false, wrongAnswer:opt, passedOnFirstTry:false};
-                setTimeout(() => btn.classList.remove('wrong'), 500);
+                setTimeout(() => { btn.classList.remove('wrong'); btn.classList.add('tried'); }, 500);
+                if (missOnce(q) === 1) { showHint('💡 再試一次，聽聽看念什麼'); speak(q.speakFull || q.full); }
+                else showHint('💡 把剩下的字放進去念念看');
             }
         }
         function handleChallengeSentenceClick(q, char, idx, span) {
@@ -1357,16 +1437,19 @@ function renderWordQ(q) {
                 span.classList.add('selected-error');
                 openCorrectionModal(q, char, idx, span);
             } else {
-                span.classList.add('flash-green-shake'); loseLife();
+                span.classList.add('flash-green-shake');
                 if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:false, wrongAnswer:'點錯位置', passedOnFirstTry:false};
                 setTimeout(() => span.classList.remove('flash-green-shake'), 800);
+                const near = missOnce(q) === 1 ? 2 : 1;
+                document.querySelectorAll('.sentence-char').forEach((s, i) => s.classList.toggle('hint-area', q.at.some(p => Math.abs(p - i) <= near)));
+                showHint('💡 錯字在黃色底線的地方');
             }
         }
 
-        function nextQuestionChallenge() { gameState.currentIndex++; gameState.isLocked = false; renderQuestion(); }
+        function nextQuestionChallenge() { gameState.advanceToken = null; gameState.replay = null; gameState.currentIndex++; gameState.isLocked = false; renderQuestion(); }
         function loseLife() { gameState.lives--; updateLivesUI(); if (gameState.lives <= 0) alertMsg("愛心用完了！挑戰失敗！", () => finishGame()); }
-        function prevQuestion() { if (gameState.currentIndex > 0) { gameState.currentIndex--; renderQuestion(); } }
-        function nextQuestion() { if (gameState.currentIndex < gameState.questions.length - 1) { gameState.currentIndex++; renderQuestion(); } }
+        function prevQuestion() { cancelAdvance(); if (gameState.currentIndex > 0) { gameState.currentIndex--; renderQuestion(); } }
+        function nextQuestion() { cancelAdvance(); if (gameState.currentIndex < gameState.questions.length - 1) { gameState.currentIndex++; renderQuestion(); } }
         function submitExam() { 
             const unanswered = gameState.userAnswers.filter(a => a === null).length;
             showConfirmBox(unanswered > 0 ? `還有 ${unanswered} 題未答，確定交卷？` : "確定交卷？", () => finishGame());
@@ -1376,27 +1459,47 @@ function renderWordQ(q) {
             gameState.currentSelectedSpan = spanElement; 
             const modal = document.getElementById('correction-modal');
             const input = document.getElementById('correction-input');
-            modal.style.display = 'block'; input.value = ''; input.focus();
+            const pick = document.getElementById('pickMode').checked;
+            const grid = document.getElementById('correction-options');
+            const hint = document.getElementById('correction-hint');
+            hint.innerHTML = '';
+            document.getElementById('correction-title').textContent = pick ? '請選出正確的字' : '請輸入正確的字';
+            input.style.display = pick ? 'none' : ''; grid.style.display = pick ? 'grid' : 'none';
+            document.getElementById('correction-confirm').style.display = pick ? 'none' : '';
+            grid.innerHTML = '';
+            modal.style.display = 'block'; input.value = ''; if (!pick) input.focus();
             document.getElementById('correction-cancel').onclick = () => closeCorrectionModal();
-            document.getElementById('correction-confirm').onclick = () => {
-                const val = input.value.trim(); if (!val) return;
+            const answer = (val, btn) => {
+                if (!val || gameState.isLocked) return;
                 if (gameState.mechanic === 'challenge') {
                     if (val === q.a) {
                         spanElement.innerHTML = renderAnnotatedText(val, [q.z[q.at[0]]]); spanElement.style.color = '#4CAF50'; modal.style.display = 'none';
                         if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:true, passedOnFirstTry:true};
                         else gameState.results[gameState.currentIndex].isCorrect = true;
-                        if (gameState.enableSpeech) speak(q.speakFull || q.full, () => setTimeout(nextQuestionChallenge, 500));
-                        else setTimeout(nextQuestionChallenge, 1500);
+                        advanceAfterSpeech(q);
                     } else {
-                        input.style.animation = 'shake 0.5s ease'; loseLife();
                         if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:false, wrongAnswer:val, passedOnFirstTry:false};
-                        setTimeout(() => input.style.animation = '', 500);
+                        if (btn) { btn.classList.add('tried'); btn.disabled = true; }
+                        else { input.style.animation = 'shake 0.5s ease'; setTimeout(() => input.style.animation = '', 500); input.select(); }
+                        hint.innerHTML = '💡 再試一次，這個字念 ' + renderZhuyinSyllable(q.z[q.at[0]]);
+                        missOnce(q);
                     }
                 } else {
                     gameState.userAnswers[gameState.currentIndex] = {questionId: q.id, userAnswer: val, charIndex: idx};
                     modal.style.display = 'none'; renderQuestion();
                 }
             };
+            document.getElementById('correction-confirm').onclick = () => answer(input.value.trim());
+            if (pick) {
+                const key = q.id + '-pick';
+                if (!gameState.optionOrders[key]) gameState.optionOrders[key] = shuffleArray(q.options);
+                gameState.optionOrders[key].forEach(opt => {
+                    const btn = document.createElement('button');
+                    btn.className = 'option-btn'; btn.innerHTML = renderAnnotatedText(opt, opt === q.a ? [q.z[q.at[0]]] : []);
+                    btn.onclick = () => answer(opt, btn);
+                    grid.appendChild(btn);
+                });
+            }
         }
 
         function closeCorrectionModal() {
@@ -1426,7 +1529,7 @@ function renderWordQ(q) {
                 if (isCorrect) correctCount++;
                 return { q, isCorrect, userVal };
             });
-            document.getElementById('resultsName').textContent = `姓名：${gameState.studentName}`;
+            document.getElementById('reportName').value = gameState.studentName; showResultsName();
             document.getElementById('resultsScore').textContent = `分數：${Math.round((correctCount/gameState.questions.length)*100)} 分 (${correctCount} / ${gameState.questions.length})`;
             document.getElementById('resultsTime').textContent = "時間：" + document.getElementById('timerContainer').textContent;
             if (correctCount === gameState.questions.length) document.getElementById('reviewErrorsBtn').classList.add('hidden');
@@ -1468,14 +1571,21 @@ function renderWordQ(q) {
 
         function speak(text, callback = null) {
             if (!gameState.enableSpeech) { if (callback) setTimeout(callback, 1000); return; }
-            if (synth.speaking) synth.cancel();
-            speechUtterance.text = text;
-            speechUtterance.rate = parseFloat(document.getElementById('rateRange').value);
+            const id = stopSpeak();
+            const u = new SpeechSynthesisUtterance(text);
+            u.lang = 'zh-TW';
+            u.rate = parseFloat(document.getElementById('rateRange').value);
             const v = synth.getVoices().find(voice => voice.name === document.getElementById('voiceSelect').value);
-            if(v) speechUtterance.voice = v;
-            speechUtterance.onend = () => { if (callback) callback(); speechUtterance.onend = null; };
-            synth.speak(speechUtterance);
+            if (v) u.voice = v;
+            let ended = false;
+            const done = () => { if (ended) return; ended = true; clearTimeout(guard); if (callback && id === speakId) callback(); };
+            const guard = setTimeout(done, 3000 + text.length * 500 / u.rate); // 裝置沒有語音時也能換題
+            u.onend = done; u.onerror = done;
+            currentUtterance = u;
+            synth.speak(u);
         }
+        let speakId = 0, currentUtterance = null;
+        function stopSpeak() { speakId++; try { synth.cancel(); } catch (e) {} return speakId; }
 
         function initVoice() {
             const voices = synth.getVoices().filter(v => v.lang.startsWith('zh'));
@@ -1485,6 +1595,7 @@ function renderWordQ(q) {
         }
         speechSynthesis.onvoiceschanged = initVoice;
         window.onload = () => { setTimeout(initVoice, 500); };
+        loadUxSettings();
 
         function executeDownload() {
             const format = document.getElementById('downloadFormat').value;
@@ -1508,9 +1619,9 @@ function renderWordQ(q) {
                 <table style="width:100%;border-collapse:collapse;margin-top:1rem;"><tr style="background:#eee;"><th style="border:1px solid #ddd;padding:8px;">題目</th><th style="border:1px solid #ddd;padding:8px;">作答</th><th style="border:1px solid #ddd;padding:8px;">正解</th><th style="border:1px solid #ddd;padding:8px;">結果</th></tr>
                 ${gameState.finalReport.map(r => `<tr><td style="border:1px solid #ddd;padding:8px;">${r.q.q}</td><td style="border:1px solid #ddd;padding:8px;">${r.userVal}</td><td style="border:1px solid #ddd;padding:8px;">${r.q.a}</td><td style="border:1px solid #ddd;padding:8px;">${r.isCorrect?'O':'X'}</td></tr>`).join('')}</table>`;
             document.body.appendChild(el);
-            html2pdf().from(el).set({margin:10, filename:`成績單_${gameState.studentName}.pdf`, jsPDF:{format:'a4'}}).save().then(()=>document.body.removeChild(el));
+            html2pdf().from(el).set({margin:10, filename:`成績單${gameState.studentName ? '_' + gameState.studentName : ''}.pdf`, jsPDF:{format:'a4'}}).save().then(()=>document.body.removeChild(el));
         }
-        function saveFile(c,e,m) { const b = new Blob([c],{type:m}), u = URL.createObjectURL(b), a = document.createElement('a'); a.href = u; a.download = `錯字搜查隊_${gameState.studentName}.${e}`; a.click(); }
+        function saveFile(c,e,m) { const b = new Blob([c],{type:m}), u = URL.createObjectURL(b), a = document.createElement('a'); a.href = u; a.download = `錯字搜查隊${gameState.studentName ? '_' + gameState.studentName : ''}.${e}`; a.click(); }
 
         function generateWorksheet(btn) {
             const oldText = btn.textContent; btn.textContent = "⏳ 製作中..."; btn.disabled = true;
