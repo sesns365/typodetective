@@ -6,13 +6,11 @@
     <meta name="darkreader-lock">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>錯字搜查隊 - 雙模式版</title>
-    <!-- 引入 Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- 引入 html2pdf.js 用於成績單 PDF 下載 -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <style>
-        /* 載入字體 */
-        @import url('https://fonts.cdnfonts.com/css/iansui');
+        /* 芫荽字體（SIL Open Font License 1.1）：先用系統字顯示，載好再換；full 只在學生輸入其他字時下載 */
+        @font-face { font-family: Iansui; font-display: swap; src: url(../../assets/iansui-full.woff2) format('woff2'); unicode-range: U+4E00-9FFF; }
+        @font-face { font-family: Iansui; font-display: swap; src: url(../../assets/iansui-ui.woff2) format('woff2'); unicode-range: U+20,U+3001,U+3105,U+3129,U+4E00,U+4E09-4E0B,U+4E0D,U+4E26,U+4E2D,U+4E3B,U+4E5F,U+4E86,U+4E8C,U+4E94,U+4EA4,U+4EC0,U+4EE5,U+4F4D,U+4F5C,U+4F60,U+4FDD,U+4FEE,U+500B,U+505A,U+514D,U+5165,U+5168,U+518D,U+51FA,U+5206-5207,U+5217,U+5230,U+5236,U+524D,U+5269,U+52D5,U+5340,U+5357,U+5361,U+5370,U+5377,U+53BB,U+53D6,U+53E5,U+53EA,U+53EF,U+53F3,U+540C-540D,U+544A,U+55AE,U+5668,U+56DB,U+56DE,U+56FA,U+570D,U+5728,U+5730,U+578B,U+5831,U+586B,U+591A,U+5927,U+5931,U+597D,U+59CB,U+59D3,U+5B50,U+5B57,U+5B78,U+5B8C,U+5B9A,U+5BEB,U+5C0D,U+5C0F,U+5C31,U+5DE5,U+5E2B,U+5E55,U+5E7E,U+5E95,U+5F0F,U+5F15,U+5F48,U+5F8C,U+5FC3,U+5FF5,U+606F,U+611B,U+61C9,U+6210,U+6216,U+6230,U+6232,U+624D,U+6253,U+6263,U+627E,U+628A,U+6301,U+6309,U+6311,U+6372,U+63D0,U+63DB,U+641C,U+64C7,U+6539,U+653E,U+6557,U+6574,U+6578,U+6587,U+65B9,U+65BC,U+662F,U+6642,U+6700,U+6709,U+672A,U+675F,U+6797,U+679C,U+67E5,U+683C,U+6848,U+695A,U+6977,U+6A19,U+6A21,U+6A23,U+6AA2,U+6B21,U+6B62-6B63,U+6BCF,U+6BD4,U+6C92,U+6CE8,U+6D88,U+6DF1,U+6DFA,U+6E05,U+6E2C,U+700F,U+7247-7248,U+7279,U+73A9,U+7528,U+7531,U+756B,U+767D,U+7684,U+76EE,U+76F4,U+770B,U+78BA,U+793A,U+7981,U+7A7A,U+7A97,U+7B26,U+7B2C,U+7B54,U+7B97,U+7BC4,U+7CFE,U+7D14,U+7D44,U+7D50,U+7DDA,U+7E2E,U+7E3E,U+7F6E,U+7FA4,U+7FA9,U+7FD2,U+7FF0,U+8001,U+8072,U+807D,U+80FD,U+81EA,U+8207,U+8239,U+8272,U+865F,U+87A2,U+88DD,U+88FD,U+8996,U+89BD,U+89D2,U+89E3,U+89F8,U+8A08,U+8A0A,U+8A0E,U+8A2D,U+8A5E,U+8A66,U+8A9E,U+8AA4,U+8AB2,U+8ABF,U+8ACB,U+8B80,U+8B8A,U+8D77,U+8DDD,U+8F09,U+8F38,U+9010,U+9014,U+9019,U+901F,U+9032,U+904A,U+9078,U+907F,U+9084,U+90E8,U+914D,U+91CD,U+9215,U+932F,U+958B,U+9593,U+95B1,U+95D6,U+95DC,U+9632,U+968A,U+96D9,U+96E2,U+9762,U+97F3,U+9801,U+9805,U+9810,U+9846,U+984C,U+986F,U+9996,U+9A57,U+9AD4,U+9EBC,U+9EC3,U+9EDE; }
+        @font-face { font-family: Iansui; font-display: swap; src: url(../../assets/t/n5A04.woff2) format('woff2'); unicode-range: U+3002,U+3106-3125,U+3127-3128,U+4E58,U+4E73,U+4E82,U+4E8B,U+4EBA,U+4ED6,U+4EE4,U+4EF6,U+4EFB,U+4EFD,U+4F55,U+4F8B,U+4FC2,U+5011,U+5149,U+5167,U+5177,U+5192,U+51AC,U+51B7,U+51BD,U+5225,U+5277,U+5306,U+5343,U+539F,U+53C3,U+53E3,U+53F0,U+5408,U+5448,U+55A7,U+55C5,U+56B4,U+56EA,U+5716,U+5834,U+58C1,U+590F,U+591C,U+5929,U+5967,U+5BA3-5BA4,U+5BB6,U+5BD2,U+5C07,U+5C4B,U+5C71,U+5CA9,U+5E03,U+5E25,U+5E38,U+5E74,U+5E7D,U+5EE0,U+5F26,U+5F31,U+5F35,U+5F65,U+5F71,U+5F88,U+5F97,U+5F9E,U+5FAE,U+611F,U+6158,U+61F8,U+627F,U+6392,U+64C1,U+661F,U+665A,U+66DC,U+66F8,U+6703,U+672D,U+67D3,U+682A,U+68CB,U+69AE,U+6B8A,U+6C34,U+6CC9,U+6CE1,U+6D41,U+6D77,U+6DE8,U+6E32,U+6EF2,U+6EFE,U+6F06,U+6F32,U+6F3F,U+6F54,U+6F6E,U+6FC3,U+706B,U+70AB,U+70BA,U+70C8,U+7159,U+71B1,U+71C8,U+71D9,U+71DF,U+721B,U+7246,U+734E,U+73E0,U+73FE,U+7469,U+751F,U+7522,U+767C,U+7729,U+77F3,U+7814,U+7901,U+795E,U+7A2E,U+7A76,U+7C4D,U+7CFB,U+7D05,U+7E2B,U+7E3D,U+7E7C,U+7F85,U+7F8E,U+8000,U+8139,U+81ED,U+821E,U+8292,U+842C,U+8457,U+863F,U+87F2,U+88C2,U+8981,U+898B,U+8C37,U+8C8C,U+8C93,U+8E8D,U+8FD1,U+8FF7,U+901A,U+9020,U+904E,U+9069,U+908A,U+908F,U+9109,U+91AC,U+93E1,U+947D,U+9583,U+9663,U+96E8,U+971E,U+975E,U+9760,U+97FF,U+9802,U+984F,U+9928,U+9ED8,U+9F4A; }
         
         :root {
             /* 定義遊戲文字縮放變數，預設 1.0 */
@@ -205,306 +203,7 @@
             line-height: 1;
         }
         
-        .zhuyin-char {
-            display: inline-flex;
-            align-items: center;
-            vertical-align: middle;
-            margin: 0 0.06em;
-            letter-spacing: 0;
-            line-height: 1;
-        }
-        .zhuyin-base {
-            display: inline-block;
-            line-height: 1.1;
-        }
-        .zhuyin-syllable {
-            display: inline-block;
-            position: relative;
-            width: 1.9em;
-            height: 4em;
-            flex: 0 0 1.9em;
-            vertical-align: middle;
-            font-size: 0.42em;
-            line-height: 1;
-            letter-spacing: 0;
-            font-weight: 400;
-            writing-mode: horizontal-tb;
-            text-orientation: upright;
-        }
-        .zhuyin-stack {
-            position: absolute;
-            left: 0;
-            top: var(--stack-top);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 1em;
-        }
-        .zhuyin-stack > span {
-            display: block;
-            width: 1em;
-            height: 1em;
-            line-height: 1;
-            text-align: center;
-            letter-spacing: 0;
-        }
-        .zhuyin-tone {
-            position: absolute;
-            left: 1.5em;
-            top: calc(var(--tone-top) - 0.62em);
-            width: 0.7em;
-            line-height: 1;
-            text-align: center;
-        }
 
-        .zhuyin-neutral {
-            position: absolute;
-            left: 0.05em;
-            top: calc(var(--stack-top) - 1.1em);
-            width: 1em;
-            line-height: 1;
-            text-align: center;
-        }
-        /* 逐字注音間距調整 */
-        .zhuyin-char {
-            display: inline-flex;
-            align-items: center;
-            vertical-align: middle;
-            margin: 0 0.06em;
-            letter-spacing: 0;
-            line-height: 1;
-        }
-        .zhuyin-base {
-            display: inline-block;
-            line-height: 1.1;
-        }
-        .zhuyin-syllable {
-            display: inline-block;
-            position: relative;
-            width: 1.85em;
-            height: 4em;
-            flex: 0 0 1.85em;
-            vertical-align: middle;
-            font-size: 0.42em;
-            line-height: 1;
-            letter-spacing: 0;
-            font-weight: 400;
-            writing-mode: horizontal-tb;
-            text-orientation: upright;
-        }
-        .zhuyin-stack {
-            position: absolute;
-            left: 0;
-            top: var(--stack-top);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 1em;
-        }
-        .zhuyin-stack > span {
-            display: block;
-            width: 1em;
-            height: 1em;
-            line-height: 1;
-            text-align: center;
-            letter-spacing: 0;
-        }
-        .zhuyin-tone {
-            position: absolute;
-            left: 1.2em;
-            top: calc(var(--tone-top) - 0.6em);
-            width: 0.7em;
-            line-height: 1;
-            text-align: center;
-        }
-        .zhuyin-neutral {
-            position: absolute;
-            left: 0;
-            top: calc(var(--stack-top) - 0.8em);
-            width: 1em;
-            line-height: 1;
-            text-align: center;
-        }
-        /* 逐字注音間距調整 v2 */
-        .zhuyin-char {
-            display: inline-flex;
-            align-items: center;
-            vertical-align: middle;
-            margin: 0 0.06em;
-            letter-spacing: 0;
-            line-height: 1;
-        }
-        .zhuyin-base {
-            display: inline-block;
-            line-height: 1.1;
-        }
-        .zhuyin-syllable {
-            display: inline-block;
-            position: relative;
-            width: 2.1em;
-            height: 4em;
-            flex: 0 0 2.1em;
-            vertical-align: middle;
-            font-size: 0.42em;
-            line-height: 1;
-            letter-spacing: 0;
-            font-weight: 400;
-            writing-mode: horizontal-tb;
-            text-orientation: upright;
-        }
-        .zhuyin-stack {
-            position: absolute;
-            left: 0;
-            top: var(--stack-top);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 1em;
-        }
-        .zhuyin-stack > span {
-            display: block;
-            width: 1em;
-            height: 1em;
-            line-height: 1;
-            text-align: center;
-            letter-spacing: 0;
-        }
-        .zhuyin-tone {
-            position: absolute;
-            left: 1.4em;
-            top: calc(var(--tone-top) - 0.6em);
-            width: 0.7em;
-            line-height: 1;
-            text-align: center;
-        }
-        .zhuyin-neutral {
-            position: absolute;
-            left: 0;
-            top: calc(var(--stack-top) - 0.8em);
-            width: 1em;
-            line-height: 1;
-            text-align: center;
-        }
-        /* 逐字注音間距調整 v3 */
-        .zhuyin-char {
-            display: inline-flex;
-            align-items: center;
-            vertical-align: middle;
-            margin: 0 0.06em;
-            letter-spacing: 0;
-            line-height: 1;
-        }
-        .zhuyin-base {
-            display: inline-block;
-            line-height: 1.1;
-        }
-        .zhuyin-syllable {
-            display: inline-block;
-            position: relative;
-            width: 2.25em;
-            height: 4em;
-            flex: 0 0 2.25em;
-            vertical-align: middle;
-            font-size: 0.42em;
-            line-height: 1;
-            letter-spacing: 0;
-            font-weight: 400;
-            writing-mode: horizontal-tb;
-            text-orientation: upright;
-        }
-        .zhuyin-stack {
-            position: absolute;
-            left: 0;
-            top: var(--stack-top);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 1em;
-        }
-        .zhuyin-stack > span {
-            display: block;
-            width: 1em;
-            height: 1em;
-            line-height: 1;
-            text-align: center;
-            letter-spacing: 0;
-        }
-        .zhuyin-tone {
-            position: absolute;
-            left: 1.55em;
-            top: calc(var(--tone-top) - 0.6em);
-            width: 0.7em;
-            line-height: 1;
-            text-align: center;
-        }
-        .zhuyin-neutral {
-            position: absolute;
-            left: 0;
-            top: calc(var(--stack-top) - 0.8em);
-            width: 1em;
-            line-height: 1;
-            text-align: center;
-        }
-        /* 逐字注音間距調整 v4 */
-        .zhuyin-char {
-            display: inline-flex;
-            align-items: center;
-            vertical-align: middle;
-            margin: 0 0.06em;
-            letter-spacing: 0;
-            line-height: 1;
-        }
-        .zhuyin-base {
-            display: inline-block;
-            line-height: 1.1;
-        }
-        .zhuyin-syllable {
-            display: inline-block;
-            position: relative;
-            width: 2.1em;
-            height: 4em;
-            flex: 0 0 2.1em;
-            vertical-align: middle;
-            font-size: 0.42em;
-            line-height: 1;
-            letter-spacing: 0;
-            font-weight: 400;
-            writing-mode: horizontal-tb;
-            text-orientation: upright;
-        }
-        .zhuyin-stack {
-            position: absolute;
-            left: 0;
-            top: var(--stack-top);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 1em;
-        }
-        .zhuyin-stack > span {
-            display: block;
-            width: 1em;
-            height: 1em;
-            line-height: 1;
-            text-align: center;
-            letter-spacing: 0;
-        }
-        .zhuyin-tone {
-            position: absolute;
-            left: 1.55em;
-            top: calc(var(--tone-top) - 0.6em);
-            width: 0.7em;
-            line-height: 1;
-            text-align: center;
-        }
-        .zhuyin-neutral {
-            position: absolute;
-            left: 0;
-            top: calc(var(--stack-top) - 0.8em);
-            width: 1em;
-            line-height: 1;
-            text-align: center;
-        }
         /* 報讀按鈕樣式 */
         .speaker-icon {
             font-size: 1.5rem; 
@@ -666,74 +365,22 @@
 
         /* PDF 樣式 */
         .pdf-report-container { font-family: 'Iansui', '標楷體', sans-serif; }
-        .zhuyin-ruby {
-            ruby-position: over;
-            ruby-align: center;
-            margin: 0 0.04em;
-            white-space: nowrap;
-        }
-        .zhuyin-ruby rt {
-            color: #00796B;
-            font-size: 0.38em;
-            font-weight: 700;
-            line-height: 1;
-            letter-spacing: 0;
-            user-select: none;
-        }
-        .option-btn .zhuyin-ruby rt { font-size: 0.36em; }
-        .sentence-container .zhuyin-ruby rt { font-size: 0.42em; }
-        .zhuyin-side {
-            display: inline-flex;
-            align-items: center;
-            vertical-align: middle;
-            margin: 0 0.08em;
-            white-space: nowrap;
-        }
-        .zhuyin-base { display: inline-block; line-height: 1; }
-        .zhuyin-annotation {
-            display: inline-flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            margin-left: 0.08em;
-            font-size: 0.34em;
-            line-height: 0.78;
-            letter-spacing: 0;
-        }
-        .zhuyin-symbol {
-            display: block;
-            position: relative;
-            min-height: 0.8em;
-            line-height: 0.78;
-        }
-        .zhuyin-tone {
-            position: absolute;
-            top: -0.34em;
-            right: -0.55em;
-            font-size: 0.78em;
-            font-weight: 700;
-            line-height: 1;
-        }
-        .option-btn .zhuyin-annotation { font-size: 0.38em; }
-        .sentence-container .zhuyin-annotation { font-size: 0.36em; }
 
 
 
     </style>
-<style id="zhuyin-final-side-layout">
-        /* 直式注音的聲調與最後符號保持清楚間距 */
-        .zhuyin-syllable { width: 2.1em !important; flex-basis: 2.1em !important; }
-        .zhuyin-syllable > .zhuyin-tone { left: 1.7em !important; top: calc(var(--tone-top) - 0.62em) !important; }
-</style>
 <style id="zhuyin-tone-last-symbol">
-        /* 聲調放在最後一個注音符號的右上角 */
-        .zhuyin-syllable > .zhuyin-tone { left: 1.1em !important; top: calc(var(--tone-top) + 0.4em) !important; }
-        .zhuyin-syllable > .zhuyin-neutral { left: 0 !important; top: calc(var(--stack-top) - 0.75em) !important; width: 1em !important; text-align: center !important; }
         /* 固定淺色配色，避免瀏覽器深色模式把文字改成白色 */
         :root { color-scheme: light only; }
         body { color: #263238; }
         .word-container, .sentence-container, .word-placeholder { color: #263238; }
         input[type="checkbox"], input[type="radio"] { color-scheme: light; }
+</style>
+<!-- 注音字體：Bpmf Zihi Kai Std（ButTaiwan/bpmfvs），SIL Open Font License 1.1，只含本課用到的字，開啟注音才下載 -->
+<style id="zhuyin-font-style">
+        @font-face { font-family: BpmfKai; font-display: swap; src: url(../../assets/z/n5A04.woff2) format('woff2'); }
+        .zf { font-family: BpmfKai, 'Iansui', '標楷體', sans-serif; font-weight: 400; letter-spacing: 0; font-size: 1.1em; line-height: 1.3; }
+        .zf-read { font-size: 1.3em; letter-spacing: 0.08em; }
 </style>
 <style id="ux-improve-style">
         .card-logo { position: absolute; top: 14px; right: 14px; width: 60px; height: 60px; pointer-events: none; background: url(data:image/png;base64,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) center / contain no-repeat; }
@@ -744,10 +391,10 @@
         #settings-modal { max-height: 94vh; overflow-y: auto; }
         .sentence-char.hint-area { background-color: #FFF3CD; border-bottom: 3px solid #FF9800; border-radius: 0; }
         #correction-hint { min-height: 2rem; text-align: center; font-size: 1.2rem; font-weight: bold; color: #7A4B00; margin-bottom: 0.5rem; }
-        #correction-hint .zhuyin-syllable { font-size: 1.1rem; }
         #correction-options { display: none; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 0.5rem; }
         #timerContainer.off, #resultsTime.off, #resultsName:empty { display: none; }
 </style>
+    <link rel="stylesheet" href="../../assets/tw.css">
 </head>
 <body class="flex items-center justify-center min-h-screen relative bg-gray-100">
 <style id="lesson-home-link-style">
@@ -1090,6 +737,7 @@ const QUESTIONS_DB = {
         
 
         
+const ZHUYIN_ALT = {"一":{"ㄧˊ":1,"ㄧˋ":2},"不":{"ㄅㄨˊ":1},"子":{"˙ㄗ":1},"得":{"˙ㄉㄜ":1},"縫":{"ㄈㄥˋ":1},"鑽":{"ㄗㄨㄢˋ":1}};
 const CHAR_ZHUYIN = {"一":"ㄧ","上":"ㄕㄤˋ","下":"ㄒㄧㄚˋ","不":"ㄅㄨˋ","中":"ㄓㄨㄥ","乘":"ㄔㄥˊ","乳":"ㄖㄨˇ","亂":"ㄌㄨㄢˋ","了":"˙ㄌㄜ","事":"ㄕˋ","人":"ㄖㄣˊ","他":"ㄊㄚ","令":"ㄌㄧㄥˋ","以":"ㄧˇ","件":"ㄐㄧㄢˋ","任":"ㄖㄣˋ","份":"ㄈㄣˋ","何":"ㄏㄜˊ","例":"ㄌㄧˋ","係":"ㄒㄧˋ","們":"˙ㄇㄣ","光":"ㄍㄨㄤ","入":"ㄖㄨˋ","內":"ㄋㄟˋ","全":"ㄑㄩㄢˊ","具":"ㄐㄩˋ","冒":"ㄇㄠˋ","冬":"ㄉㄨㄥ","冷":"ㄌㄥˇ","冽":"ㄌㄧㄝˋ","出":"ㄔㄨ","列":"ㄌㄧㄝˋ","前":"ㄑㄧㄢˊ","剷":"ㄔㄢˇ","動":"ㄉㄨㄥˋ","匆":"ㄘㄨㄥ","區":"ㄑㄩ","千":"ㄑㄧㄢ","原":"ㄩㄢˊ","去":"ㄑㄩˋ","參":"ㄘㄢ","口":"ㄎㄡˇ","台":"ㄊㄞˊ","合":"ㄏㄜˊ","呈":"ㄔㄥˊ","告":"ㄍㄠˋ","喧":"ㄒㄩㄢ","嗅":"ㄒㄧㄡˋ","嚴":"ㄧㄢˊ","囪":"ㄘㄨㄥ","圖":"ㄊㄨˊ","在":"ㄗㄞˋ","報":"ㄅㄠˋ","場":"ㄔㄤˇ","壁":"ㄅㄧˋ","夏":"ㄒㄧㄚˋ","夜":"ㄧㄝˋ","天":"ㄊㄧㄢ","奧":"ㄠˋ","子":"ㄗˇ","完":"ㄨㄢˊ","宣":"ㄒㄩㄢ","室":"ㄕˋ","家":"ㄐㄧㄚ","寒":"ㄏㄢˊ","將":"ㄐㄧㄤ","對":"ㄉㄨㄟˋ","屋":"ㄨ","山":"ㄕㄢ","岩":"ㄧㄢˊ","工":"ㄍㄨㄥ","布":"ㄅㄨˋ","帥":"ㄕㄨㄞˋ","常":"ㄔㄤˊ","年":"ㄋㄧㄢˊ","幽":"ㄧㄡ","幾":"ㄐㄧˇ","廠":"ㄔㄤˇ","弦":"ㄒㄧㄢˊ","弱":"ㄖㄨㄛˋ","張":"ㄓㄤ","彥":"ㄧㄢˋ","影":"ㄧㄥˇ","很":"ㄏㄣˇ","得":"ㄉㄜˊ","從":"ㄘㄨㄥˊ","微":"ㄨㄟˊ","愛":"ㄞˋ","感":"ㄍㄢˇ","慘":"ㄘㄢˇ","懸":"ㄒㄩㄢˊ","成":"ㄔㄥˊ","承":"ㄔㄥˊ","排":"ㄆㄞˊ","擁":"ㄩㄥˇ","改":"ㄍㄞˇ","整":"ㄓㄥˇ","星":"ㄒㄧㄥ","時":"ㄕˊ","晚":"ㄨㄢˇ","曜":"ㄧㄠˋ","書":"ㄕㄨ","最":"ㄗㄨㄟˋ","會":"ㄏㄨㄟˋ","有":"ㄧㄡˇ","札":"ㄓㄚˊ","果":"ㄍㄨㄛˇ","染":"ㄖㄢˇ","株":"ㄓㄨ","棋":"ㄑㄧˊ","榮":"ㄖㄨㄥˊ","正":"ㄓㄥˋ","殊":"ㄕㄨ","水":"ㄕㄨㄟˇ","沒":"ㄇㄟˊ","泉":"ㄑㄩㄢˊ","泡":"ㄆㄠˋ","流":"ㄌㄧㄡˊ","海":"ㄏㄞˇ","淨":"ㄐㄧㄥˋ","渲":"ㄒㄩㄢˋ","滲":"ㄕㄣˋ","滾":"ㄍㄨㄣˇ","漆":"ㄑㄧ","漲":"ㄓㄤˇ","漿":"ㄐㄧㄤ","潔":"ㄐㄧㄝˊ","潮":"ㄔㄠˊ","濃":"ㄋㄨㄥˊ","火":"ㄏㄨㄛˇ","炫":"ㄒㄩㄢˋ","為":"ㄨㄟˊ","烈":"ㄌㄧㄝˋ","煙":"ㄧㄢ","熱":"ㄖㄜˋ","燈":"ㄉㄥ","燙":"ㄊㄤˋ","營":"ㄧㄥˊ","爛":"ㄌㄢˋ","牆":"ㄑㄧㄤˊ","片":"ㄆㄧㄢˋ","特":"ㄊㄜˋ","獎":"ㄐㄧㄤˇ","珠":"ㄓㄨ","現":"ㄒㄧㄢˋ","瑩":"ㄧㄥˊ","生":"ㄕㄥ","產":"ㄔㄢˇ","發":"ㄈㄚ","白":"ㄅㄞˊ","的":"˙ㄉㄜ","目":"ㄇㄨˋ","眩":"ㄒㄩㄢˋ","石":"ㄕˊ","研":"ㄧㄢˊ","礁":"ㄐㄧㄠ","神":"ㄕㄣˊ","種":"ㄓㄨㄥˇ","究":"ㄐㄧㄡˋ","空":"ㄎㄨㄥ","窗":"ㄔㄨㄤ","籍":"ㄐㄧˊ","系":"ㄒㄧˋ","紅":"ㄏㄨㄥˊ","縫":"ㄈㄥˊ","總":"ㄗㄨㄥˇ","繼":"ㄐㄧˋ","羅":"ㄌㄨㄛˊ","美":"ㄇㄟˇ","耀":"ㄧㄠˋ","脹":"ㄓㄤˋ","自":"ㄗˋ","臭":"ㄔㄡˋ","與":"ㄩˇ","舞":"ㄨˇ","色":"ㄙㄜˋ","芒":"ㄇㄤˊ","萬":"ㄨㄢˋ","著":"˙ㄓㄜ","蘿":"ㄌㄨㄛˊ","螢":"ㄧㄥˊ","蟲":"ㄔㄨㄥˊ","裂":"ㄌㄧㄝˋ","要":"ㄧㄠˋ","見":"ㄐㄧㄢˋ","誤":"ㄨˋ","變":"ㄅㄧㄢˋ","谷":"ㄍㄨˇ","貌":"ㄇㄠˋ","貓":"ㄇㄠ","躍":"ㄩㄝˋ","近":"ㄐㄧㄣˋ","迷":"ㄇㄧˊ","這":"ㄓㄜˋ","通":"ㄊㄨㄥ","造":"ㄗㄠˋ","過":"ㄍㄨㄛˋ","適":"ㄕˋ","邊":"ㄅㄧㄢ","邏":"ㄌㄨㄛˊ","鄉":"ㄒㄧㄤ","醬":"ㄐㄧㄤˋ","重":"ㄓㄨㄥˋ","鏡":"ㄐㄧㄥˋ","鑽":"ㄗㄨㄢ","閃":"ㄕㄢˇ","關":"ㄍㄨㄢ","陣":"ㄓㄣˋ","雨":"ㄩˇ","霞":"ㄒㄧㄚˊ","非":"ㄈㄟ","靠":"ㄎㄠˋ","面":"ㄇㄧㄢˋ","響":"ㄒㄧㄤˇ","頂":"ㄉㄧㄥˇ","顏":"ㄧㄢˊ","館":"ㄍㄨㄢˇ","默":"ㄇㄛˋ","齊":"ㄑㄧˊ"};
 
         const gameState = {
@@ -1120,6 +768,7 @@ currentSelectedSpan: null
         function updateVoiceSettings() { gameState.enableSpeech = document.getElementById('enableSpeech').checked; }
         function updateZhuyinSettings() {
             gameState.showZhuyin = document.getElementById('showZhuyin').checked;
+            if (gameState.showZhuyin && document.fonts) document.fonts.load('1em BpmfKai', Object.keys(CHAR_ZHUYIN)[0]).catch(() => {}); // 先下載，作答時就不用等
             const gameScreen = document.getElementById('gameScreen');
             if (gameScreen && gameScreen.classList.contains('active') && gameState.questions.length) renderQuestion();
         }
@@ -1306,23 +955,13 @@ currentSelectedSpan: null
         function escapeHtml(value) {
             return String(value ?? '').replace(/[&<>"']/g, (ch) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
         }
-        function renderZhuyinSyllable(value) {
-            const syllable = String(value || '');
-            const tone = (syllable.match(/[ˊˇˋ˙ˉ]/) || [''])[0];
-            const letters = Array.from(syllable.replace(/[ˊˇˋ˙ˉ\s]/g, ''));
-            if (!letters.length || letters.some((character) => !/[ㄅ-ㄩ]/.test(character))) return escapeHtml(syllable);
-            const count = letters.length;
-            const stackTop = 0.5 + Math.max(0, (3 - count) / 2);
-            const toneTop = stackTop + count - 1;
-            const stack = letters.map((character) => '<span>' + escapeHtml(character) + '</span>').join('');
-            const toneHtml = tone === '˙' ? '<span class="zhuyin-neutral" aria-hidden="true">˙</span>' : tone && tone !== 'ˉ' ? '<span class="zhuyin-tone" aria-hidden="true">' + escapeHtml(tone) + '</span>' : '';
-            return '<span class="zhuyin-syllable" role="img" aria-label="' + escapeHtml(syllable) + '" style="--stack-top:' + stackTop + 'em;--tone-top:' + toneTop + 'em"><span class="zhuyin-stack" aria-hidden="true">' + stack + '</span>' + toneHtml + '</span>';
-        }
+        // 注音由注音字體顯示：同一字有多個讀音時，加上變體選擇碼選讀音
         function renderAnnotatedText(text, z = []) {
             return Array.from(String(text ?? '')).map((char, i) => {
                 const zhuyin = gameState.showZhuyin ? String(z[i] || CHAR_ZHUYIN[char] || '') : '';
                 if (!zhuyin || !/[\u3400-\u9fff\uF900-\uFAFF]/.test(char)) return escapeHtml(char);
-                return '<span class="zhuyin-char"><span class="zhuyin-base">' + escapeHtml(char) + '</span>' + renderZhuyinSyllable(zhuyin) + '</span>';
+                const k = (ZHUYIN_ALT[char] || {})[zhuyin];
+                return '<span class="zf">' + escapeHtml(char) + (k ? String.fromCodePoint(0xE01E0 + k) : '') + '</span>';
             }).join('');
         }
         function renderZhuyinPlaceholder(placeholderHtml, char) {
@@ -1493,7 +1132,7 @@ function renderWordQ(q) {
                         if (!gameState.results[gameState.currentIndex]) gameState.results[gameState.currentIndex] = {question:q, isCorrect:false, wrongAnswer:val, passedOnFirstTry:false};
                         if (btn) { btn.classList.add('tried'); btn.disabled = true; }
                         else { input.style.animation = 'shake 0.5s ease'; setTimeout(() => input.style.animation = '', 500); input.select(); }
-                        hint.innerHTML = '💡 再試一次，這個字念 ' + renderZhuyinSyllable(q.z[q.at[0]]);
+                        hint.innerHTML = '💡 再試一次，這個字念 <span class="zf-read">' + escapeHtml(q.z[q.at[0]]) + '</span>';
                         missOnce(q);
                     }
                 } else {
@@ -1625,7 +1264,16 @@ function renderWordQ(q) {
             gameState.finalReport.forEach((r,i) => content += `${i+1}. ${r.q.q} [答:${r.userVal} | 正:${r.q.a}] ${r.isCorrect?'O':'X'}\n`);
             saveFile(content, 'txt', 'text/plain');
         }
+        // PDF 程式庫較大，按下載時才載入
         function downloadPDF() {
+            if (window.html2pdf) return makePDF();
+            const s = document.createElement('script');
+            s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
+            s.onload = makePDF;
+            s.onerror = () => { s.remove(); alert('無法下載 PDF，請檢查網路後再試一次。'); };
+            document.head.appendChild(s);
+        }
+        function makePDF() {
             const el = document.createElement('div'); el.className = 'pdf-report-container p-8 bg-white';
             el.innerHTML = `<h1 style="text-align:center;font-size:2rem;margin-bottom:1rem;">錯字搜查隊成績單</h1><p>姓名：${gameState.studentName}</p><p>範圍：${getRangeText()}</p><p>${document.getElementById('resultsScore').textContent}</p>
                 <table style="width:100%;border-collapse:collapse;margin-top:1rem;"><tr style="background:#eee;"><th style="border:1px solid #ddd;padding:8px;">題目</th><th style="border:1px solid #ddd;padding:8px;">作答</th><th style="border:1px solid #ddd;padding:8px;">正解</th><th style="border:1px solid #ddd;padding:8px;">結果</th></tr>
